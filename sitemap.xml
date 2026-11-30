@@ -29,6 +29,33 @@
   </url>
   
   <url>
+    <loc>https://www.zebin-yue.top/news/german.json</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/news/english.json</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/news/literature.json</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://www.zebin-yue.top/wiki/%E9%9D%92%E6%98%A5%E7%9A%84%E6%95%85%E4%BA%8B/%E5%85%BB%E5%BF%83%E6%AE%BF%E7%BF%BB%E7%89%8C%E5%AD%90%E8%AE%B0.html</loc>
     
     <lastmod>2026-11-30</lastmod>
@@ -164,6 +191,60 @@
   </url>
   
   <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E4%BB%8A%E6%97%A5%E5%AD%A6%E5%A0%82.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E5%A6%82%E6%98%AF%E4%B9%A6%E9%99%A2.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E8%B1%AB%E7%AB%A0%E4%B9%A6%E9%99%A2.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E9%82%A3%E5%B0%94%E9%82%A3%E8%8C%9C.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E9%9B%B7%E7%94%B5%E6%B3%95%E7%8E%8B%E6%9D%A8%E6%B0%B8%E4%BF%A1.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%96%87%E5%8C%96%E7%8E%B0%E8%B1%A1/2015%E5%B9%B4%E4%B8%8B%E6%9E%B6%E7%9A%84120%E9%A6%96%E7%BD%91%E7%BB%9C%E9%9F%B3%E4%B9%90.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%96%87%E5%8C%96%E7%8E%B0%E8%B1%A1/%E9%83%AD%E6%95%AC%E6%98%8E.html</loc>
     
     <lastmod>2026-11-30</lastmod>
@@ -219,6 +300,33 @@
   
   <url>
     <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E7%BD%91%E6%9A%B4%E4%B9%8B%E6%AE%87/%E9%83%91%E7%81%B5%E5%8D%8E.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85/%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E8%B8%A9%E8%B8%8F%E4%BA%8B%E4%BB%B6.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85/%E4%B8%8A%E6%B5%B7%E9%9D%99%E5%AE%89%E6%95%99%E5%B8%88%E5%85%AC%E5%AF%93%E5%A4%A7%E7%81%AB.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%9F%94%E5%AE%8F%E7%A6%8F%E8%8B%91%E7%81%AB%E7%81%BE.html</loc>
     
     <lastmod>2026-11-30</lastmod>
     
@@ -308,87 +416,6 @@
   </url>
   
   <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E4%BB%8A%E6%97%A5%E5%AD%A6%E5%A0%82.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E5%A6%82%E6%98%AF%E4%B9%A6%E9%99%A2.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E8%B1%AB%E7%AB%A0%E4%B9%A6%E9%99%A2.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E9%82%A3%E5%B0%94%E9%82%A3%E8%8C%9C.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%95%99%E8%82%B2%E5%A5%87%E8%B0%AD/%E9%9B%B7%E7%94%B5%E6%B3%95%E7%8E%8B%E6%9D%A8%E6%B0%B8%E4%BF%A1.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E6%96%87%E5%8C%96%E7%8E%B0%E8%B1%A1/2015%E5%B9%B4%E4%B8%8B%E6%9E%B6%E7%9A%84120%E9%A6%96%E7%BD%91%E7%BB%9C%E9%9F%B3%E4%B9%90.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85/%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E8%B8%A9%E8%B8%8F%E4%BA%8B%E4%BB%B6.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85/%E4%B8%8A%E6%B5%B7%E9%9D%99%E5%AE%89%E6%95%99%E5%B8%88%E5%85%AC%E5%AF%93%E5%A4%A7%E7%81%AB.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E5%85%AC%E5%85%B1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%9F%94%E5%AE%8F%E7%A6%8F%E8%8B%91%E7%81%AB%E7%81%BE.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E4%BC%A4%E4%BB%B2%E6%B0%B8/%E4%B8%A4%E6%AC%A1%E9%80%80%E5%AD%A6%E7%9A%84%E5%BC%A0%E6%BB%A1%E6%84%8F.html</loc>
     
     <lastmod>2026-11-30</lastmod>
@@ -461,6 +488,15 @@
   </url>
   
   <url>
+    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E4%BE%B5%E5%AE%B3%E4%B8%8E%E7%B2%BE%E7%A5%9E%E6%8E%A7%E5%88%B6/%E6%9E%97%E5%A5%95%E5%90%AB.html</loc>
+    
+    <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E4%BE%B5%E5%AE%B3%E4%B8%8E%E7%B2%BE%E7%A5%9E%E6%8E%A7%E5%88%B6/%E7%AC%A6%E6%9C%88%E5%8D%8E.html</loc>
     
     <lastmod>2026-11-30</lastmod>
@@ -480,15 +516,6 @@
   
   <url>
     <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E4%BE%B5%E5%AE%B3%E4%B8%8E%E7%B2%BE%E7%A5%9E%E6%8E%A7%E5%88%B6/%E9%AB%98%E5%B2%A9.html</loc>
-    
-    <lastmod>2026-11-30</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.zebin-yue.top/wiki/%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%BB%B6/%E4%BE%B5%E5%AE%B3%E4%B8%8E%E7%B2%BE%E7%A5%9E%E6%8E%A7%E5%88%B6/%E6%9E%97%E5%A5%95%E5%90%AB.html</loc>
     
     <lastmod>2026-11-30</lastmod>
     
@@ -716,6 +743,24 @@
     <loc>https://www.zebin-yue.top/directory/</loc>
     
     <lastmod>2026-11-30</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/poem-daily/</loc>
+    
+    <lastmod>2026-11-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/poem-daily/modern.html</loc>
+    
+    <lastmod>2026-11-29</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1076,6 +1121,24 @@
     <loc>https://www.zebin-yue.top/post/%E7%BE%8E%E5%9B%BD%E7%9A%84%E7%8B%B1%E4%B8%AD%E7%94%9F%E6%B4%BB.html</loc>
     
     <lastmod>2026-11-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/poem-daily/de.html</loc>
+    
+    <lastmod>2026-11-18</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zebin-yue.top/poem-daily/en.html</loc>
+    
+    <lastmod>2026-11-18</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2324,7 +2387,7 @@
   </url>
   
   <url>
-    <loc>https://www.zebin-yue.top/hobbies/</loc>
+    <loc>https://www.zebin-yue.top/wiki/</loc>
     
     <lastmod>2026-05-28</lastmod>
     
@@ -2333,7 +2396,7 @@
   </url>
   
   <url>
-    <loc>https://www.zebin-yue.top/wiki/</loc>
+    <loc>https://www.zebin-yue.top/hobbies/</loc>
     
     <lastmod>2026-05-28</lastmod>
     
@@ -4602,14 +4665,14 @@
   </url>
   
   <url>
-    <loc>https://www.zebin-yue.top/tags/AI/</loc>
+    <loc>https://www.zebin-yue.top/tags/frontend/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.zebin-yue.top/tags/frontend/</loc>
+    <loc>https://www.zebin-yue.top/tags/AI/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
