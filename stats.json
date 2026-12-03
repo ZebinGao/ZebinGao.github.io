@@ -1,16 +1,16 @@
 {
   "site": "与买桂花同载酒",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-03T08:19:01.111Z",
-  "posts": 449,
+  "generatedAt": "2026-12-03T09:28:28.140Z",
+  "posts": 454,
   "encrypted": 25,
-  "totalWords": 842253,
-  "readingTimeMinutes": 2106,
+  "totalWords": 849835,
+  "readingTimeMinutes": 2125,
   "byYear": [
     {
       "year": 2026,
-      "posts": 200,
-      "words": 420297
+      "posts": 198,
+      "words": 417170
     },
     {
       "year": 2025,
@@ -20,47 +20,47 @@
     {
       "year": 2024,
       "posts": 52,
-      "words": 67038
+      "words": 67049
     },
     {
       "year": 2023,
       "posts": 46,
-      "words": 90649
+      "words": 90768
     },
     {
       "year": 2022,
-      "posts": 42,
-      "words": 94003
+      "posts": 46,
+      "words": 101393
     },
     {
       "year": 2021,
-      "posts": 5,
-      "words": 9948
+      "posts": 8,
+      "words": 12996
     },
     {
       "year": 2020,
       "posts": 26,
-      "words": 40650
+      "words": 40671
     },
     {
       "year": 2019,
       "posts": 10,
-      "words": 14372
+      "words": 14387
     },
     {
       "year": 2018,
       "posts": 2,
-      "words": 3150
+      "words": 3162
     },
     {
       "year": 2017,
       "posts": 3,
-      "words": 2280
+      "words": 2298
     },
     {
       "year": 2016,
       "posts": 13,
-      "words": 15977
+      "words": 16052
     },
     {
       "year": 2015,
@@ -91,28 +91,28 @@
     },
     {
       "name": "社会观察",
-      "posts": 88,
-      "words": 160324
+      "posts": 91,
+      "words": 164591
     },
     {
       "name": "生活随笔",
-      "posts": 86,
-      "words": 115011
+      "posts": 87,
+      "words": 117205
     },
     {
       "name": "情感与心理",
-      "posts": 64,
-      "words": 103075
+      "posts": 66,
+      "words": 105498
     },
     {
       "name": "读书与思考",
       "posts": 36,
-      "words": 71705
+      "words": 71715
     },
     {
       "name": "文化生活",
-      "posts": 33,
-      "words": 58439
+      "posts": 34,
+      "words": 60179
     },
     {
       "name": "技术笔记",
@@ -122,12 +122,7 @@
     {
       "name": "旅行",
       "posts": 19,
-      "words": 40386
-    },
-    {
-      "name": "未分类",
-      "posts": 2,
-      "words": 3127
+      "words": 40461
     }
   ],
   "longest": [
