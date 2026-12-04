@@ -1,11 +1,11 @@
 {
   "site": "与买桂花同载酒",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-03T20:17:31.283Z",
-  "posts": 456,
+  "generatedAt": "2026-12-04T04:25:20.893Z",
+  "posts": 478,
   "encrypted": 25,
-  "totalWords": 853040,
-  "readingTimeMinutes": 2133,
+  "totalWords": 889181,
+  "readingTimeMinutes": 2223,
   "byYear": [
     {
       "year": 2026,
@@ -25,22 +25,22 @@
     {
       "year": 2023,
       "posts": 46,
-      "words": 90768
+      "words": 90900
     },
     {
       "year": 2022,
       "posts": 46,
-      "words": 101394
+      "words": 101586
     },
     {
       "year": 2021,
-      "posts": 10,
-      "words": 15750
+      "posts": 31,
+      "words": 40125
     },
     {
       "year": 2020,
-      "posts": 26,
-      "words": 41121
+      "posts": 27,
+      "words": 52563
     },
     {
       "year": 2019,
@@ -85,44 +85,44 @@
   ],
   "byCategory": [
     {
+      "name": "生活随笔",
+      "posts": 94,
+      "words": 125472
+    },
+    {
       "name": "转载",
       "posts": 93,
-      "words": 245758
+      "words": 245872
     },
     {
       "name": "社会观察",
-      "posts": 91,
-      "words": 164651
-    },
-    {
-      "name": "生活随笔",
-      "posts": 89,
-      "words": 120030
+      "posts": 92,
+      "words": 165768
     },
     {
       "name": "情感与心理",
-      "posts": 66,
-      "words": 105769
-    },
-    {
-      "name": "读书与思考",
-      "posts": 36,
-      "words": 71715
+      "posts": 67,
+      "words": 106898
     },
     {
       "name": "文化生活",
-      "posts": 34,
-      "words": 60179
+      "posts": 47,
+      "words": 75715
+    },
+    {
+      "name": "读书与思考",
+      "posts": 37,
+      "words": 72982
     },
     {
       "name": "技术笔记",
       "posts": 28,
-      "words": 44428
+      "words": 44522
     },
     {
       "name": "旅行",
-      "posts": 19,
-      "words": 40510
+      "posts": 20,
+      "words": 51952
     }
   ],
   "longest": [
