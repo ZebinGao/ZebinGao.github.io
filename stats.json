@@ -1,16 +1,16 @@
 {
   "site": "与买桂花同载酒",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-07T03:46:42.305Z",
-  "posts": 507,
+  "generatedAt": "2026-12-07T05:12:51.859Z",
+  "posts": 508,
   "encrypted": 25,
-  "totalWords": 924522,
-  "readingTimeMinutes": 2311,
+  "totalWords": 928189,
+  "readingTimeMinutes": 2320,
   "byYear": [
     {
       "year": 2026,
-      "posts": 199,
-      "words": 419964
+      "posts": 200,
+      "words": 423631
     },
     {
       "year": 2025,
@@ -111,8 +111,8 @@
     },
     {
       "name": "读书与思考",
-      "posts": 38,
-      "words": 74461
+      "posts": 39,
+      "words": 78128
     },
     {
       "name": "技术笔记",
