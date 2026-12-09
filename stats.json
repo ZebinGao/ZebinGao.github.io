@@ -1,16 +1,16 @@
 {
   "site": "与买桂花同载酒",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-08T09:34:39.267Z",
-  "posts": 520,
+  "generatedAt": "2026-12-09T03:39:48.695Z",
+  "posts": 528,
   "encrypted": 25,
-  "totalWords": 974996,
-  "readingTimeMinutes": 2437,
+  "totalWords": 987893,
+  "readingTimeMinutes": 2470,
   "byYear": [
     {
       "year": 2026,
-      "posts": 202,
-      "words": 431100
+      "posts": 204,
+      "words": 435592
     },
     {
       "year": 2025,
@@ -59,13 +59,13 @@
     },
     {
       "year": 2016,
-      "posts": 13,
-      "words": 16052
+      "posts": 18,
+      "words": 22312
     },
     {
       "year": 2015,
-      "posts": 2,
-      "words": 5252
+      "posts": 3,
+      "words": 7397
     },
     {
       "year": 2012,
@@ -86,23 +86,23 @@
   "byCategory": [
     {
       "name": "生活随笔",
-      "posts": 98,
-      "words": 132732
+      "posts": 97,
+      "words": 132050
     },
     {
       "name": "转载",
-      "posts": 93,
-      "words": 245912
+      "posts": 96,
+      "words": 249231
     },
     {
       "name": "社会观察",
-      "posts": 93,
-      "words": 166938
+      "posts": 94,
+      "words": 167676
     },
     {
       "name": "情感与心理",
-      "posts": 88,
-      "words": 159677
+      "posts": 93,
+      "words": 169199
     },
     {
       "name": "文化生活",
