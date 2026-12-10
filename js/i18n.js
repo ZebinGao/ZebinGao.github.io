@@ -89,40 +89,7 @@
             months: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
             days: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
             menu: {'首页':'Home','索引':'Index','文章':'Articles','归档':'Archives','此刻':'Moments','总结':'Summary','分类':'Categories','标签':'Tags','友链':'Links','兴趣爱好':'Hobbies','关于':'About','足迹':'Footprints','Wiki':'Wiki','每日一诗':'Daily Poem','朝华章':'Morning Verse','古诗词':'Poetry','热点':'Trending','工具':'Tools','2048小游戏':'2048','设置':'Settings'},
-            cat: {
-                '归档': 'Archives', '分类': 'Categories', '标签': 'Tags', '总结': 'Summary', '索引': 'Index', '更早的文章': 'Older posts »',
-                '工具': 'Tools', '值得收藏的软件工具清单': 'A curated list of software worth keeping',
-                '效率自动化': 'Automation', '电子阅读': 'E-reading', '系统工具': 'System Tools', '远程控制': 'Remote Access', '自动化测试': 'Test Automation',
-                '兴趣爱好': 'Hobbies', '电影、话剧、书籍、音乐、展览、故居与游戏': 'Movies, plays, books, music, exhibitions, residences & games',
-                '足迹': 'Footprints', '走过的城市与足迹地图': 'Cities I\'ve visited, on the map',
-                '古诗词': 'Poetry', '收录的古诗词与读诗笔记': 'Collected classical poems with reading notes',
-                'AI 公式': 'AI Formulas', '深度学习中的数学公式推导与解析': 'Math formula derivations in deep learning',
-                '电影': 'Movies', '看过的电影与观影感想': 'Movies I\'ve watched and my thoughts',
-                '书籍': 'Books', '读过的书与读书笔记': 'Books I\'ve read and my notes',
-                '音乐': 'Music', '喜欢的音乐与背后故事': 'Favorite music and stories behind them',
-                '展览': 'Exhibitions', '看过的展览与观展笔记': 'Exhibitions I\'ve visited and my notes',
-                '羽毛球': 'Badminton', '羽毛球技术笔记与比赛心得': 'Badminton technique notes and competition insights',
-                '社会事件': 'Social Incidents', '神童悲剧、众生谢幕、家庭案件、贪腐伏法与公共安全事故': 'Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters',
-                '教育奇谭': 'Education Scandals', '戒网瘾黑机构与高考造假': 'Rogue boot camps and college-entrance fraud',
-                '众生谢幕': 'The Final Curtain', '英年早逝的名人与众生反思': 'Luminaries gone too soon, and reflections on their lives',
-                '公共安全事故': 'Public Safety Disasters', '系统性失职与意外酿成的群体悲剧': 'Mass tragedies born of systemic negligence and accident',
-                '女性的故事': 'Women\'s Stories', '从侵害案件到被讲述的人生': 'From abuse cases to women\'s lives told by others',
-                '家庭与婚姻': 'Family and Marriage', '亲密关系与家庭中的悲剧案件': 'Tragic cases in intimate relationships and families',
-                '网暴之殇': 'Victims of Online Mobs', '被舆论吞噬的普通人': 'Ordinary people swallowed by online mobs',
-                '贪腐伏法': 'Corruption Brought to Justice', '伏法的贪官与反腐大案': 'Convicted officials and landmark anti-corruption cases',
-                '伤仲永': 'Become an ordinary person', '被天赋与期望裹挟的人生': 'Lives engulfed by talent and expectations',
-                '青春的故事': 'Stories of Youth', '青春回忆长卷，以及中二病段子小剧场': 'A long scroll of youthful memories, plus chūnibyō skits',
-                '育儿笔记': 'Parenting Notes', '育儿理念与方法的要点笔记': 'Key notes on parenting ideas and methods',
-                '产业界资讯': 'Industry News', '最新的产业界动态与分析': 'Latest Industry Updates and Analysis',
-                '真空技术概论': 'Vacuum Technology', '真空物理与技术课程笔记：气体动理论、真空分区、流态与泵': 'Course notes on vacuum physics and technology: kinetic theory of gases, vacuum regions, flow regimes, and pumps',
-                '等离子体在半导体设备中的应用': 'Plasma in Semiconductor Equipment', '等离子体物理课程笔记：放电、工艺与应用': 'Course notes on plasma physics: discharges, processes, and applications',
-                'RF基础知识': 'RF Fundamentals', '射频技术课程笔记：传输线、阻抗匹配与功率源': 'Course notes on RF technology: transmission lines, impedance matching, and power sources',
-                'CVD原理介绍': 'CVD Principles', '化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁': 'Course notes on chemical vapor deposition: thin-film family, PECVD, dielectric film chemistry, and chamber cleaning',
-                '学习资料': 'Learning Materials', '产业动态、深度学习数学与育儿要点': 'Industry updates, deep-learning math, and parenting key notes',
-                '生活随笔': 'Life Notes', '情感与心理': 'Emotions & Psychology', '社会观察': 'Social Observations', '技术笔记': 'Tech Notes', '读书与思考': 'Reading & Reflection', '转载': 'Reposts',
-                '前端': 'Frontend', '后端': 'Backend', '综合': 'General', '独立博客': 'Personal Blogs', '技术服务': 'Tech Services', '社区论坛': 'Community Forums', '效率工具': 'Productivity Tools'
-            }
-        },
+                    },
         de: {
             search: 'Suche',
             search_placeholder: 'Artikel suchen...',
@@ -208,40 +175,7 @@
             months: ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'],
             days: ['So','Mo','Di','Mi','Do','Fr','Sa'],
             menu: {'首页':'Startseite','索引':'Inhalt','文章':'Artikel','归档':'Archiv','此刻':'Momente','总结':'Zusammenfassung','分类':'Kategorien','标签':'Tags','友链':'Links','兴趣爱好':'Hobbys','关于':'Über mich','足迹':'Fußspuren','Wiki':'Wiki','每日一诗':'Gedicht des Tages','朝华章':'Morgenvers','古诗词':'Gedichte','热点':'Schlagzeilen','工具':'Werkzeuge','2048小游戏':'2048','设置':'Einstellungen'},
-            cat: {
-                '归档': 'Archiv', '分类': 'Kategorien', '标签': 'Tags', '总结': 'Zusammenfassung', '索引': 'Inhalt', '更早的文章': 'Ältere Beiträge »',
-                '工具': 'Werkzeuge', '值得收藏的软件工具清单': 'Eine kuratierte Liste empfehlenswerter Software',
-                '效率自动化': 'Automatisierung', '电子阅读': 'E-Books', '系统工具': 'Systemwerkzeuge', '远程控制': 'Fernzugriff', '自动化测试': 'Testautomatisierung',
-                '兴趣爱好': 'Hobbys', '电影、话剧、书籍、音乐、展览、故居与游戏': 'Filme, Theaterstücke, Bücher, Musik, Ausstellungen, Residenzen & Spiele',
-                '足迹': 'Fußspuren', '走过的城市与足迹地图': 'Besuchte Städte auf der Karte',
-                '古诗词': 'Gedichte', '收录的古诗词与读诗笔记': 'Gesammelte klassische Gedichte mit Lesenotizen',
-                'AI 公式': 'KI-Formeln', '深度学习中的数学公式推导与解析': 'Mathematische Formelableitungen im Deep Learning',
-                '电影': 'Filme', '看过的电影与观影感想': 'Filme die ich gesehen habe und meine Gedanken',
-                '书籍': 'Bücher', '读过的书与读书笔记': 'Gelesene Bücher und meine Notizen',
-                '音乐': 'Musik', '喜欢的音乐与背后故事': 'Lieblingsmusik und die Geschichten dahinter',
-                '展览': 'Ausstellungen', '看过的展览与观展笔记': 'Ausstellungen, die ich besucht habe, und meine Notizen',
-                '羽毛球': 'Badminton', '羽毛球技术笔记与比赛心得': 'Badminton-Technik und Wettbewerbserfahrungen',
-                '社会事件': 'Zeitgeschehen', '神童悲剧、众生谢幕、家庭案件、贪腐伏法与公共安全事故': 'Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen',
-                '教育奇谭': 'Bildungsskandale', '戒网瘾黑机构与高考造假': 'Kriminelle Bootcamps und Gaokao-Betrug',
-                '众生谢幕': 'Der letzte Vorhang', '英年早逝的名人与众生反思': 'Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben',
-                '公共安全事故': 'Öffentliche Sicherheitskatastrophen', '系统性失职与意外酿成的群体悲剧': 'Massentragedien durch systemisches Versagen und Unglück',
-                '女性的故事': 'Geschichten von Frauen', '从侵害案件到被讲述的人生': 'Von Missbrauchsfällen bis zu Frauenleben, die andere erzählen',
-                '家庭与婚姻': 'Familie und Ehe', '亲密关系与家庭中的悲剧案件': 'Tragische Fälle in engen Beziehungen und Familien',
-                '网暴之殇': 'Opfer von Online-Mobs', '被舆论吞噬的普通人': 'Von Online-Mobs verschluckte gewöhnliche Menschen',
-                '贪腐伏法': 'Korruption vor Gericht', '伏法的贪官与反腐大案': 'Verurteilte Beamte und wegweisende Korruptionsfälle',
-                '伤仲永': 'Zu einem gewöhnlichen Menschen werden', '被天赋与期望裹挟的人生': 'Leben im Griff von Talent und Erwartungen',
-                '青春的故事': 'Geschichten der Jugend', '青春回忆长卷，以及中二病段子小剧场': 'Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche',
-                '育儿笔记': 'Erziehungsnotizen', '育儿理念与方法的要点笔记': 'Wichtige Notizen zu Erziehungsideen und -methoden',
-                '产业界资讯': 'Branchennews', '最新的产业界动态与分析': 'Neueste Branchenupdates und Analysen',
-                '真空技术概论': 'Vakuumtechnik', '真空物理与技术课程笔记：气体动理论、真空分区、流态与泵': 'Vorlesungsnotizen zur Vakuumphysik und -technik: kinetische Gastheorie, Vakuumbereiche, Strömungsformen und Pumpen',
-                '等离子体在半导体设备中的应用': 'Plasma in der Halbleitertechnik', '等离子体物理课程笔记：放电、工艺与应用': 'Vorlesungsnotizen zur Plasmaphysik: Entladungen, Prozesse und Anwendungen',
-                'RF基础知识': 'HF-Grundlagen', '射频技术课程笔记：传输线、阻抗匹配与功率源': 'Vorlesungsnotizen zur HF-Technik: Leitungen, Impedanzanpassung und Leistungsquellen',
-                'CVD原理介绍': 'CVD-Grundlagen', '化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁': 'Vorlesungsnotizen zur chemischen Gasphasenabscheidung: Dünnschichtfamilie, PECVD, Dielektrikum-Chemie und Kammerreinigung',
-                '学习资料': 'Lernmaterialien', '产业动态、深度学习数学与育儿要点': 'Branchenupdates, Deep-Learning-Mathematik und Kernpunkte der Kindererziehung',
-                '生活随笔': 'Lebensnotizen', '情感与心理': 'Gefühle & Psychologie', '社会观察': 'Gesellschaftsbeobachtungen', '技术笔记': 'Techniknotizen', '读书与思考': 'Lesen & Nachdenken', '转载': 'Reposts',
-                '前端': 'Frontend', '后端': 'Backend', '综合': 'Allgemein', '独立博客': 'Persönliche Blogs', '技术服务': 'Tech-Dienste', '社区论坛': 'Community-Foren', '效率工具': 'Produktivitätstools'
-            }
-        },
+                    },
         zh: {
             search: '搜索',
             search_placeholder: '搜索文章...',
@@ -327,8 +261,7 @@
             months: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
             days: ['日','一','二','三','四','五','六'],
             menu: {},
-            cat: {}
-        }
+                    }
     };
 
     var langBtns = document.querySelectorAll('.lang-btn');
@@ -369,8 +302,8 @@
             if (!el.getAttribute('data-original')) {
                 el.setAttribute('data-original', el.textContent.trim());
             }
-            if (lang !== 'zh' && t.cat && t.cat[zhName] !== undefined) {
-                el.textContent = t.cat[zhName];
+            if (lang !== 'zh' && window.I18N_CAT && window.I18N_CAT[lang] && window.I18N_CAT[lang][zhName] !== undefined) {
+                el.textContent = window.I18N_CAT[lang][zhName];
             } else {
                 el.textContent = el.getAttribute('data-original');
             }
