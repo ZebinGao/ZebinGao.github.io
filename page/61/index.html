@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+    
+    <link rel="icon" type="image/png" href="/img/favicon.png">
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Test Automation","兴趣爱好":"Hobbies","电影、话剧、书籍、音乐、展览、故居与游戏":"Movies, plays, books, music, exhibitions, residences & games","足迹":"Footprints","走过的城市与足迹地图":"Cities I've visited, on the map","古诗词":"Poetry","收录的古诗词与读诗笔记":"Collected classical poems with reading notes","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton technique notes and competition insights","社会事件":"Social Incidents","神童悲剧、众生谢幕、家庭案件、贪腐伏法与公共安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","教育奇谭":"Education Scandals","戒网瘾黑机构与高考造假":"Rogue boot camps and college-entrance fraud","众生谢幕":"The Final Curtain","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","公共安全事故":"Public Safety Disasters","系统性失职与意外酿成的群体悲剧":"Mass tragedies born of systemic negligence and accident","女性的故事":"Women's Stories","从侵害案件到被讲述的人生":"From abuse cases to women's lives told by others","家庭与婚姻":"Family and Marriage","亲密关系与家庭中的悲剧案件":"Tragic cases in intimate relationships and families","网暴之殇":"Victims of Online Mobs","被舆论吞噬的普通人":"Ordinary people swallowed by online mobs","贪腐伏法":"Corruption Brought to Justice","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","伤仲永":"Become an ordinary person","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷，以及中二病段子小剧场":"A long scroll of youthful memories, plus chūnibyō skits","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","产业界资讯":"Industry News","最新的产业界动态与分析":"Latest Industry Updates and Analysis","真空技术概论":"Vacuum Technology","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Course notes on vacuum physics and technology: kinetic theory of gases, vacuum regions, flow regimes, and pumps","等离子体在半导体设备中的应用":"Plasma in Semiconductor Equipment","等离子体物理课程笔记：放电、工艺与应用":"Course notes on plasma physics: discharges, processes, and applications","RF基础知识":"RF Fundamentals","射频技术课程笔记：传输线、阻抗匹配与功率源":"Course notes on RF technology: transmission lines, impedance matching, and power sources","CVD原理介绍":"CVD Principles","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Course notes on chemical vapor deposition: thin-film family, PECVD, dielectric film chemistry, and chamber cleaning","学习资料":"Learning Materials","产业动态、深度学习数学与育儿要点":"Industry updates, deep-learning math, and parenting key notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Testautomatisierung","兴趣爱好":"Hobbys","电影、话剧、书籍、音乐、展览、故居与游戏":"Filme, Theaterstücke, Bücher, Musik, Ausstellungen, Residenzen & Spiele","足迹":"Fußspuren","走过的城市与足迹地图":"Besuchte Städte auf der Karte","古诗词":"Gedichte","收录的古诗词与读诗笔记":"Gesammelte klassische Gedichte mit Lesenotizen","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton-Technik und Wettbewerbserfahrungen","社会事件":"Zeitgeschehen","神童悲剧、众生谢幕、家庭案件、贪腐伏法与公共安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","教育奇谭":"Bildungsskandale","戒网瘾黑机构与高考造假":"Kriminelle Bootcamps und Gaokao-Betrug","众生谢幕":"Der letzte Vorhang","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","公共安全事故":"Öffentliche Sicherheitskatastrophen","系统性失职与意外酿成的群体悲剧":"Massentragedien durch systemisches Versagen und Unglück","女性的故事":"Geschichten von Frauen","从侵害案件到被讲述的人生":"Von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","家庭与婚姻":"Familie und Ehe","亲密关系与家庭中的悲剧案件":"Tragische Fälle in engen Beziehungen und Familien","网暴之殇":"Opfer von Online-Mobs","被舆论吞噬的普通人":"Von Online-Mobs verschluckte gewöhnliche Menschen","贪腐伏法":"Korruption vor Gericht","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","伤仲永":"Zu einem gewöhnlichen Menschen werden","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷，以及中二病段子小剧场":"Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","产业界资讯":"Branchennews","最新的产业界动态与分析":"Neueste Branchenupdates und Analysen","真空技术概论":"Vakuumtechnik","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Vorlesungsnotizen zur Vakuumphysik und -technik: kinetische Gastheorie, Vakuumbereiche, Strömungsformen und Pumpen","等离子体在半导体设备中的应用":"Plasma in der Halbleitertechnik","等离子体物理课程笔记：放电、工艺与应用":"Vorlesungsnotizen zur Plasmaphysik: Entladungen, Prozesse und Anwendungen","RF基础知识":"HF-Grundlagen","射频技术课程笔记：传输线、阻抗匹配与功率源":"Vorlesungsnotizen zur HF-Technik: Leitungen, Impedanzanpassung und Leistungsquellen","CVD原理介绍":"CVD-Grundlagen","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Vorlesungsnotizen zur chemischen Gasphasenabscheidung: Dünnschichtfamilie, PECVD, Dielektrikum-Chemie und Kammerreinigung","学习资料":"Lernmaterialien","产业动态、深度学习数学与育儿要点":"Branchenupdates, Deep-Learning-Mathematik und Kernpunkte der Kindererziehung","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            
+
+
+
+<div class="directory-tabs">
+    <a class="category-tab active" href="/directory/#index" data-i18n-cat="索引">索引</a>
+    <a class="category-tab" href="/directory/#archive" data-i18n-cat="归档">归档</a>
+    <a class="category-tab" href="/directory/#categories" data-i18n-cat="分类">分类</a>
+    <a class="category-tab" href="/directory/#tags" data-i18n-cat="标签">标签</a>
+    <a class="category-tab" href="/directory/#summary" data-i18n-cat="总结">总结</a>
+</div>
+
+<div class="post-list">
+    
+        <article class="post-card">
+            <h2 class="post-title">
+                <a href="/post/2010-%E6%B5%81%E6%B0%93%E7%9A%84%E5%91%A8%E9%B8%BF%E7%A5%8E.html">流氓的周鸿伟</a>
+            </h2>
+
+            <div class="post-meta">
+                <time>🕒 2010-12-29</time>
+            </div>
+
+            <div class="post-excerpt">
+                
+                    腾讯和360写写腾讯和360（奇虎）这两家公司，表达下自己的看法。因为不同时间段写的，内容也就一段一段的，凑合着看~
+腾讯腾讯产品极多，借助客户端/品牌/资源/能力往往能让产品后来居上，得罪了很多企业。
+腾讯的产品走的是公平竞争，本身并没有什么问题，有些产品成功有些产品失败，没什么可责怪。像Q...
+                
+            </div>
+        </article>
+    
+        <article class="post-card">
+            <h2 class="post-title">
+                <a href="/post/2010-%E5%8F%98%E6%80%A7%E8%88%9E%E8%B9%88%E5%AE%B6%E5%8D%81%E5%B9%B4%E5%BF%83%E8%B7%AF.html">变性舞蹈家的十年心路</a>
+            </h2>
+
+            <div class="post-meta">
+                <time>🕒 2010-01-14</time>
+            </div>
+
+            <div class="post-excerpt">
+                
+                    金星 舞蹈家，上海金星现代舞蹈团团长。1967年生于沈阳，1978年进入沈阳军区前进歌舞团，1984年毕业于解放军艺术学院舞蹈系。1985年获首届中国舞“桃李杯”少年组第一名，独创男子足尖舞，1986年获第二届全国舞蹈大赛特别优秀奖，1988年赴纽约学习现代舞，1993年回国。1995年接受变...
+                
+            </div>
+        </article>
+    
+        <article class="post-card">
+            <h2 class="post-title">
+                <a href="/post/2009-%E5%A2%99%E5%86%85%E7%9A%84%E6%88%91%E4%BB%AC-%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85.html">墙内的我们</a>
+            </h2>
+
+            <div class="post-meta">
+                <time>🕒 2009-12-29</time>
+            </div>
+
+            <div class="post-excerpt">
+                
+                    2009年是值得载入中国互联网史册的一年，在这一年里，全球最大的局域网：中国局域网逐渐成型，伟大的墙先后封杀众多国外优秀网站，追杀和阉割国内一些新兴网站。所有这些国内国外网站都有一个特点：能让用户创建内容，自由表达自己的思想，自由传播信息。国外的凡是符合这些特点的网站，只要再加上一个知名度高，...
+                
+            </div>
+        </article>
+    
+</div>
+
+<nav class="paginator">
+    <a class="extend prev" rel="prev" href="/page/60/">&laquo; 上一页</a><a class="page-number" href="/">1</a><span class="space">&hellip;</span><a class="page-number" href="/page/59/">59</a><a class="page-number" href="/page/60/">60</a><span class="page-number current">61</span>
+</nav>
+
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19.11px;">留学</a> <a href="/tags/marriage/" style="font-size: 18.22px;">婚姻</a> <a href="/tags/writing/" style="font-size: 17.33px;">写作</a> <a href="/tags/ethics/" style="font-size: 16.44px;">伦理</a> <a href="/tags/reflection/" style="font-size: 15.56px;">反思</a> <a href="/tags/literature/" style="font-size: 14.67px;">文学</a> <a href="/tags/self/" style="font-size: 13.78px;">自我</a> <a href="/tags/%E8%89%BA%E6%9C%AF/" style="font-size: 12.89px;">艺术</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

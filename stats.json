@@ -1,21 +1,21 @@
 {
   "site": "与买桂花同载酒",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-10T10:00:29.994Z",
-  "posts": 537,
+  "generatedAt": "2026-12-11T03:05:43.516Z",
+  "posts": 543,
   "encrypted": 25,
-  "totalWords": 1053689,
-  "readingTimeMinutes": 2634,
+  "totalWords": 1106732,
+  "readingTimeMinutes": 2767,
   "byYear": [
     {
       "year": 2026,
-      "posts": 204,
+      "posts": 205,
       "words": 435592
     },
     {
       "year": 2025,
-      "posts": 45,
-      "words": 73719
+      "posts": 50,
+      "words": 126762
     },
     {
       "year": 2024,
@@ -85,14 +85,14 @@
   ],
   "byCategory": [
     {
+      "name": "转载",
+      "posts": 102,
+      "words": 304780
+    },
+    {
       "name": "生活随笔",
       "posts": 98,
       "words": 133524
-    },
-    {
-      "name": "转载",
-      "posts": 97,
-      "words": 251737
     },
     {
       "name": "社会观察",
@@ -123,9 +123,19 @@
       "name": "旅行",
       "posts": 20,
       "words": 51952
+    },
+    {
+      "name": "未分类",
+      "posts": 1,
+      "words": 0
     }
   ],
   "longest": [
+    {
+      "title": "盼005 | 徐泽伟写在狱中的一封信",
+      "words": 28719,
+      "minutes": 72
+    },
     {
       "title": "置身钉内",
       "words": 22106,
@@ -135,11 +145,6 @@
       "title": "暴力破解的文章-2",
       "words": 17275,
       "minutes": 43
-    },
-    {
-      "title": "来自妻子的思念",
-      "words": 15472,
-      "minutes": 39
     }
   ]
 }
