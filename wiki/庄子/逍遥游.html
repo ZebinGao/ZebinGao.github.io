@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>逍遥游 | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+    
+    <link rel="icon" type="image/png" href="/img/favicon.png">
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Test Automation","兴趣爱好":"Hobbies","电影、话剧、书籍、音乐、展览、故居与游戏":"Movies, plays, books, music, exhibitions, residences & games","足迹":"Footprints","走过的城市与足迹地图":"Cities I've visited, on the map","古诗词":"Poetry","收录的古诗词与读诗笔记":"Collected classical poems with reading notes","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton technique notes and competition insights","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷，以及中二病段子小剧场":"A long scroll of youthful memories, plus chūnibyō skits","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","产业界资讯":"Industry News","最新的产业界动态与分析":"Latest Industry Updates and Analysis","真空技术概论":"Vacuum Technology","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Course notes on vacuum physics and technology: kinetic theory of gases, vacuum regions, flow regimes, and pumps","等离子体在半导体设备中的应用":"Plasma in Semiconductor Equipment","等离子体物理课程笔记：放电、工艺与应用":"Course notes on plasma physics: discharges, processes, and applications","RF基础知识":"RF Fundamentals","射频技术课程笔记：传输线、阻抗匹配与功率源":"Course notes on RF technology: transmission lines, impedance matching, and power sources","CVD原理介绍":"CVD Principles","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Course notes on chemical vapor deposition: thin-film family, PECVD, dielectric film chemistry, and chamber cleaning","学习资料":"Learning Materials","产业动态、深度学习数学与育儿要点":"Industry updates, deep-learning math, and parenting key notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Testautomatisierung","兴趣爱好":"Hobbys","电影、话剧、书籍、音乐、展览、故居与游戏":"Filme, Theaterstücke, Bücher, Musik, Ausstellungen, Residenzen & Spiele","足迹":"Fußspuren","走过的城市与足迹地图":"Besuchte Städte auf der Karte","古诗词":"Gedichte","收录的古诗词与读诗笔记":"Gesammelte klassische Gedichte mit Lesenotizen","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton-Technik und Wettbewerbserfahrungen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷，以及中二病段子小剧场":"Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","产业界资讯":"Branchennews","最新的产业界动态与分析":"Neueste Branchenupdates und Analysen","真空技术概论":"Vakuumtechnik","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Vorlesungsnotizen zur Vakuumphysik und -technik: kinetische Gastheorie, Vakuumbereiche, Strömungsformen und Pumpen","等离子体在半导体设备中的应用":"Plasma in der Halbleitertechnik","等离子体物理课程笔记：放电、工艺与应用":"Vorlesungsnotizen zur Plasmaphysik: Entladungen, Prozesse und Anwendungen","RF基础知识":"HF-Grundlagen","射频技术课程笔记：传输线、阻抗匹配与功率源":"Vorlesungsnotizen zur HF-Technik: Leitungen, Impedanzanpassung und Leistungsquellen","CVD原理介绍":"CVD-Grundlagen","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Vorlesungsnotizen zur chemischen Gasphasenabscheidung: Dünnschichtfamilie, PECVD, Dielektrikum-Chemie und Kammerreinigung","学习资料":"Lernmaterialien","产业动态、深度学习数学与育儿要点":"Branchenupdates, Deep-Learning-Mathematik und Kernpunkte der Kindererziehung","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">逍遥游</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2026年12月14日</span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <h1 id="逍遥游"><a href="#逍遥游" class="headerlink" title="逍遥游"></a>逍遥游</h1><blockquote>
+<p><strong>摘要</strong>：内篇第一。全篇的关键词是一个”游”字。庄子把人的自由一层层往上抬：鲲鹏够大，但要等九万里的风；宋荣子不被毁誉定义，列子不被地形定义，可他们各自还被一样东西拴着——最后落到”至人无己，神人无功，圣人无名”，找到那个不依赖任何条件的立足点。篇末大瓠、大樗两问把”无用”翻成”用大”。读的时候要记住：逍遥不是潇洒的姿态，是把给自己量尺寸的尺码从别人手里收回来。</p>
+</blockquote>
+<h2 id="1-北冥有鱼：小大之辩"><a href="#1-北冥有鱼：小大之辩" class="headerlink" title="1. 北冥有鱼：小大之辩"></a>1. 北冥有鱼：小大之辩</h2><blockquote>
+<p>北冥有鱼，其名为鲲。鲲之大，不知其几千里也。化而为鸟，其名为鹏。鹏之背，不知其几千里也；怒而飞，其翼若垂天之云。是鸟也，海运则将徙于南冥。南冥者，天池也。</p>
+<p>鹏之徙于南冥也，水击三千里，抟扶摇而上者九万里，去以六月息者也。野马也，尘埃也，生物之以息相吹也。天之苍苍，其正色邪？其远而无所至极邪？其视下也，亦若是则已矣。</p>
+</blockquote>
+<p>白话：北海有条鱼叫鲲，大得不知道有几千里；化成鸟叫鹏，飞起来水花三千里，旋风直上九万里，六个月才歇。野马般的游气、飞尘，都是生物用气息互相吹送。天色的苍苍，是它本来的颜色，还是因为远到没有尽头？从天上往下看，大概也不过是这样。</p>
+<p>笔记：开篇先把”大”立起来，但立刻埋了一个伏笔：鹏再大，也要靠九万里的风才飞得动。引《齐谐》是借志怪之书作证——庄子给最夸张的想象配了文献出处，这是他惯用的滑稽笔法。</p>
+<blockquote>
+<p>蜩与学鸠笑之曰：”我决起而飞，抢榆枋而止，时则不至，而控于地而已矣，奚以之九万里而南为？”适莽苍者，三餐而反，腹犹果然；适百里者，宿舂粮；适千里者，三月聚粮。之二虫又何知！</p>
+<p>小知不及大知，小年不及大年。奚以知其然也？朝菌不知晦朔，蟪蛄不知春秋，此小年也。楚之南有冥灵者，以五百岁为春，五百岁为秋；上古有大椿者，以八千岁为春，八千岁为秋。而彭祖乃今以久特闻，众人匹之，不亦悲乎！</p>
+</blockquote>
+<p>白话：蝉和小斑鸠笑鹏：我从地面急急飞起，碰到榆树檀树就停下，飞不到就落回地上，何必飞九万里去南方？庄子答：去郊野的带三餐就回来，肚子还饱着；去百里的要连夜舂粮；去千里的要攒三个月的粮——这两只虫又懂什么。小的见识够不着大的见识，短的年寿够不着长的年寿：朝菌不知道一个月的月初月末，蟪蛄不知道一年有春秋；冥灵五百年当一季，大椿八千年当一季，彭祖八百岁就被世人拿来当长寿的标杆比，这不悲哀吗。</p>
+<p>笔记：这段常被读成”小笑大是自不量力”。但庄子没有停在”大对小”的教训上。后文汤问棘一段又添了一只斥鴳——“我腾跃而上，不过数仞而下，翱翔蓬蒿之间，此亦飞之至也”，语气和蜩与学鸠一模一样。开头的”小大之辩”只是第一层：先让你承认尺度存在，再让你看见自己正被哪把尺子量着。尺子本身的合法性，要到《齐物论》才被拆。</p>
+<h2 id="2-无待：从宋荣子到”无己”"><a href="#2-无待：从宋荣子到”无己”" class="headerlink" title="2. 无待：从宋荣子到”无己”"></a>2. 无待：从宋荣子到”无己”</h2><blockquote>
+<p>故夫知效一官、行比一乡、德合一君、而征一国者，其自视也，亦若此矣。而宋荣子犹然笑之。且举世而誉之而不加劝，举世而非之而不加沮，定乎内外之分，辩乎荣辱之境，斯已矣。彼其于世，未数数然也。虽然，犹有未树也。</p>
+<p>夫列子御风而行，泠然善也，旬有五日而后反。彼于致福者，未数数然也。此虽免乎行，犹有所待者也。若夫乘天地之正，而御六气之辩，以游无穷者，彼且恶乎待哉？故曰：至人无己，神人无功，圣人无名。</p>
+</blockquote>
+<p>白话：才干胜任一官、品行联合一乡、道德合乎一君而取信一国的人，自我看待，也像那只斥鴳。宋荣子还笑他们：全世界夸他他不加振奋，全世界非议他他不加沮丧，定于内外之分，辨明荣辱之境——不过也就到这里，还没到顶。列子御风而行，轻妙得很，十五天才回来，免了走路，但仍然”有所待”：要等风。乘天地之正、御六气之辩、游于无穷的人，还等什么呢？所以说：至人无己，神人无功，圣人无名。</p>
+<p>笔记：”至人无己”常被错读成”没有自己”。庄子说的不是消灭自我，是不让”自己”由外物来定义：誉与非、风与成败，都还是筹码，压一枚，心就”外重”一分（《达生》所谓”外重者内拙”）。宋荣子已经不被毁誉定义，列子不被地形定义，但都被各自的”待”拴着。逍遥的全部难度就在这一句：找到一个不依赖任何条件的立足点。</p>
+<h2 id="3-尧让许由：无功"><a href="#3-尧让许由：无功" class="headerlink" title="3. 尧让许由：无功"></a>3. 尧让许由：无功</h2><blockquote>
+<p>尧让天下于许由曰：”日月出矣，而爝火不息，其于光也，不亦难乎！时雨降矣，而犹浸灌，其于泽也，不亦劳乎！夫子立而天下治，而我犹尸之，吾自视缺然，请致天下。”许由曰：”子治天下，天下既已治也，而我犹代子，吾将为名乎？名者，实之宾也，吾将为宾乎？鹪鹩巢于深林，不过一枝；偃鼠饮河，不过满腹。归休乎君，予无所用天下为！庖人虽不治庖，尸祝不越樽俎而代之矣。”</p>
+</blockquote>
+<p>白话：尧要把天下让给许由，说日月已出还要点火把，时雨已降还要灌溉，太劳而无功。许由答：天下你已经治好了，我来代替你——我为名吗？名是实的宾客。鹪鹩在深林筑巢，不过占一根枝；偃鼠到大河喝水，不过灌满一肚子。回去吧，天下对我没用。厨师不下厨，主祭的人也不越过礼器代他做。</p>
+<p>笔记：这则寓言回答”逍遥的人怎么对待功名”。许由的拒绝不是清高，是算术：一枝与深林、满腹与河水——需要的是有限，天下是无限，拿无限换有限是亏本买卖。”名者，实之宾也”把后世的功名账拆到了根上：名声只是实存的影子，为影子让渡实存，庄子认为这是糊涂。</p>
+<h2 id="4-藐姑射之神：岂唯形骸有聋盲哉"><a href="#4-藐姑射之神：岂唯形骸有聋盲哉" class="headerlink" title="4. 藐姑射之神：岂唯形骸有聋盲哉"></a>4. 藐姑射之神：岂唯形骸有聋盲哉</h2><blockquote>
+<p>肩吾问于连叔曰：”吾闻言于接舆，大而无当，往而不反。吾惊怖其言，犹河汉而无极也，大有径庭，不近人情焉。”连叔曰：”其言谓何哉？”曰：”藐姑射之山，有神人居焉，肌肤若冰雪，绰约若处子；不食五谷，吸风饮露；乘云气，御飞龙，而游乎四海之外。其神凝，使物不疵疠而年谷熟。吾以是狂而不信也。”</p>
+<p>连叔曰：”然。瞽者无以与乎文章之观，聋者无以与乎钟鼓之声。岂唯形骸有聋盲哉？夫知亦有之。是其言也，犹时女也。……是其尘垢秕穅，将犹陶铸尧舜者也，孰肯以物为事！”</p>
+</blockquote>
+<p>白话：肩吾对连叔说，接舆讲的话大而无当，像银河没有边际，不合人情：藐姑射山上有神人，肌肤像冰雪，不吃五谷，吸风饮露，乘云气驾飞龙游于四海之外；心神一凝，就让万物不生病害、庄稼成熟——我不信。连叔说：盲人没法给他看花纹，聋人没法给他听钟鼓；岂止形体有聋盲，见识也有。这样的人，尘垢秕糠都可以陶铸出尧舜，谁肯把外物当回事。</p>
+<p>笔记：神人一段是《逍遥游》最像神话的地方，但连叔的接话才是正文：听到超出自身体验的事，第一反应是”狂而不信”——这是”知”的聋盲。这一问对今天的读者更狠：我们对”不划算”的事情不再吃惊，是因为想象力先被自己的账本裁过了。篇中还有一记补刀：尧治理天下之后，往藐姑射山见四位先生，”窅然丧其天下焉”——治世之君见了这种活法，把自己的天下忘了。</p>
+<h2 id="5-大瓠与大樗：拙于用大"><a href="#5-大瓠与大樗：拙于用大" class="headerlink" title="5. 大瓠与大樗：拙于用大"></a>5. 大瓠与大樗：拙于用大</h2><blockquote>
+<p>惠子谓庄子曰：”魏王贻我大瓠之种，我树之成而实五石。以盛水浆，其坚不能自举也。剖之以为瓢，则瓠落无所容。非不呺然大也，吾为其无用而掊之。”庄子曰：”夫子固拙于用大矣。……能不龟手一也，或以封，或不免于洴澼絖，则所用之异也。今子有五石之瓠，何不虑以为大樽而浮乎江湖，而忧其瓠落无所容？则夫子犹有蓬之心也夫！”</p>
+<p>惠子谓庄子曰：”吾有大树，人谓之樗。其大本臃肿而不中绳墨，其小枝卷曲而不中规矩。立之涂，匠者不顾。今子之言，大而无用，众所同去也。”庄子曰：”子独不见狸狌乎？卑身而伏，以候敖者；东西跳梁，不辟高下；中于机辟，死于罔罟。今夫斄牛，其大若垂天之云。此能为大矣，而不能执鼠。今子有大树，患其无用，何不树之于无何有之乡，广莫之野，彷徨乎无为其侧，逍遥乎寝卧其下。不夭斤斧，物无害者，无所可用，安所困苦哉！”</p>
+</blockquote>
+<p>白话：惠子说，魏王送的大葫芦种结出的果实有五石容量：装水嫌它脆，剖成瓢又平浅放不下东西——不是不大，因为没用，我把它砸了。庄子说：你真是笨于用大。宋人有不皲手药的祖传秘方，世代靠漂洗丝絮过活；客人出百金买下药方，转手游说吴王，冬天水战大败越人，裂土封侯——同样是不皲手药，有人靠它封侯，有人一辈子漂絮，是用法的差别。你有五石的大葫芦，何不系成腰舟浮游江湖，反而愁它无处容身？你的心还是被蓬草塞住了。惠子又说，我有一棵大树叫樗，主干臃肿不合绳墨，枝条卷曲不合规矩，长在路上木匠都不看一眼——你的话也像它，大而无用。庄子说：你没见过野猫吗？伏低身子等出游的小动物，东西跳跃不避高低，结果中了机关死在网里。牦牛大得像天边的云，够大，但逮不住老鼠。你有大树愁它无用，为什么不把它种在无何有之乡、广漠之野，徘徊在旁无所为，躺卧在下逍遥自在？不遭斧头砍伐，没有东西伤害它——正因为无所可用，哪里来的困苦！</p>
+<p>笔记：结尾两问是全篇的落点，说的都是同一件事：惠子用”能不能装水、合不合绳墨”这套现成尺码量东西，量不进就砸掉、不看。庄子不辩护大树有用，他直接换尺码——大葫芦当船，大树当荫凉。称手不称手，问的是使用者，不是物品。这与后来《人间世》”山木自寇，膏火自煎”的警告是同一枚硬币的两面：被现成尺码承认的”有用”，恰恰是杀身之祸的来路；这里给出的出路，是把自己挪到尺码够不着的地方去。</p>
+<hr>
+<h2 id="备注"><a href="#备注" class="headerlink" title="备注"></a>备注</h2><ul>
+<li>引文依通行本（郭庆藩《庄子集释》），并与维基文库《莊子·逍遙遊》核对；白话为节选读译，非逐句全译，个别用字从今读（鴳从通行本，或作鷃）。</li>
+<li>“小大之辩”到《齐物论》被进一步拉平：<a href="/wiki/庄子/齐物论.html">齐物论</a>。</li>
+<li>“无用之用”的代价面写在<a href="/wiki/庄子/人间世.html">人间世</a>（山木自寇，膏火自煎，亦是本站<a href="/wiki/社会事件/膏火自煎/index.html">膏火自煎</a>目录名的思想源头）；同主题的应用读法见<a href="/wiki/社会事件/方生方死/众生谢幕的反思与总结.html">众生谢幕：庄子眼中的时代、才华与命运</a>第二节。</li>
+</ul>
+
+        
+    </div>
+</article>
+
+
+
+
+
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19.11px;">留学</a> <a href="/tags/marriage/" style="font-size: 18.22px;">婚姻</a> <a href="/tags/writing/" style="font-size: 17.33px;">写作</a> <a href="/tags/ethics/" style="font-size: 16.44px;">伦理</a> <a href="/tags/reflection/" style="font-size: 15.56px;">反思</a> <a href="/tags/literature/" style="font-size: 14.67px;">文学</a> <a href="/tags/self/" style="font-size: 13.78px;">自我</a> <a href="/tags/%E8%89%BA%E6%9C%AF/" style="font-size: 12.89px;">艺术</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>
