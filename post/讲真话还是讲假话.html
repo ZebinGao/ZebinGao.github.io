@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>讲真话还是讲假话？ | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Test Automation","兴趣爱好":"Hobbies","电影、话剧、书籍、音乐、展览、故居与游戏":"Movies, plays, books, music, exhibitions, residences & games","足迹":"Footprints","走过的城市与足迹地图":"Cities I've visited, on the map","古诗词":"Poetry","收录的古诗词与读诗笔记":"Collected classical poems with reading notes","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton technique notes and competition insights","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷，以及中二病段子小剧场":"A long scroll of youthful memories, plus chūnibyō skits","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","产业界资讯":"Industry News","最新的产业界动态与分析":"Latest Industry Updates and Analysis","真空技术概论":"Vacuum Technology","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Course notes on vacuum physics and technology: kinetic theory of gases, vacuum regions, flow regimes, and pumps","等离子体在半导体设备中的应用":"Plasma in Semiconductor Equipment","等离子体物理课程笔记：放电、工艺与应用":"Course notes on plasma physics: discharges, processes, and applications","RF基础知识":"RF Fundamentals","射频技术课程笔记：传输线、阻抗匹配与功率源":"Course notes on RF technology: transmission lines, impedance matching, and power sources","CVD原理介绍":"CVD Principles","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Course notes on chemical vapor deposition: thin-film family, PECVD, dielectric film chemistry, and chamber cleaning","学习资料":"Learning Materials","产业动态、深度学习数学与育儿要点":"Industry updates, deep-learning math, and parenting key notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Testautomatisierung","兴趣爱好":"Hobbys","电影、话剧、书籍、音乐、展览、故居与游戏":"Filme, Theaterstücke, Bücher, Musik, Ausstellungen, Residenzen & Spiele","足迹":"Fußspuren","走过的城市与足迹地图":"Besuchte Städte auf der Karte","古诗词":"Gedichte","收录的古诗词与读诗笔记":"Gesammelte klassische Gedichte mit Lesenotizen","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton-Technik und Wettbewerbserfahrungen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷，以及中二病段子小剧场":"Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","产业界资讯":"Branchennews","最新的产业界动态与分析":"Neueste Branchenupdates und Analysen","真空技术概论":"Vakuumtechnik","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Vorlesungsnotizen zur Vakuumphysik und -technik: kinetische Gastheorie, Vakuumbereiche, Strömungsformen und Pumpen","等离子体在半导体设备中的应用":"Plasma in der Halbleitertechnik","等离子体物理课程笔记：放电、工艺与应用":"Vorlesungsnotizen zur Plasmaphysik: Entladungen, Prozesse und Anwendungen","RF基础知识":"HF-Grundlagen","射频技术课程笔记：传输线、阻抗匹配与功率源":"Vorlesungsnotizen zur HF-Technik: Leitungen, Impedanzanpassung und Leistungsquellen","CVD原理介绍":"CVD-Grundlagen","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Vorlesungsnotizen zur chemischen Gasphasenabscheidung: Dünnschichtfamilie, PECVD, Dielektrikum-Chemie und Kammerreinigung","学习资料":"Lernmaterialien","产业动态、深度学习数学与育儿要点":"Branchenupdates, Deep-Learning-Mathematik und Kernpunkte der Kindererziehung","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">讲真话还是讲假话？</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2024年11月08日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/reposts/">转载</a></span>
+            
+            
+                <span class="tags">
+                    🏷️ <a class="tag-none-link" href="/tags/reflection/" rel="tag">反思</a>, <a class="tag-none-link" href="/tags/career/" rel="tag">职场</a>
+                </span>
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>讲真话还是讲假话？<br>分类: 推荐文章<br>标签: 似水流年, 文学评论<br>日期: 2024/11/07<br>字数: 约 4798 汉字及 29 单词<br>编辑:<br>我想先声明，这篇文章说的事情，我没有明确的答案，即使现在明确，将来我面对问题的时候，也不一定做得满意，更不可能让大家满意。既然无法让自己和别人满意，我写出来干嘛呢？人性和社会的复杂性正体现在这里，做人做事的难也体现在这里。我的目的在于以下几点：</p>
+<p>给将来的自己看，将来的我想法可能会变也可能不变，与现在的我就形成一个对照，我希望从这个对照中发现一些问题，自我反思和改进。</p>
+<p>给将来的子女看，我的心路历程是这样的，很具体，甭说 20 年后，就是 10 年后的人，会怎么看怎么想，也许与当下的我会完全不同。这篇文章恰是一个证据，否则真是口说无凭。</p>
+<p>给关注我的亲友看，一方面写下来是我目前经过一番思考相对成熟的想法，但是，里面有的想法不是真的很成熟，我个人的见识和思维有局限性，我希望获得亲友的反馈。沟通是双向的，别人怎么理解最终取决于别人，但我可以把我的想法先表达出来，这取决于我，很多时候，争吵不可怕，可怕的是不把自己的真实想法说出来，进一步，双方互猜，越猜越复杂，感情就这样猜没了。</p>
+<p>提炼出自己的生活原则。作为人，有理论说人是社会关系的总和。在各种关系中，讲真话还是讲假话是每个人每天都要面临的选择。它是一个基础性的问题，足可作为生活原则一样存在。</p>
+<p>要不要说真话？什么时候说真话？要不要讲假话？什么时候讲假话？看似毫无疑问的问题实则大有学问。</p>
+<p>毕业五六年后，我才发现，在具有中国特色的社会主义社会的大染缸里，说真话不是一件容易的事。也许有人立马要辩驳我，这不是中国特色，其他国家也有，那我们只好详细交流一下了。今天就来谈谈这个十分严肃而沉重的话题。这是基于我最近看了的一点材料，基本上是别人的观点，我只是将它们捋在一块，时而插入一点个人评论。根据以往看书的习惯，先摆一摆别人的观点，再结合我的经历来谈。</p>
+<p>回顾历史</p>
+<p>我们都知道来自季羡林的一句名言 — 真话不全说，假话全不说。巴金晚年的著作《巴金随想录》 中的真话集，是集中地讨论这个问题。钱理群在《钱理群讲鲁迅》的开篇第一讲「我们今天为什么需要鲁迅」，直击讲真话还是讲假话的问题。许子东在课程《中国现代文学》第 8 讲「文学与政治的矛盾」，再论讲真话的问题。许教授把讲做人和做学问联系起来了，这不同于一般的只讲知识理论的大学课堂。季羡林、巴金、钱理群、许子东，这些著名的文学家、作家、批评家对社会和人性的观察很深。文学研究人性和社会的复杂性、多面性。作家借助小说来刻画，成功的作品将社会和人性表达得立体又深刻。</p>
+<p>第一个人是赵丹（1915-1980），赵丹是中国电影史上非常著名的演员，他是电影《武训传》中主角武训的扮演者。建国后，也是这部电影，成了毛主席在文艺界开始知识分子思想改造运动的导火索。这个时候才刚刚建国，从 1942 年毛主席《在延安文艺座谈会上的讲话》发表以来，没有几个人会预料到这个讲话对建国后产生的影响，赵丹及拍摄电影《武训传》的导演等，乃至整个电影界、文艺界。1980 年，赵丹在临终的时候，讲了一段话，一段真话，时至今日，振聋发聩。这段话全文发表在当年的人民日报上，流传最广的一句是，管得太具体，文艺没希望。1981 年设立中国电影金鸡奖。1</p>
+<p>第二个人是费孝通（1910-2005），晚年，他对自己当年带头引导知识分子做思想改造表示忏悔，对不起知识分子。</p>
+<p>第三个人是巴金（1904-2005），晚年，他最为人所知的是《随想录》，特别是其中的真话集。此外，就是他的两个遗愿，其一是建立文革博物馆，其二是建立现代文学馆（已建）。</p>
+<p>第四个人是钱学森（1911-2009），晚年，他说了一段话，一段真话，“现在中国没有完全发展起来，一个重要原因是没有一所大学能够按照培养科学技术发明创造人才的模式去办学，没有自己独特的创新的东西，老是’冒’不出杰出人才。这是很大的问题”。这段与国家领导人的对话也刊登在当年的《人民日报》上，后来，有人归纳为「钱学森之问」。2</p>
+<p>第五个人是黄永玉（1924-2023），晚年，他在《黄永玉全集》里，发泄了对江青、四人帮的不满和对黑画事件（画了一张睁一只眼闭一只眼的猫头鹰）委屈。以前不敢说，现在都说了。这些知识分子在 50 年以前从中共身上看到的希望是建立在对国民党的绝望之上，很多人并不了解什么是真正的共产党，以及共产党在将来要怎么做。其实，他们既不了解国民党也不了解共产党，反而是一些极端私人的事在其中起了关键的作用。</p>
+<p>第六个人是陈其钢（1951-），晚年，他在自传体书《悲喜同源》中，讲述了自己的从 50 年代到现在的经历，有很多对文艺、教育的真话，对文艺界的批和评。</p>
+<p>这些名人有一个共同特点，就是这些人在预示着自己可能不久于人世的时候才说出来。既然要死了，也就不怕了。许子东在《锵锵行天下》也表示类似的想法，如果感觉自己不行了，就把想说而不敢说的话给说了。</p>
+<p>回顾自身</p>
+<p>在事涉毕业、求职、薪资、晋升、夫妻关系等个人核心利益的时候，该怎么说？再具体一点，假设要出一笔钱来帮助一个朋友或亲人，但这笔钱拿出来的话会影响自己当下的生活质量，拿不拿？人家问你借，你说有没有？要讲真话还是假话呢？诸如此类，应该是广泛存在的，无论富贵贫寒抑或阶层高低。泛泛而谈是没有意义的，下面就一些具体情况来谈。稍微想会儿，可以感觉到情况会很复杂，为了简化问题，抓主要矛盾，下面以是否说假话分四种情况来谈，分别如下：</p>
+<p>知道是说假话，但是主动说假话。<br>知道是说假话，但是被迫说假话。<br>无意识或者潜意识地选择说假话。<br>不说假话也不说真话，说无意义的话。</p>
+<p>事例 1：不会（懂）说无意义的话<br>最开始的时候，我是不知道怎么说话的，没见过世面的样子，和所有农民家的孩子一样。有一次，我大约是读高中的时候，参加一个亲戚的酒宴，那个亲戚是主家，开席后，他走到我这桌，拍着我肩膀说，这桌交给你了，招待好大家。我惶恐紧张，不知道怎么招待，全程差不多低头吃饭。每次过年间去他家，我们都是穿戴整齐，去到一个和我完全不同阶层的家里。开开心心地说新年祝词，别别扭扭地被当作谈资一样的接过红包。不管怎么说，对我这样一个农民家庭来说，去到他们家也是长见识，也是一种激励，激励着自己好好读书，我得在别的地方做得更好一点。</p>
+<p>事例 2：说真话不说假话<br>刚读本科的时候，在一次专业导论课上，一位后来教我们数值计算的老师，她当时手臂上还带着孝，很特别，我想不只是我，其他 / 她同学可能跟我一样印象也很深。导论课上老师们一般会介绍一些学科的特点，侧重通俗，有的老师会推荐本科普书啥的，比如高等代数老师推荐的《什么是数学》 3。这个老师在专业以外，结合自己说真人真事，她说，她的一个学生对她说，只要能毕业，条件你说。她讲了作为大学老师，在北京一年的工资不够在学校附近买一个厕所的，一个能躺的地都难。我觉得一个能在公共场合对着学生说这样真话的人是绝不会在学术道德上犯错误的，她的那个学生后来如何，我不记得了。她是我见过的对诚信最认真的大学老师，每次监考都很负责、很公平，这样大家的真实水平就考出来了。 她还说过这样一句真话，不要和组织对抗，不要和掌握你命运的人对抗，我现在还记得。</p>
+<p>在硕士毕业论文的开题答辩过程中，我的表现可能是让老师们比较满意，我的导师对我比较放心。之后，我去找实习工作或做别的什么事，都比较自由，属于放养状态。这就让自己大意了，准备不足，为后面埋下了雷。毕业答辩前，论文要送外校老师审阅，期间，导师在邮件里也提了一堆修改意见和批评，同时抄送了其他老师。我看到这一堆意见，心里有点着急了，对其中某个修改意见表示，我不会，老师没教过。这是实话，真话，但是，给导师的感觉是找借口，还怼了他。虽然后来论文修改了不少，但还是延期毕业了。延期半年，继续修改论文，做了大量的改进，第二次答辩，顺利通过了。</p>
+<p>我记得第一次答辩的前一个星期，我嘴唇突然干燥破裂了，直到答辩的时候，也没好。后来，我知道这主要是连续一个多月高强度的精神压力导致的。第一次答辩的现场，我没说几句话，就被强制下来了。虽然我对老师和其他同学的提问都仔细做了答复，但是大错已经铸成，答辩不能通过。现在来看，这个延毕的经历也是一件好事，好就好在在做学问上没有自己骗自己。</p>
+<p>事例 3：为了工作饭碗，被迫说假话<br>后来，进入某大公司工作，第一次呀，部门领导线上开会提倡员工讲意见给反馈，一律匿名保护的。我因为刚来，新人对环境的敏感度与老人不同，我就讲了一些不适的地方。我以为是匿名的，就没关系，哪知会一开完就有人联系我了，要我具体谈谈我匿名反馈的意见。我是懵的，当时，我因为手头上正在做其他事，就找借口拖了，后来，他也没再找我。</p>
+<p>还是在这家公司，公司每个月定期收集大家对团队和主管的看法，也是匿名收集。主管对大家很不满，因为大家对他的评价不高。但是，他又不清楚究竟是哪些人对他的评价不高，所以，在小组会上，要每个人当他面把调查问卷中的问题再说一遍。结果是两个调查结果对不上，整个小组没有一个人说不好的反馈。再后来，在多次会上，经常对大家搞批评和自我批评，人人表态、人人过关，私下里调查对其他员工的看法，整个团队内部的关系很紧张，个别老员工和新员工实在忍不了了，不给他面子。</p>
+<p>在这个公司里，于我而言，确实是短期内涨了很多见识，真实的职场比电视剧里的职场精彩太多了。我不仅学会了被迫说假话，也学会了沉默，还学会了说无意义的话。但我始终保持一点，不说对别人不好的话。尽管这么做，可能对自己没好处，人不能为了自己得好处而在背后说别人的坏话。</p>
+<p>事例 4：出于礼貌礼节，说无意义的话<br>每当过年，除了疫情，只要回老家，少不了要去亲戚家走动。一次酒桌上，主家的亲戚朋友都在，酒过三巡，聊起他家的别墅。跟原来的土砖房相比，别墅的朝向做了一个变化。他谈到他家前面有一栋楼挡住了他家的视野，表示有些遗憾。我故意说迎合他的话，想着他家别墅好的一面，比如背靠大山、依山傍水。然后，他说了一些风水相关的话题，我反正不懂，也没多说什么，陪着笑笑。</p>
+<p>中国传统中对风水的讲究是很在意的，这种讲究在宫廷是正经的环境生态学，流传到民间剩下的多是迷信，因为本质上普通人没资格没条件讲究。民间没什么人真的懂环境生态学，而宫廷皇家有专门研究环境生态学的机构，比如工部、礼部、钦天监等，他们联合起来选择天时地利人和的地方干工程，讲究山脉走势、视野开阔、水汽云雾、藏风聚气等等。在这种事情上，我总是相信古人的智慧，现在的人要么不懂、要么短视，多是为了攀比和利益而已。有三个地方体现古人的智慧，一是历代留下的山水画，一是现存的皇家园林和陵寝，还有散落地方的贵族建筑。</p>
+<p>事例 5：为了攀比营销，故意说假话<br>找到一个自己的小空间、并且努力营造之。这个空间不能建立在虚无的基础上。什么是虚无呢？就是依靠互联网工具来晒，晒自己的幸福，比如逛了高档的商场啦，充满艺术性的画廊啦，人满为患好不容易获得的门票啦，以及高不可攀的花园餐厅啦，其目的往往是在虚拟空间营造一个和现实生活截然不同的人设。关于这一点，我今年发现一个极端的例子。</p>
+<p>去年我把几年来陆续买的书寄回了老家，特意叮嘱爸妈不要打开那些书，除非你们真的想看。一年后，我鬼使神差地不知道因为什么原因去看他们的朋友圈，结果一条骇人听闻的朋友圈动态赫然在列。内容如下【硕士研究生毕业走进社会后所看的书，一个书柜放不下】，再配了一张我妈在书架旁的照片。我绝没想到他们把我六箱书全拆完了，因为我特意叮嘱过不要拆。拆了也就算了，如此不提前告诉我的情况下发文配图，让我很生气。这绝对是不实之词，有的书我确实看了，有的书拆开了但也没看多少，还有一些包装纸都没有拆，我肯定我没有看过。那拆箱了后，他们有没有翻看呢，后来，我了解到一本也没有，倒是热衷于翻看里面有没有隐私小卡片。这种事，他们做的不是一次两次了，我极力反对父母这种过分的控制欲。在家里，毫无父母和子女之间的边界感，这是极为不妥的事情。本质上，这是将子女当作自己的私有财产，而不是一个平等对待的人。类似地，这种事说过不是一次两次了，要么像这样炫耀，要么偷偷地查隐私，还说是以子为荣，关心你，这是合格的父母吗？不知道这样的父母世上还有多少？</p>
+<p>事例 6：报喜不报忧，无意识 / 潜意识地说假话<br>我这些年，离开家到北京读大学以来，差不多 10 年时间，期间，电话联系多是报喜不报忧，这两年才认识到这是一个特别重大的错误。这种谎言为什么会发生呢？而且是自然而言地选择撒谎呢？长期以来，出于不要让父母担心，掩饰自己过得不错，遇到问题自己能处理。时间长了，他们会觉得你过得很好，要你怎么样都理所当然。去年，我和一高中同学在春节期间吃饭的时候谈到这个问题，深切地感到这是一个共同错误，给自己带来很大的麻烦。</p>
+<p>一点总结<br>一般地，我们应该讲真话还是讲假话？讲真话。我们会不会碰到讲假话的情况？会。会不会碰到必须讲假话的情况？会。此时该怎么办？如果讲真话会受到惩罚，那就讲假话。如果讲假话，此时是否有意识到自己在讲假话？如果有意识，说明人的外面染色了里面还没。若没意识，那说明从里到外都被染色了。尽管，我们对社会越来越绝望，当代历史学家秦晖说，怀绝望之心行希望之事。就个人而言，我们也要相信讲假话的时代终将会过去。我们还是应该多讲真话，少讲假话。我回顾我看的书、博客，我发现我比较喜欢字里行间流露出真诚的文字。我不喜欢煽情、华丽的文字。可能是最近伤痕文学、人物传记看多了，才有这么些感慨。</p>
+<p>《中国电影史》读后感，《武训传》观后感，高华《重读中华人民共和国国史》听后感。 </p>
+<p>参见百度百科词条钱学森之问。 </p>
+<p>应该是大一，所谓专业导论课，每位将来给我们上课的老师都来给我们上一次课。 </p>
+<p>ZebinGao 9 月 30 日<br>这个问题，我和AI进行过深入的探讨，我觉得AI也可以给你思路。我的基本结论是：在权利和身份不对等的情况下，谎言是一种自我保护。</p>
+<p>XiangyunHuang 10 月 16 日<br>是这样的，底下人基本上都会选择说假话，否则，就会被动或自动离开那个环境。</p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/%E8%BF%9F%E5%88%B0%E7%9A%84%E5%8D%88%E8%A7%89.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">迟到的午觉</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/%E7%9C%9F%E6%AD%A3%E7%9A%84%E4%B8%89%E5%8D%81%E8%80%8C%E7%AB%8B.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">真正的三十而立</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19px;">留学</a> <a href="/tags/marriage/" style="font-size: 18px;">婚姻</a> <a href="/tags/writing/" style="font-size: 17px;">写作</a> <a href="/tags/reflection/" style="font-size: 16px;">反思</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/self/" style="font-size: 13px;">自我</a> <a href="/tags/art/" style="font-size: 12px;">艺术</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>
