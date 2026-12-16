@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>得说清楚 | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Test Automation","兴趣爱好":"Hobbies","电影、话剧、书籍、音乐、展览、故居与游戏":"Movies, plays, books, music, exhibitions, residences & games","足迹":"Footprints","走过的城市与足迹地图":"Cities I've visited, on the map","古诗词":"Poetry","收录的古诗词与读诗笔记":"Collected classical poems with reading notes","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton technique notes and competition insights","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷，以及中二病段子小剧场":"A long scroll of youthful memories, plus chūnibyō skits","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","产业界资讯":"Industry News","最新的产业界动态与分析":"Latest Industry Updates and Analysis","真空技术概论":"Vacuum Technology","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Course notes on vacuum physics and technology: kinetic theory of gases, vacuum regions, flow regimes, and pumps","等离子体在半导体设备中的应用":"Plasma in Semiconductor Equipment","等离子体物理课程笔记：放电、工艺与应用":"Course notes on plasma physics: discharges, processes, and applications","RF基础知识":"RF Fundamentals","射频技术课程笔记：传输线、阻抗匹配与功率源":"Course notes on RF technology: transmission lines, impedance matching, and power sources","CVD原理介绍":"CVD Principles","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Course notes on chemical vapor deposition: thin-film family, PECVD, dielectric film chemistry, and chamber cleaning","学习资料":"Learning Materials","产业动态、深度学习数学与育儿要点":"Industry updates, deep-learning math, and parenting key notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Testautomatisierung","兴趣爱好":"Hobbys","电影、话剧、书籍、音乐、展览、故居与游戏":"Filme, Theaterstücke, Bücher, Musik, Ausstellungen, Residenzen & Spiele","足迹":"Fußspuren","走过的城市与足迹地图":"Besuchte Städte auf der Karte","古诗词":"Gedichte","收录的古诗词与读诗笔记":"Gesammelte klassische Gedichte mit Lesenotizen","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton-Technik und Wettbewerbserfahrungen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷，以及中二病段子小剧场":"Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","产业界资讯":"Branchennews","最新的产业界动态与分析":"Neueste Branchenupdates und Analysen","真空技术概论":"Vakuumtechnik","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Vorlesungsnotizen zur Vakuumphysik und -technik: kinetische Gastheorie, Vakuumbereiche, Strömungsformen und Pumpen","等离子体在半导体设备中的应用":"Plasma in der Halbleitertechnik","等离子体物理课程笔记：放电、工艺与应用":"Vorlesungsnotizen zur Plasmaphysik: Entladungen, Prozesse und Anwendungen","RF基础知识":"HF-Grundlagen","射频技术课程笔记：传输线、阻抗匹配与功率源":"Vorlesungsnotizen zur HF-Technik: Leitungen, Impedanzanpassung und Leistungsquellen","CVD原理介绍":"CVD-Grundlagen","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Vorlesungsnotizen zur chemischen Gasphasenabscheidung: Dünnschichtfamilie, PECVD, Dielektrikum-Chemie und Kammerreinigung","学习资料":"Lernmaterialien","产业动态、深度学习数学与育儿要点":"Branchenupdates, Deep-Learning-Mathematik und Kernpunkte der Kindererziehung","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">得说清楚</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2020年05月31日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/emotions-psychology/">情感与心理</a></span>
+            
+            
+                <span class="tags">
+                    🏷️ <a class="tag-none-link" href="/tags/ethics/" rel="tag">伦理</a>, <a class="tag-none-link" href="/tags/self/" rel="tag">自我</a>
+                </span>
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <div class="hbe hbe-container" id="hexo-blog-encrypt"
+     data-hbe-format="4"
+     data-wpm="密码错误，请重试。"
+     data-whm="密码错误，请重试。"
+     data-salt="e3601c4bf2081a76058662f1e11e96d2fb683191bd6751f89347e40f21f43acc"
+     data-nonce="cc0b62337f274c4193dba87f"
+     data-kdf-iterations="600000"
+     data-auto-save="false">
+  <script id="hbeData" type="hbeData">
+    ff57398966c95a481de65e83765c0fd14bf7b71e006fe9a9b4e9b280d29fea88d9ce262ce3580152f2a1be32476cca5b57924f199124dc6330bddbecbdcd37152cd52c877ebdfd632e54b2931ed5a205805a498d7fbc0717fd1efd3f49b235326f1bde98dc77635acff13c6ae5dcc6bd8c8d0257588226d887207a17d0b3adbd1d68bfd482b135cde9597239f6f048e3c89722e6515869af57991a33c8fe444c80e469022de7b08b50b2a00e3650f7dd055e2be15dedae74e724ebf600d83f20b5098b74b3a037b00a6f1886aeb60fc5a60697bb798d3223573e68a75ecb7aae371653a795f7f29abcb9c20fa3fd89d39e8f238ec6ef3651bb0a3f5053988d3314f91813eb5a3c462e0207d7d40a309aa775a06224686849e98d1f1fb9bca56f10a978e3c37f0970b2588c1b1c0147cd67518ad052253952053e1989d0cf3e830184fc451346817ac9f874be497f6c0ec408d6d95d955831316ce869774e07a153ad3d93139c29eec2410a0af5604fd5d39f2f6f914581f6b1d103f404c76e11122731d995209bb105d402158911727d7c5a9221b5c2de42180022ef4fdbea0fdcdece907765ace6c784f734cecfde016dd9c1facf938511c8b2e826054ebdaed3f402665dc7606d2526f8d81b13564590b788021f6dddf1c14ad34bc38d4099d65b47ef1cc4031019e5dc961f481841af2ea99b571567a19955c84548d4bd751bfcf6affb829cd19a79a8af2a70c6ee99f08155dfeb4dd50152416017188d74c3d0cad17c3e7b49b03f28ae9fca8c817684b3024755893977b63d1e7a0d36c38eb468c8c70c617ea36a23ca102cfbee42dd287b58684f3e1a742b059f8b627ca519650226ae1c8c666f7ea133f687903da3336d4c7e9d170d15b458b952dd44747c1306ffec01b2a4c8dece9d54f6432b955177a81ca72191186c266b89a86a3964a85b576f2d07e95b767f12e00b0135adef95879ebda906dab26526ace4def74896c565d81cda99aa15e65438464612dd290d2eb1873417a6f0cfc74866065d9d892243baa28b8f69b69811372ec49bd45e6c14fa7a3434c05065f90a17baa6244d9db109b6a87d2b646f345b8dc26d69e37fdc8b37c0ec572f87d8d38f179bd33a087c2b06453552c2fe9264d58224a4c7553040118801b2cc6d59055d33554a4e94227f0dd9c3479885d65233aa22e7a746f965d6b896529cb74b3ae19019c1b5d6cab0f714d710398cc69b3163d41c67b1ef50f6714291b45192a6aa1decd1c311e8c11a055403c290be255aae7f9b25793cc98be9844c8a98c73be362f8035fa795dfdb74daaf32aabad26e7bc433a1b68384f194eb55acfcdbae1e3aa0d74dfef2016a5ddb796a3da57cd3873009eb233ec3b7125f314a53c45898f97c058e48a8da79b3201ea1e0f2007e821bbe9f78602fd1a0cd4909bc5ef2cfd5be0bacea4bcdbcd5125409f7c344377fabf4e95b278697a55a0ccfe1ca890a7de162621dbe7f6514f78ada40ee62a53d3d11c5e5d6e3bc2db0f05005aed2a5fd9bc1a59cb759231695bdb38d8d3baf6b0daecf46e373f281ca3dab9d934fb46b73efae93a0bdb536e6cdbd00260d686fba7b2c9880624ea20dc8ca600259a5a909f89d2a433c135e960a8f0f9325c81bc6d7bd7131c1f9e5e2d5ca3ebb8800b3051c604d8956683d6716904038e3f1e86ee32b2a1d64cc891f6871497eb76f6e3eec0bd4eb14bbda9a4228adde60558458453067dc0a584a12a753bb73c4ac49c6e01c0f54d8901dc26f92b56cdf4919644f12862c934894b452161a581103c9886af41f36085a3dfb86de965c67b7b87c1addf44d0b30526089e6f016a321c381af8e53f36ccda0fb3bfba329cb1c4ecd82006eb19e5854d3cbbf603a0e5a1f37dbd1aef89ae5efbf2b426ab9b6860eb6bb2c9ed9d7988bbe30c5293b7bc88d1803774886665c01990f7aaf8cad0f81c38a2b355b1d449a908fe6c8ce83a4bcb825d90dbbd865cc7fda938181feb5bcb5b767ae41a06c46f09174a5ca3cb0ab515cd384aebc5445ffb6b88a137cdb544ff9fab3804f3bc2a11198bc095482377f3ecfa6e46bf4b1f22332bbf946f5c16371fecee11a6eea3c0aa56ddc323190848247f6e09facbf6f2d7469bee8ae9aa679dbe21623a35981156bcfe21bb29762ebe8b3c7c3a35c414a81b8e3561b84012f713d50e8109bd7eeed822b3d7800d20b0349041acb256e2eeca44741534f614cde12e45887f88db992d3a7dd3aa4b7fb96fc5c4113a2638a012a7471c815d0c3e8bf5fa82ae103b7028f31d40684ab37ad3732ed5f8998d11925b3694fad62439b3585cc7882f636a3578b2408a05432efc378666bbf3bfc3be1b141a5eb43ca513941f5ec7661fea5e0b1cb6506dc31f552a3a5cbb06bf6b45d006b6af4d12ffd4ce43c8bed8be47e7407ef84af9be6b2e9ad1381af86ea1de1656e619461489383baa5320cd979d259abf7917e4e172883b52f9067e35fc9ef97af8231e189b23aa459cfd9d244d7270f098db1f614e1ba8f6c654d2caf0fb9773dd17b8f61e75abc5ec72f81a700b8ee29a8eaa4fdee2d7ef42957e935a4f612f54e318b8b05d62d90fa8d63f07cd2b9e271354bfad6f278e3d3ae7a24106b55f4ea7cfdb665eb5ba6edc1ee3e1aca8c15ab38e24727113474105a85c434a0c0ee0347b33b64a7253f8a71dc771406976ea88f01e05d838de1a9b231cb76a5ba5e750f6fdb9c757a4bd52426c09e8e0aeddc70a682a48bc3e3d3555ed334e325a9fbda57c750f0df9760f2bca74a280ce2597e8e6fcf49a57bc8958b5a64a5ad1ef4945153ce413a87513f5db095489d905ab05c311ac4c6709ec02ed9c2016298c13a5eb9a84459a732f8d65eaf3f0c4c90cd7eb80b8c3cc49070665055b55426511670e10004d328e699670087f52709929b5c3273e6d18bf8f7d8bfae655d8087f4abe8c45afe4e04b3ea24f1957aa43f51b958db8dfadbb2cdab59bb8f57c5f03465b3127d01c98137ad812e51e65051f43a3e7db824d86462f6181998a42ae0df9276f737c7a03b90a8c73147c5a2d726aa866d2db37be9762f7edca1bb37327ef4bb5365d003e370adb25f8a86ed6260c311f6f66391a30855b33db40d02ad025f54ba03422a6ef5a6866711845e0b3c68e39b01d381d0e5a2afc0bd58f013e5a45986efb35233404ceb0562d10c700edc8959f98fd31eddf004e4d05dad4d0fb7f362fa79fb51fb7f316aac3fc51c90b539dc739a4ec690ad5c54cd1a18f14f3bbab5c22f20cb06afc5e08e8b694c084252629d466dd82fd6c358c96268b8ec1e66d283f8887024d5ae03c5dfcfceb62f0118cf7035662d03def7b2d66aa143793640e5dd5481da1924eba88b64d619912d43ddc78025e2b72a5879ab57de37cd4d925a56cb70d180614d8bd0af6683648d4da9ce701387501c2ee3abb65d3d77649577848cf21e45feafea5a25ba1f9da6b381ae8bf369563ebc69066edb7921d7c9ab84b74185870768cf4df8efbe2c3e8bff5b6a9e6874fd44e9b70e37a9ff2e159774fe9d3988ce556ae9ec687b9051ceb9c83a095e5759be27ab4cba99f652df706504ae9765d2c028ac2301699882d4decf8df4bc868b2804956cbb46bc673d36c3f848ec23370c4b8b22c3fe00658ea17a4168dc273117dcd06dc245ab3c7cd22da7354dc87a658bf2838c36e00f3a6b7458bfc21324a3d7f96cfa82e6df1ea9ecc5afe7d9a5d0eb26285f65097624bdde58f69dcbbc3ba5e739345fdc65f7ee55a85c6070da030c810c17708c1083e74580ca96e14e065ca355d791b19115fce5d223029248f4ab1369720ca420ca8ae7f0ea09c9c777ed7992329f46864cdecdd6c48ff797c80bdc91f692c4bdd034fd7235d416fe5ac4905f0f6487271d428e829284d19901518e027a05e0b0b9ed91c84dd812cf2d44bffa94d067f12e4d7ce0d670bf1684b38283c4454624c8ad4b55309770954257ffb909815b6be078563467239675f6461aede58608798e647ccd1e9e3f1cb7e4202d68d1a44a61245e9fa89be81ba5c29715daef3e5fd02820acd3a344d0d82c1e1805854bcfc16af39987cfbe0189a7738b0a664461654e4da72e759c08c10dd77c1e3de438975e06757f6cf728cacd34c2369f0bf2d3d3ddc9209714bff1e5f1a65c094a94f656ebc8ab50542f8481352cfe8533f77a3fc2e2bbaea2fe1d19319bc9864d558dd607b4d384c8f09c25f0498b71b92ab516f799fe3886cdac25ebe5ee9c2f764a33a2da6142a99359b224300376a034003ba887fae3f40aaf4187f48fef90a550a3820282138c63344628bf5dfc1100147db6edf76ee1a124b4879964a21d3d398eb8fe6980e52b7a2fdc56553686a7566fcf4a03bf96435625115db187fcbb1377b63be224b2f657577e13223f4e81f71eed45d352a019e78173a4132e475961e9a09c508326fb9911099b64d818fe932e363cdf138b5c0b9551eb8238158c6cd687154db380687f9a2cda3d8b48a48d543ecba4c9bd37b4b3ab830f232dd8abf4adad81c6f990b904b147a001287ecca6e62f86a2435733c1696720bf77e3099a38703aa5b8d77af1138907e2560d5ef54daaffed2c56fb2ea16bf15078c76387bce8e91e2c3768dc67339d0a50b5d72cfe95dcd2504004897753c90adef4fab3508e9de70ec0dfdb8b8a429ad7ebf421836d1096b8be01f04fcfa2812014da341735a479b726c3a47d095e440e7329aa328cab11f71ea39e2470fc6f81db254355f2b8102c063d368c2f4bf22ef78c39e594309f616b9e353e6d1787dd1b8908bebb1962715f65980b3a2cf189ddb245b77287c3c294b849d3b9a4774b0ea543c1bd6cc1854d567b279e11b8f29419f56e1113f3649c8ffd92d09f00fc49919973cbe862931e80bda7a266e0ce6983d96adefd485e33db23c703d02ee403f8485313bff5b36b74361bd8c0ed91dc314068df3273972bab74fcdb0682c89c68126eab93572be58386fedd1f0ffcaf3b3b224aa5986ddbcdff3dde3346cc54d306da04c1f696511843b7ff117875d4d74264050077b9d08efd448c88860cf4f3c627970c9f1402460a5a516d5d767207462ebb2696c82886e4e451ef182cbc459a90b1843c77dbbc320f85e3987845f9937d808557fa62902460bb77811aa100f43afb0daa2ee2cbd329848449c28924789a20650a7d502950f5bdf2d46df5ed4b4b8b617b6131aa4023e11284077611cbc2f841ab56ecde6daf8139303bd6b4ea91b540fd7008392f11c7cc12183fb8d06708875994e36946ac3c9cd3dfd5bfd35da78dabe3fcb54b2b78a5bf773bf2d6e5869350f0144b3ac2ea9c5930768826644a076d28e70a579021bd351e05bf6ca6efea6dea6f23fb6e9e914a46fe70d196892bbb282cbaba651b2b729e1e22c42ecb4bcbb9a01eeba9dea96dd3831437e8cec5a9b3d0c402ef3a0426c51ec91f40b51930ce5dad350dbb744f43a2d5bca338652ab5df60033d50c3fadb6506598b0fa9d3a90d7f3d0839588a6b96173336f9526b10e14e7383d52e724bce5c048a9e3291a6596b3b25f11622bde938320236b01c3924889f395aca0d368602494a24249e06a3aac067d598c80301c5e38a9c8c377467e919e0ed9f92b19af61eebd0a02ef6d3929a0737b8007130ae033a7452334d28f8544e7e49c092e301bd4f30f5eaf017f3c51998e53f4ab21b3d9d09643f9aee59f725cccdd143ff4f9394c26d5771dec4258217426942af5c4413b0c35b4d9cbb01b83b493a28049c38f503eeea307f1a0ea7c214713db9a9954f6a67013c25eb8a670af44d8b369fc1cf92b65f2b53dca9a6ba1ccc063e6d1d1cf7cc0fdc49e777cd09c5110ce1b7cd9749524079fcb80374977e435dc9597d88a393819d59fb8ec989920ee11890ec9e111a65a3a6791a0fa246720f7db3cc47bcfb42a2f8fe512280bb61443c85641f64eee1250d4ea6d13cdda2a4ca306005c8c423ddd2b7248665d2b133866e6613ec667a15e2523e52d6706e96d9e81645a0558ad4f86c7877e58494b2e09b501d8817e58a21facbf247a757196df268abbeaf791c1b575cc7a06af0607fdc1dd7a41498dff8017f28d43480dab73a75faf97ebbe859e7d8e5e429392872891ce7b73b953cd0198563e69a89347b8f8dbe9689d0a74c1a865cecad279d9aaf26142abb12d8b5991c501e0837eb97906849958f9541cff41124b42706fe2ff63e6ffe8e0377d078d4b930f787db0a95f6dc6243cb9d49ba079c4cdca3e3b118561cfe81ea3f345f04763893d20022e548a4a4b5d30fb271b28f60419d5ba814234470bf8a6fddbf8c0d02328d4e6aff13d488083d48b6bb1993ae988f823f0638ad04eea0733c3704fa4de30b2e8e72f4f7e43e155dfc8f9c23f1b5ebc210a1b7d394f07bbe8d1af03b7bf421257678205b7db0b60c21d0b6d9e0bb182ab4cca14774c7ee14c82d4f8c75b76147c2c5ad74f01aa941f70068a2ff6a9579b08482d708f5fc0885e5bb8745428362893aed0ceff1236049bff8a09e7e9e0ff5efef1a6db9acf4a688dcd3305f9168ce6626af0c23593fa3b3cda4dc02f938a1d10df908a9628cd48fb1d9ee9515f6171e25be111b9191c6f740c89b26b46aa2d69ab4e020b59be340472caddb808bc7fdcf05b60985269ad4166e41df60e169a598f4f17a14b88ba2a27eb003b4dd6a31705bda8ffcb08f360641cdd3241552353b74dc5537e7f1d8af00e74455615eb316733ce6eb015377b1c6143d43e3dc584d372be8b834239c4b495e8104a0fdc3c42b2890fb19d54d65eac4169db45449595307d06f3b59f9f50b73ad1715d57bbde3b5241e27db8f15a25b11d94814706b6635306e41b82b0237a12da04d5a8044afd8b8d3a0f208f02228aa7a410403d50f8e74cbf20bd00861facf679652b377d563764a9a6967cce4de48213c08f431415b4bc6f78d623ef928b7d9521992d7eebb4bbeab31c8c082f052b93c074458f093c861ce15a955548856eed72051191543dcc109b95f8d70d4287f784e2b94503b2603390b150c9554ef6dcaa4892c0223dc76a997a69b24cf516656030ddc2d0095009b01d8a402b4a1edc37c1664dc623e4565186213c3bb3c011769db6a9212975d507eaf6908918bb1d79c269ed5c8f0bb0badc6ae3f557fbb28f24911a9926e79ba277cffd9df1e503cbd01e1aa8f08c9cfa4ed6d6e6ff1ed763cf954fdc775e9b1282f6c68d2e7df2aa9dca495ff87517e76f43364d17506c1d9862e0527492738c8d49a2bb0d872b1f0a7cfa6ca666a3411319c3766528c42e8a6a460ec55713052ca3188dc499ea293511b6fde010d709370f7e92d47bc51a15e20b0744e4a84f406bc1909d60d79db3ba0a0abb55839da18eb0f42317d7ef26d7f06f142b7c0576d1673b46b808ee07951119e991ca9d62d0a8f3598eedd63ecca4257ed9eefb64c1e8831150eb8a369186d99a8618cf2c98dbd5af9cde9ed5d39b04ab2b9734f7482131c0685de97b80ea9e5dc38a77128a2d303a9537b37e76827b99c93af5680cd990b1cb23ff3e25dedd505d055201e3411090739ae2e3e810b9826d6fb913c409255ee518fb6e0096b7fdd815de70ad5956332543b5530ad96fb61829293045acad7f6977350ae676e5a91b913c171d37a4cfb9298cc42c0b4705f26e62fdf6409292dcbdbb0304209d82d113bd3a96f7ce8915b6f2ca27c4d481834dab9a04213710b7d57fcbdd47d8cd4ffed27d438027f0a89531b59a7ea3e36b32bd55578ead1aa505022ad8939bf1f844735514e85a334b25ff65bbdf3a43322ce00b66b33c45d4dd91f35f03fbee7fb6e1b2438e62aeaa64f6d01ed7a65931aca3cf8e415c56cc9f41d66e680e5d2c57be7cf4edda2df7403512f2c07286c8513590a30049f178ab4d65b27734051c9f8d8f57abdc4e6b2bc09667c73c087b48b269054e2d6636108632654fcbee3de8fa6e64d92653e6bb5687d7cb5bf568f2b4d3431524baca8a13186c8fa3eb0b59add705ec8f15df882df637179df722a8df268f21d585412997735de117024724a42863fbd6851f52b161c31bb149cb90e15eafe04746fb4673d495cb77e36dcc0ea7b89d8edb494646351db3a03a154912d65a67656aaa092513756370c8b8e426aa373c91906003b33b66e2e0a749b9a9666713039fa33c0ca79dbaeed6ff4ae215c062ab5526630adb27ce7baa34d8e83b40a8e5959370be4177477f1b9178f4d9f497ecdb86c0cea220c5bd1abf3d772ddee3d16393636a7a237ee49c9844f275fc0fa64189b51af83261672e50a0b61d34115dc66bc0c11947efa11fd657e4efdbf6aa4f9a64b54862aaf5a33243470151fb613dea0da2b6065eb4d7ef7fc2e74b5a5f744048e9802da3e59273482b9dd93d5fd045718a48ac1016dedeb7c6bd8872af08ab1c57fb5d43b59fcc8c8ded7c238ea804dc05eb3f672e93febea3a2dbd07a0ae116911d874e1cba89b058f57a9f00ac641b09c428662a972934dc084b297a1829359fe7c288f5444bf75ea240961cac002ce9e8a6b7ad4a4b6c31704856c258b52398bbc7f2f47b601f05a5af2de37e1bb8705a7176fb2f12a8346c10311b3f9df79006edbf2b1b1f348c76efb47794723b8cf6b04b346d102779686905c8c80bd12f79378ec1a408a5033ce7e6e7602ebc9f878f40c35b594e2a0cefdbba965f282bfb37277f23002136d26736e84a7e3d590ff317ddc44d0eb4e136522839c8032fd2440328d3d022ab6c29f725568c445530913e65c3baaeacb18aa99e41b969497c6ebb3ba033afa7d6fb22c362998c8f5cd9d4c3cb87fd7bb7819acc11cbd0de8aaa793b44ac7090ee08968b5dd2d8c75e642e5cfc04315875e941fb49f292272032e932a95d3a55daf58c4a24083ab56cb0c42218f0a0a197005c69f50c68cdd1b2d5a8d12cdb60c13a972320385d7e0130426f2ff4459b43530a07606576b2d2b4670c8adfb51e04e7716918e8327e5e2eee2df7dd57204f3884d44e65eaa24dcb26fb6cc3597943ff884d22a11f6e1904c7e44812cdef6a93ff14da2209cd4d56d6ab7db4e773b6401c7b0c9f2a41f2fe45da91596f25997c9394cd7dba63c4c10ae559c00e19ebc34492bc7b853511ea132c4854a3721
+  </script>
+  <div class="hbe hbe-content">
+    <form id="hbeForm" class="hbe hbe-form" onsubmit="return false">
+      <div class="hbe hbe-input hbe-input-default">
+      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">
+      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-default">本文已加密，请输入密码查看。</span>
+      </label>
+    </div>
+      <button class="hbe hbe-button" type="submit">Decrypt</button>
+      <div class="hbe hbe-error" role="alert" aria-live="polite"></div>
+    </form>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.9a88ff0505.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/%E9%93%B6%E6%B2%B3%E7%B3%BB%E6%91%86%E6%91%8A%E6%8C%87%E5%8D%97.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">银河系摆摊指南</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/6-05-%E6%B8%A3%E7%94%B7%E8%B5%B7%E5%BA%95.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">渣男起底</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19px;">留学</a> <a href="/tags/reflection/" style="font-size: 18px;">反思</a> <a href="/tags/writing/" style="font-size: 17px;">写作</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/ethics/" style="font-size: 16px;">伦理</a> <a href="/tags/literature/" style="font-size: 15px;">文学</a> <a href="/tags/self/" style="font-size: 14px;">自我</a> <a href="/tags/career/" style="font-size: 13px;">职场</a> <a href="/tags/art/" style="font-size: 12px;">艺术</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

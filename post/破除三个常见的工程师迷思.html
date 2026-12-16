@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>破除三个常见的工程师迷思 | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Test Automation","兴趣爱好":"Hobbies","电影、话剧、书籍、音乐、展览、故居与游戏":"Movies, plays, books, music, exhibitions, residences & games","足迹":"Footprints","走过的城市与足迹地图":"Cities I've visited, on the map","古诗词":"Poetry","收录的古诗词与读诗笔记":"Collected classical poems with reading notes","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton technique notes and competition insights","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷，以及中二病段子小剧场":"A long scroll of youthful memories, plus chūnibyō skits","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","产业界资讯":"Industry News","最新的产业界动态与分析":"Latest Industry Updates and Analysis","真空技术概论":"Vacuum Technology","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Course notes on vacuum physics and technology: kinetic theory of gases, vacuum regions, flow regimes, and pumps","等离子体在半导体设备中的应用":"Plasma in Semiconductor Equipment","等离子体物理课程笔记：放电、工艺与应用":"Course notes on plasma physics: discharges, processes, and applications","RF基础知识":"RF Fundamentals","射频技术课程笔记：传输线、阻抗匹配与功率源":"Course notes on RF technology: transmission lines, impedance matching, and power sources","CVD原理介绍":"CVD Principles","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Course notes on chemical vapor deposition: thin-film family, PECVD, dielectric film chemistry, and chamber cleaning","学习资料":"Learning Materials","产业动态、深度学习数学与育儿要点":"Industry updates, deep-learning math, and parenting key notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Testautomatisierung","兴趣爱好":"Hobbys","电影、话剧、书籍、音乐、展览、故居与游戏":"Filme, Theaterstücke, Bücher, Musik, Ausstellungen, Residenzen & Spiele","足迹":"Fußspuren","走过的城市与足迹地图":"Besuchte Städte auf der Karte","古诗词":"Gedichte","收录的古诗词与读诗笔记":"Gesammelte klassische Gedichte mit Lesenotizen","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton-Technik und Wettbewerbserfahrungen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷，以及中二病段子小剧场":"Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","产业界资讯":"Branchennews","最新的产业界动态与分析":"Neueste Branchenupdates und Analysen","真空技术概论":"Vakuumtechnik","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Vorlesungsnotizen zur Vakuumphysik und -technik: kinetische Gastheorie, Vakuumbereiche, Strömungsformen und Pumpen","等离子体在半导体设备中的应用":"Plasma in der Halbleitertechnik","等离子体物理课程笔记：放电、工艺与应用":"Vorlesungsnotizen zur Plasmaphysik: Entladungen, Prozesse und Anwendungen","RF基础知识":"HF-Grundlagen","射频技术课程笔记：传输线、阻抗匹配与功率源":"Vorlesungsnotizen zur HF-Technik: Leitungen, Impedanzanpassung und Leistungsquellen","CVD原理介绍":"CVD-Grundlagen","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Vorlesungsnotizen zur chemischen Gasphasenabscheidung: Dünnschichtfamilie, PECVD, Dielektrikum-Chemie und Kammerreinigung","学习资料":"Lernmaterialien","产业动态、深度学习数学与育儿要点":"Branchenupdates, Deep-Learning-Mathematik und Kernpunkte der Kindererziehung","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">破除三个常见的工程师迷思</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2020年03月11日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/reposts/">转载</a></span>
+            
+            
+                <span class="tags">
+                    🏷️ <a class="tag-none-link" href="/tags/reflection/" rel="tag">反思</a>, <a class="tag-none-link" href="/tags/career/" rel="tag">职场</a>
+                </span>
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>Jeff Perry（面向工程师的领导力与职业教练），2020 年 3 月 11 日发表于 InfoQ，审校 Ben Linders。先录英文原文，后附中文翻译。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.infoq.com/articles/breaking-through-engineering-myths/">连接</a></li>
+</ul>
+<h2 id="Breaking-through-Three-Common-Engineering-Myths"><a href="#Breaking-through-Three-Common-Engineering-Myths" class="headerlink" title="Breaking through Three Common Engineering Myths"></a>Breaking through Three Common Engineering Myths</h2><p><em>Mar 11, 2020 · 12 min read · by Jeff Perry, Leadership and Career Coach for Engineers/Tech Professional · reviewed by Ben Linders</em></p>
+<h3 id="Key-Takeaways"><a href="#Key-Takeaways" class="headerlink" title="Key Takeaways"></a>Key Takeaways</h3><ul>
+<li>Examine yourself to determine if you believe in any common engineering myths</li>
+<li>Accepting common myths can hold you back from growing your skills in new ways</li>
+<li>Be intentional about taking action to progress, especially when it is uncomfortable</li>
+<li>Always question and adapt your thinking to be in-line with what your goals are</li>
+<li>Avoid thinking engineers must be a “certain way”</li>
+<li>There’s an old and destructive engineering joke that goes like this:</li>
+</ul>
+<blockquote>
+<p>“How do you tell the difference between an introverted and an extroverted engineer? The extrovert will look at your shoes rather than their own.”</p>
+</blockquote>
+<p>Over time, jokes and stereotypes like these can be damaging because they can limit our belief in what we feel is possible. For example, like many engineers I got into the field because I was naturally good at math and science. I liked “right” answers and found them in these topics. Eventually, I began to hold on to this desire, this love for objectivity so much that I completely avoided subjects and skills that were deemed subjective, creative, or artistic. I almost completely suppressed that side of me. Now I feel like I’m playing catch up, but I’m still able to develop these skills within myself. The good news is that engineers can and do become great teachers, communicators, and leaders. We can break through these stereotypes with a mindset shift that will allow us to grow and develop skills that perhaps we have suppressed.</p>
+<p>There are three common myths that often plague engineers that need to be debunked, as they may be holding you back from reaching your full potential, especially if you are a current or aspiring engineering leader. They are:</p>
+<ul>
+<li>Engineers don’t have good communication skills</li>
+<li>Engineers don’t make “natural” leaders</li>
+<li>Engineers are very logical and not creative</li>
+</ul>
+<p>Below we will dive into each of these myths and provide some actionable ideas you can implement right away to start making a shift in your own life away from these limiting beliefs.</p>
+<h3 id="Myth-Engineers-Don’t-Have-Good-Communication-Skills"><a href="#Myth-Engineers-Don’t-Have-Good-Communication-Skills" class="headerlink" title="Myth: Engineers Don’t Have Good Communication Skills"></a>Myth: Engineers Don’t Have Good Communication Skills</h3><p>This myth goes with the belief that most engineers are introverts, and the corresponding belief that introverts are bad communicators. The truth is, both introverts and extroverts can be fantastic communicators, as these skills can be learned and developed over time. Some of my favorite people to listen and talk to in the entire world are introverts. Perhaps most famously in recent years, Susan Cain is developing what she calls the “Quiet Revolution” to help the world recognize the power of introverts in such a noisy world. As an introvert, she has overcome massive anxiety around public speaking to become a prolific speaker. In the engineering world, you can look to great leaders like Bill Gates (Microsoft), Steve Wozniak (Apple), and Larry Page (Google).</p>
+<p>The natural behavioral types of introvert vs. extrovert have nothing to do with actual ability to communicate, but rather identify how people gain energy from interpersonal interaction (and where they exist on the spectrum). Humans are naturally social beings and we feel purpose as we develop connections with others. Thus, developing an array of communication skills is necessary for everyone to be happy and healthy.</p>
+<h4 id="Practice-Listening"><a href="#Practice-Listening" class="headerlink" title="Practice Listening"></a>Practice Listening</h4><p>Developing communication skills is a broad idea that covers a lot of ground. To start, engineers can develop their own communication abilities by really focusing on the skill of listening. An important quote to remember is:</p>
+<blockquote>
+<p>Seek first to understand, then to be understood.</p>
+<p>-Stephen R. Covey</p>
+</blockquote>
+<p>The important thing to practice is truly seeking to understand what others are trying to communicate to us. We can’t be listening only to come up with a response if we want to be effective listeners. Do you see the difference? Underneath the action we take, we must truly care about the other person and what they have to say.  You can often tell if someone doesn’t care about what you have to say, and the same is true as others are talking to you.</p>
+<p>Listening Activity: Start up a conversation with a colleague and ask them an open-ended question. The question can be as simple as “How was your weekend?” or “How do you think we can solve this problem?” Then listen to them for two minutes straight without making any verbal response other than simple acknowledgements. Don’t interrupt to ask more questions. Just listen. See what you learn.</p>
+<h4 id="Simplify-Communication"><a href="#Simplify-Communication" class="headerlink" title="Simplify Communication"></a>Simplify Communication</h4><p>One common hiccup in engineering communication is explaining detailed, complex ideas in detailed, complex ways. Engineers understand the whole picture and are excited to share what they know. Instead of clarity and collaboration, this can often lead to confusion. Reflect on this quote from Albert Einstein:</p>
+<blockquote>
+<p>If you can’t explain it to a six-year-old, you don’t understand it yourself.</p>
+</blockquote>
+<p>Especially when communicating with non-technical people and working across teams, get rid of jargon and share ideas using concepts the other person can simply understand. Often this includes using analogies or comparisons that they can relate to.</p>
+<p>Technical Communication Activity: Take the six-year-old test. Find a complex idea or concept that you know very well and try and explain it to a child or someone else who would be completely unfamiliar with it. See if they understand and can explain it back to you. Try teaching the same idea to at least three different people and see how you improve.</p>
+<h3 id="Myth-Engineers-Don’t-Make-“Natural”-Leaders"><a href="#Myth-Engineers-Don’t-Make-“Natural”-Leaders" class="headerlink" title="Myth: Engineers Don’t Make “Natural” Leaders"></a>Myth: Engineers Don’t Make “Natural” Leaders</h3><p>This myth follows an even more generalized myth that leaders are born, not made. Research on leadership development suggests that this simply is not true, and in fact 70 percent of leadership ability is the result of lessons learned through life experiences.</p>
+<p>A foundational concept of leadership development is often referred to as “leadership readiness.” It is a belief inside someone that they are truly ready, willing, and able to become a leader. People who believe this about themselves can develop much more quickly, and this isn’t surprising. This idea is very much in-line with other research done by Carol Dweck about having a “growth” mindset versus a “fixed” mindset so that we believe we can continue to develop and change throughout our lives.</p>
+<h4 id="Assess-Your-Strengths"><a href="#Assess-Your-Strengths" class="headerlink" title="Assess Your Strengths"></a>Assess Your Strengths</h4><p>One of the ways to discover that we are capable of leadership is to identify the strengths that we have and find ways to utilize them. There are a lot of free and paid assessments out there, such as CliftonStrengths by Gallup to help you do this, but a very simple approach is to ask people who know you well.</p>
+<p>Go ahead – ask the ten people in your life who know you better than anyone else what they think your top three personal strengths are. Likely, you will agree with a lot of what they say. They may also share with you things that you don’t currently believe about yourself, but because others are suggesting it, you may start to believe a little bit more.</p>
+<p>Crushing Limiting Belief Activity: This may seem a bit weird, but stay with me. Take about five minutes and jot down a quick list of what you consider to be your weaknesses. Then grab a piece of paper or note card and write down each of those “weaknesses” that you identified that is actually a limiting belief. Take that paper with the list of limiting beliefs and rip it up. Throw it into the air. Make a mess. Show those beliefs you don’t accept them. For example, my weakness might be that I tend to suppress my emotions which can lead to less connection in my relationships. A limiting belief I used to accept was that I was not a good writer. You may or may not agree with that, but at least I am pushing through and practicing my skills! I would write that on a note card and rip it up. I promise, it feels good.</p>
+<h4 id="Look-Inside"><a href="#Look-Inside" class="headerlink" title="Look Inside"></a>Look Inside</h4><p>The fact of the matter is that people rarely make huge changes in their lives, but people do change. It happens when we can increase self-awareness and have “ah-ha” moments or epiphanies that help us see ourselves and our situations in a new light. That’s really how we change our mindsets, which then drives our behaviors in new ways.</p>
+<p>I’ve seen people who were so bent on blaming others that they became so toxic and were about to be fired. Yet they were able to create just enough space to realize they were part of the problem and began focusing on what they could change, rather than blaming everyone else. It’s transformational.</p>
+<p>Mindset Adjustment Activity: Identify the largest work challenge you are facing right now. Write down what you think the root cause of the problem is. Then, write down 2-3 things you can do personally to make things better (this is not about you taking action to fix other people – focus on you). Then, stay focused on your own ability to help the cause rather than what others are/aren’t doing.</p>
+<h3 id="Myth-Engineers-Are-Very-Logical-and-Not-Creative"><a href="#Myth-Engineers-Are-Very-Logical-and-Not-Creative" class="headerlink" title="Myth: Engineers Are Very Logical and Not Creative"></a>Myth: Engineers Are Very Logical and Not Creative</h3><p>This one seems to make sense – if engineers were creative, wouldn’t they have decided to be artists, writers, or some other “Fine Arts” profession? Wrong! The key word in being creative is right there – to create! Engineers create products, services, and processes that influence people every day. Whether your work goes into consumer applications, devices, or machines, the end product of engineering work is used by other people. If engineers suppressed their creativity, they would miss out on a lot of insights into ways to solve problems than they otherwise would.</p>
+<p>Every day, engineers need to find new ways to think outside the box to tackle new challenges. They have the fabulous opportunity and responsibility of imagining ways in which the world could be different and then creating ways to make that happen. That is at the heart of what creativity is all about and it should be inspiring and exciting for engineers. For example, engineering innovations have been a big part of healthcare improvement over the years. From data analysis to efficient software systems, to surgery machines, to providing treatment tracking and recommendations, engineering truly saves lives daily.</p>
+<h4 id="Get-Curious"><a href="#Get-Curious" class="headerlink" title="Get Curious"></a>Get Curious</h4><p>When we suppress creativity it’s often because we feel like we already have the right answers or approaches to solve the problems we face. Yet different people and their perspectives can see things in completely different ways. This is good!</p>
+<p>One way to start considering creative ideas and not getting set in our ways is to get curious. If someone disagrees with you, get curious about why and how they are feeling about the issue. If someone comes to you with a problem, spend a bit more time asking questions about the issue before you rush into providing a solution. Curiosity can open our minds to new ideas while continuing to embrace the rational thinking that engineers value so much.</p>
+<p>Curiosity Activity: Utilize “Yes, and…” The next time you have a brainstorming session with a team, I want you to do everything in your power to promote ideas and open-minded thinking. Eliminate from your vocabulary responses such as “no,” “I don’t think that will work,” or “yes, but…” When someone suggests an idea, remain open to it by responding with “yes, and [expand upon the idea].” This principle comes from the world of improv comedy and is taught heavily in the world of design thinking, and has the ability to keep teams positive and supportive to promote collaboration.</p>
+<h4 id="Embrace-Failure-and-Try-Again"><a href="#Embrace-Failure-and-Try-Again" class="headerlink" title="Embrace Failure and Try Again"></a>Embrace Failure and Try Again</h4><p>The struggle with creation is that we often “fail,” and this fear of failure can keep us from exploring different approaches or possibilities. Consider this quote:</p>
+<blockquote>
+<p>Failure is central to engineering. Every single calculation that an engineer makes is a failure calculation.</p>
+<p>-Henry Petroski</p>
+</blockquote>
+<p>Instead of being afraid of providing failing solutions and ideas, we should look at each failure as an opportunity to learn something new. It’s a new data point. It’s a new experience. And if we are good learners, we won’t make the same mistake again. Indeed, failing fast is often the best way to succeed if we stick with it and treat each failure as a learning experience.</p>
+<p>Overcoming Fear Activity: Create something you´ve always wanted to but which is outside of your comfort zone. Just try it. If it means writing code in a different language, do that. It may mean that you want to create something physical using your hands, such as a drawing, painting, or a small construction project. The point here is to do something that you haven’t done before and to realize that at your core, you truly are a creator. Personally, I have recently started creating videos for my own marketing efforts. I’ve never done that before and it’s very uncomfortable, but I’ve received helpful feedback and learned a lot through the process.</p>
+<h3 id="Moving-Forward"><a href="#Moving-Forward" class="headerlink" title="Moving Forward"></a>Moving Forward</h3><p>Myths, stereotypes, and limiting beliefs can be really damaging to our success. It’s important to know that those things don’t have to define you, and who you think you are and can vastly change as you let go of damaging beliefs and embrace new ways of thinking for the future. Another favorite quote:</p>
+<blockquote>
+<p>To reach a goal you have never before attained, you must do things you have never before done.</p>
+<p>-Richard G. Scott</p>
+</blockquote>
+<p>If you currently suffer from accepting or giving in to these myths and stereotypes, the time to change that is right now. It is going to take some action and a change in mindset, but it’s very possible.</p>
+<p>Rather than believing the myths shared above, I want to share three truths about engineers you should accept instead:</p>
+<ul>
+<li>Engineers can develop exceptional communication skills (if they don’t already have them)</li>
+<li>Engineers have the capacity to become great leaders (as many already are)</li>
+<li>Successful engineers are creative (just look at what they create!)</li>
+</ul>
+<p>Take the actions suggested in the solutions and practice activities and see what happens. You might be surprised at what you’re capable of.</p>
+<h3 id="About-the-Author"><a href="#About-the-Author" class="headerlink" title="About the Author"></a>About the Author</h3><p>Jeff Perry has an uncommon ability to help grow people in technical organizations; he has the engineering skills to align cultures and teams with innovative, high-tech initiatives. He eagerly shares his passions for culture, creativity, engineering, technology, and good business. Using his unique blend of technical and business experience/education with a knack for training and coaching, Perry can help people see in themselves what they couldn’t see before, and achieve more than they thought possible. With his mature outlook on relationships and circumstances, Perry can quickly rise above and see the big picture in order to recognize opportunities that solve debilitating issues facing people and projects. Perry recently launched a new free training on the five shifts needed to move into engineering leadership — go here to register and watch it. Feel free to reach out to Perry on LinkedIn or at jeff@morethan-engineering.com.</p>
+<hr>
+<h2 id="内容摘要"><a href="#内容摘要" class="headerlink" title="内容摘要"></a>内容摘要</h2><h3 id="要点"><a href="#要点" class="headerlink" title="要点"></a>要点</h3><ul>
+<li>对照检查自己是否相信这些流行的迷思</li>
+<li>迷思会挡住你以新的方式成长</li>
+<li>刻意行动，尤其是在不舒服的时候</li>
+<li>始终审视并调整想法，使之与目标一致</li>
+<li>别认定工程师”必须是某种样子”</li>
+</ul>
+<p>文章从一个老笑话讲起：怎么区分内向和外向的工程师？外向的那个会盯着你的鞋，而不是自己的鞋。作者认为，这类刻板印象的危害在于限制我们相信自己能做什么。他当年因为擅长数理入行，偏爱”标准答案”，后来干脆回避一切被归为主观、创意、艺术的东西，如今在补课。他的结论是：工程师完全可以成为出色的教师、沟通者和领导者。</p>
+<h3 id="迷思一：工程师不善于沟通"><a href="#迷思一：工程师不善于沟通" class="headerlink" title="迷思一：工程师不善于沟通"></a>迷思一：工程师不善于沟通</h3><p>这个迷思把”工程师多半内向”和”内向者不会沟通”划了等号。实际上内外向只说明人怎样从人际交往中获取能量，与沟通能力无关，而沟通能力可以练出来。作者举了 Susan Cain、Bill Gates、Steve Wozniak、Larry Page 为例，并给了两个方向：</p>
+<ul>
+<li><strong>练习倾听</strong>。借用柯维的话，先理解别人，再求被理解。听的时候如果只顾着想怎么回应，就不是真的在听。练习：请同事回答一个开放式问题，连续听两分钟，除了简单应声之外不打断、不追问。</li>
+<li><strong>简化表达</strong>。工程师容易用同样复杂的方式去讲复杂的事，换来的不是协作而是困惑。练习”六岁测试”：把一个熟悉的复杂概念讲给孩子或外行，看对方能否复述，至少讲给三个人。</li>
+</ul>
+<h3 id="迷思二：工程师不是”天生的”领导者"><a href="#迷思二：工程师不是”天生的”领导者" class="headerlink" title="迷思二：工程师不是”天生的”领导者"></a>迷思二：工程师不是”天生的”领导者</h3><p>它背后是”领导者天生，而非后天养成”这个更大的迷思。作者引用研究称，领导力约有七成来自生活经验中的学习；相信自己已经准备好、也愿意当领导者的人成长得更快，这与成长型思维是一致的。两个练习：</p>
+<ul>
+<li><strong>找出自己的优势</strong>。最简单的办法是问最了解你的十个人，你的三大优势是什么。再把自认为的弱点写下来，把其中属于自我设限的信念写在卡片上撕掉。</li>
+<li><strong>向内看</strong>。人很少剧变，但自我觉察提高、有了顿悟之后确实会变。练习：写下当前最大的工作挑战及其根因，再写下两三件你自己能做的事，把注意力放在自己能贡献什么，而不是别人做没做什么。</li>
+</ul>
+<h3 id="迷思三：工程师讲逻辑，没创造力"><a href="#迷思三：工程师讲逻辑，没创造力" class="headerlink" title="迷思三：工程师讲逻辑，没创造力"></a>迷思三：工程师讲逻辑，没创造力</h3><p>“创造”的关键就在”去造”：工程师每天造出被人使用的产品、服务和流程，医疗领域的进步就是例证。两个练习：</p>
+<ul>
+<li><strong>保持好奇</strong>。有人不同意你，去问清他为什么这么想；有人带着问题来，多问几句再给方案。练习”Yes, and…”：头脑风暴时把”不行””但是”从词汇里去掉，先接住别人的想法再往下扩展。</li>
+<li><strong>拥抱失败再来一次</strong>。把每次失败当成新的数据点和经验。练习：做一件一直想做却超出舒适区的创造之事，比如换一门语言写代码，或者动手画一张画。</li>
+</ul>
+<h3 id="结语"><a href="#结语" class="headerlink" title="结语"></a>结语</h3><p>用文中的话说，要到达从未到过的目标，就得做从未做过的事。作者用三条事实替换三个迷思：工程师可以练出出色的沟通能力；工程师有能力成为出色的领导者；成功的工程师是有创造力的，看看他们造出了什么。</p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/3-09-%E6%88%91%E7%9A%84%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">我的心路历程</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/%E5%A4%A7%E5%AD%A6%E5%9B%9B%E5%B9%B4%E4%BA%8B%E7%95%A5%E8%AE%B0.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">大学四年事略记</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Breaking-through-Three-Common-Engineering-Myths"><span class="toc-text">Breaking through Three Common Engineering Myths</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Key-Takeaways"><span class="toc-text">Key Takeaways</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Myth-Engineers-Don%E2%80%99t-Have-Good-Communication-Skills"><span class="toc-text">Myth: Engineers Don’t Have Good Communication Skills</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Practice-Listening"><span class="toc-text">Practice Listening</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Simplify-Communication"><span class="toc-text">Simplify Communication</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Myth-Engineers-Don%E2%80%99t-Make-%E2%80%9CNatural%E2%80%9D-Leaders"><span class="toc-text">Myth: Engineers Don’t Make “Natural” Leaders</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Assess-Your-Strengths"><span class="toc-text">Assess Your Strengths</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Look-Inside"><span class="toc-text">Look Inside</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Myth-Engineers-Are-Very-Logical-and-Not-Creative"><span class="toc-text">Myth: Engineers Are Very Logical and Not Creative</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#Get-Curious"><span class="toc-text">Get Curious</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#Embrace-Failure-and-Try-Again"><span class="toc-text">Embrace Failure and Try Again</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Moving-Forward"><span class="toc-text">Moving Forward</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#About-the-Author"><span class="toc-text">About the Author</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%85%E5%AE%B9%E6%91%98%E8%A6%81"><span class="toc-text">内容摘要</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A6%81%E7%82%B9"><span class="toc-text">要点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%BF%B7%E6%80%9D%E4%B8%80%EF%BC%9A%E5%B7%A5%E7%A8%8B%E5%B8%88%E4%B8%8D%E5%96%84%E4%BA%8E%E6%B2%9F%E9%80%9A"><span class="toc-text">迷思一：工程师不善于沟通</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%BF%B7%E6%80%9D%E4%BA%8C%EF%BC%9A%E5%B7%A5%E7%A8%8B%E5%B8%88%E4%B8%8D%E6%98%AF%E2%80%9D%E5%A4%A9%E7%94%9F%E7%9A%84%E2%80%9D%E9%A2%86%E5%AF%BC%E8%80%85"><span class="toc-text">迷思二：工程师不是”天生的”领导者</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%BF%B7%E6%80%9D%E4%B8%89%EF%BC%9A%E5%B7%A5%E7%A8%8B%E5%B8%88%E8%AE%B2%E9%80%BB%E8%BE%91%EF%BC%8C%E6%B2%A1%E5%88%9B%E9%80%A0%E5%8A%9B"><span class="toc-text">迷思三：工程师讲逻辑，没创造力</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%BB%93%E8%AF%AD"><span class="toc-text">结语</span></a></li></ol></li></ol>
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19px;">留学</a> <a href="/tags/reflection/" style="font-size: 18px;">反思</a> <a href="/tags/writing/" style="font-size: 17px;">写作</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/ethics/" style="font-size: 16px;">伦理</a> <a href="/tags/literature/" style="font-size: 15px;">文学</a> <a href="/tags/self/" style="font-size: 14px;">自我</a> <a href="/tags/career/" style="font-size: 13px;">职场</a> <a href="/tags/art/" style="font-size: 12px;">艺术</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>
