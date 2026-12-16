@@ -1,16 +1,16 @@
 {
   "site": "与买桂花同载酒",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-16T09:22:52.181Z",
-  "posts": 565,
+  "generatedAt": "2026-12-16T10:03:33.639Z",
+  "posts": 566,
   "encrypted": 26,
-  "totalWords": 1280666,
-  "readingTimeMinutes": 3202,
+  "totalWords": 1318648,
+  "readingTimeMinutes": 3297,
   "byYear": [
     {
       "year": 2026,
-      "posts": 211,
-      "words": 465136
+      "posts": 212,
+      "words": 503118
     },
     {
       "year": 2025,
@@ -96,8 +96,8 @@
   "byCategory": [
     {
       "name": "转载",
-      "posts": 116,
-      "words": 451876
+      "posts": 117,
+      "words": 489858
     },
     {
       "name": "生活随笔",
@@ -142,6 +142,11 @@
   ],
   "longest": [
     {
+      "title": "人性的光辉（Magnifica Humanitas）：在人工智能的时代守护人的人格",
+      "words": 37982,
+      "minutes": 95
+    },
+    {
       "title": "美国起诉书S3全文（华为与孟晚舟案）",
       "words": 34889,
       "minutes": 87
@@ -150,11 +155,6 @@
       "title": "盼005 | 徐泽伟写在狱中的一封信",
       "words": 28719,
       "minutes": 72
-    },
-    {
-      "title": "置身钉内",
-      "words": 22106,
-      "minutes": 55
     }
   ]
 }
