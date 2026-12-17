@@ -1,16 +1,16 @@
 {
   "site": "与买桂花同载酒",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-17T01:01:22.771Z",
-  "posts": 570,
+  "generatedAt": "2026-12-17T02:32:17.974Z",
+  "posts": 571,
   "encrypted": 26,
-  "totalWords": 1393391,
-  "readingTimeMinutes": 3483,
+  "totalWords": 1404983,
+  "readingTimeMinutes": 3512,
   "byYear": [
     {
       "year": 2026,
       "posts": 212,
-      "words": 562111
+      "words": 564698
     },
     {
       "year": 2025,
@@ -40,12 +40,12 @@
     {
       "year": 2020,
       "posts": 54,
-      "words": 102197
+      "words": 105333
     },
     {
       "year": 2019,
-      "posts": 17,
-      "words": 42008
+      "posts": 18,
+      "words": 47877
     },
     {
       "year": 2018,
@@ -96,8 +96,8 @@
   "byCategory": [
     {
       "name": "转载",
-      "posts": 120,
-      "words": 556261
+      "posts": 117,
+      "words": 551438
     },
     {
       "name": "生活随笔",
@@ -126,8 +126,8 @@
     },
     {
       "name": "技术笔记",
-      "posts": 30,
-      "words": 53980
+      "posts": 34,
+      "words": 70395
     },
     {
       "name": "旅行",
@@ -143,8 +143,8 @@
   "longest": [
     {
       "title": "人性的光辉（Magnifica Humanitas）：在人工智能的时代守护人的人格",
-      "words": 96975,
-      "minutes": 242
+      "words": 99562,
+      "minutes": 249
     },
     {
       "title": "美国起诉书S3全文（华为与孟晚舟案）",

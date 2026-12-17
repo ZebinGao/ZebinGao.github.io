@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>软件工程师的产品思维 | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Test Automation","兴趣爱好":"Hobbies","电影、话剧、书籍、音乐、展览、故居与游戏":"Movies, plays, books, music, exhibitions, residences & games","足迹":"Footprints","走过的城市与足迹地图":"Cities I've visited, on the map","古诗词":"Poetry","收录的古诗词与读诗笔记":"Collected classical poems with reading notes","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton technique notes and competition insights","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷，以及中二病段子小剧场":"A long scroll of youthful memories, plus chūnibyō skits","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","产业界资讯":"Industry News","最新的产业界动态与分析":"Latest Industry Updates and Analysis","真空技术概论":"Vacuum Technology","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Course notes on vacuum physics and technology: kinetic theory of gases, vacuum regions, flow regimes, and pumps","等离子体在半导体设备中的应用":"Plasma in Semiconductor Equipment","等离子体物理课程笔记：放电、工艺与应用":"Course notes on plasma physics: discharges, processes, and applications","RF基础知识":"RF Fundamentals","射频技术课程笔记：传输线、阻抗匹配与功率源":"Course notes on RF technology: transmission lines, impedance matching, and power sources","CVD原理介绍":"CVD Principles","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Course notes on chemical vapor deposition: thin-film family, PECVD, dielectric film chemistry, and chamber cleaning","Python并行编程":"Parallel Programming in Python","Python+MPI 并行编程课程笔记：并行计算、点对点与集合通信、问题分解":"Course notes on parallel programming with Python and MPI: parallel computing, point-to-point and collective communication, and problem decomposition","学习资料":"Learning Materials","产业动态、深度学习数学与育儿要点":"Industry updates, deep-learning math, and parenting key notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Testautomatisierung","兴趣爱好":"Hobbys","电影、话剧、书籍、音乐、展览、故居与游戏":"Filme, Theaterstücke, Bücher, Musik, Ausstellungen, Residenzen & Spiele","足迹":"Fußspuren","走过的城市与足迹地图":"Besuchte Städte auf der Karte","古诗词":"Gedichte","收录的古诗词与读诗笔记":"Gesammelte klassische Gedichte mit Lesenotizen","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","羽毛球":"Badminton","羽毛球技术笔记与比赛心得":"Badminton-Technik und Wettbewerbserfahrungen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷，以及中二病段子小剧场":"Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","产业界资讯":"Branchennews","最新的产业界动态与分析":"Neueste Branchenupdates und Analysen","真空技术概论":"Vakuumtechnik","真空物理与技术课程笔记：气体动理论、真空分区、流态与泵":"Vorlesungsnotizen zur Vakuumphysik und -technik: kinetische Gastheorie, Vakuumbereiche, Strömungsformen und Pumpen","等离子体在半导体设备中的应用":"Plasma in der Halbleitertechnik","等离子体物理课程笔记：放电、工艺与应用":"Vorlesungsnotizen zur Plasmaphysik: Entladungen, Prozesse und Anwendungen","RF基础知识":"HF-Grundlagen","射频技术课程笔记：传输线、阻抗匹配与功率源":"Vorlesungsnotizen zur HF-Technik: Leitungen, Impedanzanpassung und Leistungsquellen","CVD原理介绍":"CVD-Grundlagen","化学气相沉积课程笔记：薄膜家族、PECVD、介质膜化学与腔体清洁":"Vorlesungsnotizen zur chemischen Gasphasenabscheidung: Dünnschichtfamilie, PECVD, Dielektrikum-Chemie und Kammerreinigung","Python并行编程":"Parallele Programmierung mit Python","Python+MPI 并行编程课程笔记：并行计算、点对点与集合通信、问题分解":"Vorlesungsnotizen zur parallelen Programmierung mit Python und MPI: Parallelisierung, Punkt-zu-Punkt- und Kollektivkommunikation sowie Problemdekomposition","学习资料":"Lernmaterialien","产业动态、深度学习数学与育儿要点":"Branchenupdates, Deep-Learning-Mathematik und Kernpunkte der Kindererziehung","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">软件工程师的产品思维</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2019年09月05日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/tech-notes/">技术笔记</a></span>
+            
+            
+                <span class="tags">
+                    🏷️ <a class="tag-none-link" href="/tags/csharp/" rel="tag">C#</a>, <a class="tag-none-link" href="/tags/career/" rel="tag">职场</a>
+                </span>
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p><a target="_blank" rel="noopener" href="https://blog.pragmaticengineer.com/the-product-minded-engineer/">连接</a></p>
+<h2 id="The-Product-Minded-Software-Engineer"><a href="#The-Product-Minded-Software-Engineer" class="headerlink" title="The Product-Minded Software Engineer"></a>The Product-Minded Software Engineer</h2><p>Product-minded engineers are developers with lots of interest in the product itself. They want to understand why decisions are made, how people use the product, and love to be involved in making product decisions. They’re someone who would likely make a good product manager if they ever decide to give up the joy of engineering. I’ve worked with many great product-minded engineers and consider myself to be this kind of developer. At companies building world-class products, product-minded engineers take teams to a new level of impact.</p>
+<p>Sherif Mansour, PM at Atlassian wrote an excellent article on product engineers, and how product managers can identify these people and work well with them. His takeaway is similar:</p>
+<blockquote>
+<p>Over my last ten years of product management, I’ve come to conclude that product engineers are a critical ingredient to helping you build a successful product, scale yourself and become a better product manager.</p>
+</blockquote>
+<p>He also quotes Jean-Michel Lemieux, head of engineering at Shopify who defines product engineers like this:</p>
+<blockquote>
+<p>Once you have the product foundations, you need devs who engage with the ‘why’, actively. Engineers who have the thirst for using technologies to leapfrog human/user problems. Those with empathy to reach for magical experiences. That is what defined a product engineer in my books. Bad ones cut too many corners. Great product engineers know that minimum lovable products need the right depth to be considered during the build phase.</p>
+</blockquote>
+<p>Teams who are working on user-facing features, collaborating with product managers are environments where product-minded engineers can have a huge impact. They often become key contributors, the goto people for product managers and frequently advance to being team leads.</p>
+<p>So, what are the key traits of product-minded engineers, and how can you work on becoming more product-minded? This article summarizes 9 traits I’ve observed these kinds of people share, and my suggestions for any engineer to grow their product-minded muscle.</p>
+<h3 id="1-Proactive-with-product-ideas-opinions"><a href="#1-Proactive-with-product-ideas-opinions" class="headerlink" title="1. Proactive with product ideas/opinions"></a>1. Proactive with product ideas/opinions</h3><p>Product-minded engineers don’t settle for getting a specification and jumping to implement it. They think about other ideas and approach the product manager with these. They often challenge existing specifications, suggesting alternative product approaches, that might work better.</p>
+<h3 id="2-Interest-in-the-business-user-behavior-and-data-on-this"><a href="#2-Interest-in-the-business-user-behavior-and-data-on-this" class="headerlink" title="2. Interest in the business, user behavior and data on this"></a>2. Interest in the business, user behavior and data on this</h3><p>When coming with ideas, product-minded engineers don’t just get these from thin air. They take the time to understand how the business works, how the product fits in, and what its goals are. They are also empathetic about how the product makes users feel and how those users benefit from using this product. They often dive straight to data about business and user metrics, getting their hands on this data however they can. They might access it directly - if this is possible - or approach the product manager or data scientists to get this kind of information. They do this because of their curious nature. This is the next trait I’ve observed.</p>
+<h3 id="3-Curiosity-and-a-keen-interest-in-“why-”"><a href="#3-Curiosity-and-a-keen-interest-in-“why-”" class="headerlink" title="3. Curiosity and a keen interest in “why?”"></a>3. Curiosity and a keen interest in “why?”</h3><p>Product-minded engineers like to understand the “why?” behind all things. Why build this feature for the product, why not the other one? Why ship this first milestone, instead of choosing another one, that’s a lot simpler to build? How will things be measured - why don’t we choose a more thorough way to measure things?</p>
+<p>They are autonomous in finding answers they can, by themselves. They turn to the product manager and other people in the business for other, product-related questions. Even though they ask many questions, doing this frequently, they manage not to annoy people, as they’ve built up strong relationships with them.</p>
+<h3 id="4-Strong-communicators-and-great-relationships-with-non-engineers"><a href="#4-Strong-communicators-and-great-relationships-with-non-engineers" class="headerlink" title="4. Strong communicators and great relationships with non-engineers"></a>4. Strong communicators and great relationships with non-engineers</h3><p>Product-minded engineers like talking with people outside engineering, learning about what and why they do. They are smooth communicators, making it clear they’re interested in learning more about how other disciplines work. I frequently see them grabbing coffee, lunch, or doing a hallway chat with non-engineers.</p>
+<h3 id="5-Offering-product-engineering-tradeoffs-upfront"><a href="#5-Offering-product-engineering-tradeoffs-upfront" class="headerlink" title="5. Offering product/engineering tradeoffs upfront"></a>5. Offering product/engineering tradeoffs upfront</h3><p>Because they have a strong understanding of the product “why,” as well as the engineering side of things, they can bring suggestions that few other people can. For example, when scoping the effort to build the product, the engineering effort to build a key feature might be significant. Many engineers would start to look for ways to reduce the effort and try to figure out what the impact of the reduced effort would mean for the feature itself.</p>
+<p>Product-minded engineers attack this problem from both angles: both looking for engineering tradeoffs and what the product impact is. They also start making product tradeoffs, evaluating the engineering impact. They often go back to the product manager, suggesting a completely different feature to be built, given the product impact would be similar, but the engineering effort vastly smaller.</p>
+<p>Juggling both the product and engineering tradeoffs and the impact of each is a unique strength product-minded engineers have. They can quickly go back-and-forth between the two sides of the same coin: product features and engineering effort and tradeoffs. Because they do it all in their head, using their engineering and product insights, they get to valuable conclusions remarkably quickly.</p>
+<h3 id="6-Pragmatic-handling-of-edge-cases"><a href="#6-Pragmatic-handling-of-edge-cases" class="headerlink" title="6. Pragmatic handling of edge cases"></a>6. Pragmatic handling of edge cases</h3><p>Edge cases are a funny thing. On one extreme, engineers often forget about many of these, having to come back to addressing them, after getting feedback from people testing the product or end users. On the other hand, handling all possible edge cases in a new product or feature can take a lot of time.</p>
+<p>Product-minded engineers quickly map out edge cases and think of ways to reduce work on them: often bringing solutions that require no engineering work. They are focused on the “minimum lovable product concept” and evaluate the impact of an edge case and the effort of handling it. They come with good middle-ground suggestions: mapping out most things that can go wrong and bring suggestions on what edge cases need to be addressed, before shipping even an early version.</p>
+<p>For example, if one in a thousand users might be hit by an error, they will consider the effort to fix it and think about what happens if they don’t do anything. Can customer support help the person in this case, during validation? Can the user just retry and succeed the next time? Can the product be slightly modified, so this edge case won’t occur?</p>
+<h3 id="7-Quick-product-validation-cycles"><a href="#7-Quick-product-validation-cycles" class="headerlink" title="7. Quick product validation cycles"></a>7. Quick product validation cycles</h3><p>Even before the feature they are working on is production-ready, product-minded engineers find creative ways to get early feedback. This could be doing hallway testing with colleagues, showing the work-in-progress feature to the product manager, organizing a team bug bash on the beta build, and many other, creative ways. They are continuously thinking: “how can we validate that people will use this feature, the way we think they will?”</p>
+<h3 id="8-End-to-end-product-feature-ownership"><a href="#8-End-to-end-product-feature-ownership" class="headerlink" title="8. End-to-end product feature ownership"></a>8. End-to-end product feature ownership</h3><p>Most experienced engineers own their work end-to-end: from getting the specification, through implementing it, all the way to rolling it out and validating that it works correctly. Product-minded engineers often go a step beyond this.</p>
+<p>They consider their work done only after getting results on user behavior and business metrics. After rollout, they still actively engage with product managers, data scientists, and customer support channels, to learn how the feature is being used in the real world. It can take weeks to get enough reliable data to draw conclusions. Even though they might be working on a new project, they make checking on the results one of their top priorities. It’s not a time-consuming activity, but it needs that additional persistence from someone wanting to know: how is my work really doing?</p>
+<p>When a feature performs worse than expected, they are curious to understand where the mismatch was. They are just as interested in finding the root cause between the product plan and the real world result, as they are to debug a hard-to-reproduce bug in the codebase. They’ll often spend a good amount of time debating hypothesizes and learnings with the product manager and data scientists.</p>
+<h3 id="9-Strong-product-instincts-through-repeated-cycles-of-learning"><a href="#9-Strong-product-instincts-through-repeated-cycles-of-learning" class="headerlink" title="9. Strong product instincts through repeated cycles of learning"></a>9. Strong product instincts through repeated cycles of learning</h3><p>A typical project for a product-minded engineer usually goes like this:</p>
+<ul>
+<li>They ask a lot of questions to understand exactly why the product feature is being built.</li>
+<li>They bring suggestions and tradeoffs to the table, some of which are included in the revised spec.</li>
+<li>They build the feature quickly, getting early feedback, as they do.</li>
+<li>After shipping the feature, they actively follow up to understand if the feature lives up to the expectation.</li>
+<li>When it does not, they dig deep, to understand why it did not and learn something new about product usage in the real world.</li>
+</ul>
+<p>After each project, their product understanding deepens, and they start to develop better and better product instincts. The next time, they’ll bring even more relevant suggestions to the table. Over time, they become a goto person for product managers, their advice being sought well before projects are kicked off. They build a strong reputation outside the team, opening more doors for their continued career growth.</p>
+<h3 id="Tips-to-Become-a-More-Product-Minded-Engineer"><a href="#Tips-to-Become-a-More-Product-Minded-Engineer" class="headerlink" title="Tips to Become a More Product-Minded Engineer"></a>Tips to Become a More Product-Minded Engineer</h3><p>If you work on a user-facing product, here are a few tips I’ve seen work well, to growing your product-minded muscle.</p>
+<ul>
+<li>Understand how and why your company is successful. What is the business model? How is money made? What parts are most profitable, what parts of the company are expanding the most? Why? How does your team fit into all of this?</li>
+<li>Build a strong relationship with your product manager. Most product managers jump at the opportunity to mentor engineers. Having engineers be interested in product means they can scale themselves more. Before coming in, asking a lot of product questions, take time to build this relationship and make it clear to your product manager, that you’d like to get more involved in product topics.</li>
+<li>Engage in user research, customer support, and other activities, where you can learn more about how the product works. Pair with designers, UX people, data scientists, operations people and others, who frequently interact with users.</li>
+<li>Bring well-backed product suggestions to the table. After you have a good understanding of the business, the product and stakeholders: take initiative. You could bring small suggestions to a project you are working on. Or you could suggest a larger effort, outlining the engineering effort and the product effort, making this easy to prioritize in the backlog.</li>
+<li>Offer product/engineering tradeoffs for the projects you work on. Think of not only making engineering tradeoffs for the product feature your team is building but suggest product tradeoffs that result in less engineering effort. Be open to the feedback on these from others.</li>
+<li>Ask for frequent feedback from your product manager. Being a great product-minded engineer means you have built up good product skills, on top of your existing engineering skillset. The best person to give you feedback on how you’re doing on the product skillset is your product manager. Reach out for feedback on how valuable they see your product suggestions and ask for thoughts on areas for further growth.</li>
+</ul>
+<hr>
+<h2 id="有产品思维的软件工程师"><a href="#有产品思维的软件工程师" class="headerlink" title="有产品思维的软件工程师"></a>有产品思维的软件工程师</h2><p>产品思维型工程师，是对产品本身怀有浓厚兴趣的开发者。他们想弄明白决策为什么这样定、人们如何使用产品，并热衷于参与产品决策。如果哪天他们决定放下工程的乐趣，多半能成为不错的产品经理。我与许多出色的产品思维型工程师共事过，也自认为属于这类开发者。在打造世界级产品的公司里，产品思维型工程师能把团队带向全新的影响力高度。</p>
+<p>Atlassian 的产品经理 Sherif Mansour 写过一篇关于产品工程师的精彩文章，谈产品经理如何识别这类人、如何与他们高效协作。他的结论与此相似：</p>
+<blockquote>
+<p>在过去十年的产品管理生涯中，我逐渐得出一个结论：产品工程师是帮助你打造成功产品、放大自身效能、成为更好的产品经理的关键要素。</p>
+</blockquote>
+<p>他还引用了 Shopify 工程负责人 Jean-Michel Lemieux 对产品工程师的界定：</p>
+<blockquote>
+<p>产品根基打好之后，你需要的是主动追问“为什么”的开发者：渴望用技术跃过人类与用户问题的工程师；有同理心、追求魔法般体验的工程师。在我看来，这就是产品工程师的样子。糟糕的工程师偷工减料；伟大的产品工程师则明白，“最小可爱产品”（minimum lovable product）需要在构建阶段就具备恰当的深度。</p>
+</blockquote>
+<p>在面向用户的功能团队中、在与产品经理协作的环境里，产品思维型工程师能发挥巨大影响。他们往往成为核心贡献者、产品经理最信赖的咨询人选，并常常晋升为团队负责人。</p>
+<p>那么，产品思维型工程师有哪些关键特质？你又该如何让自己变得更有产品思维？本文总结了我观察到的这类人共有的 9 项特质，以及我对每位工程师锻炼“产品思维肌肉”的建议。</p>
+<h3 id="1-主动提出产品想法与观点"><a href="#1-主动提出产品想法与观点" class="headerlink" title="1. 主动提出产品想法与观点"></a>1. 主动提出产品想法与观点</h3><p>产品思维型工程师不满足于拿到规格说明就直接动手实现。他们会思考其他想法，并主动找产品经理交流。他们常常挑战现有规格，提出或许效果更好的替代产品方案。</p>
+<h3 id="2-关注业务、用户行为与相关数据"><a href="#2-关注业务、用户行为与相关数据" class="headerlink" title="2. 关注业务、用户行为与相关数据"></a>2. 关注业务、用户行为与相关数据</h3><p>产品思维型工程师的想法并非凭空而来。他们会花时间弄清业务如何运转、产品在其中的位置、目标是什么。他们也能共情产品带给用户的感受，以及用户如何从中受益。他们常常直奔业务与用户指标的数据，想尽办法拿到手——可能的话直接访问，否则就找产品经理或数据科学家获取。他们这样做，是出于好奇的天性。而这就引出了我观察到的下一项特质。</p>
+<h3 id="3-对“为什么”怀有强烈的好奇心"><a href="#3-对“为什么”怀有强烈的好奇心" class="headerlink" title="3. 对“为什么”怀有强烈的好奇心"></a>3. 对“为什么”怀有强烈的好奇心</h3><p>产品思维型工程师喜欢弄清一切背后的“为什么”。为什么给产品做这个功能，而不是另一个？为什么第一个里程碑先发这个，而不选另一个实现起来简单得多的？效果将如何度量——我们为什么不选一种更彻底的度量方式？</p>
+<p>能自己找到答案的问题，他们自己解决；产品相关的其他问题，再去请教产品经理和业务上的其他人。问题虽多、问得虽勤，他们却能不惹人烦，因为他们与大家建立起了牢固的关系。</p>
+<h3 id="4-沟通能力强，与非工程岗位关系良好"><a href="#4-沟通能力强，与非工程岗位关系良好" class="headerlink" title="4. 沟通能力强，与非工程岗位关系良好"></a>4. 沟通能力强，与非工程岗位关系良好</h3><p>产品思维型工程师喜欢与工程以外的同事交谈，了解他们在做什么、为什么做。他们是顺畅的沟通者，明确表现出对其他工种如何运作的兴趣。我常看到他们与非工程师喝咖啡、吃午饭，或在走廊里闲聊。</p>
+<h3 id="5-提前给出产品／工程权衡"><a href="#5-提前给出产品／工程权衡" class="headerlink" title="5. 提前给出产品／工程权衡"></a>5. 提前给出产品／工程权衡</h3><p>因为他们既深刻理解产品“为什么”，又懂工程这一侧，所以能提出别人提不出的建议。比如在估算构建工作量时，某个关键功能的工程量可能很大。许多工程师会开始寻找削减工作量的办法，并试图弄清削减之后对这个功能本身意味着什么。</p>
+<p>产品思维型工程师则从两个角度同时下手：既寻找工程上的权衡，也看产品影响。他们还会反过来做产品上的权衡，评估其工程影响。他们常常回去找产品经理，建议干脆换一个完全不同的功能来做——产品影响相差不大，工程量却小得多。</p>
+<p>同时驾驭产品与工程两边的权衡及各自的影响，是产品思维型工程师独有的优势。他们能在同一枚硬币的两面之间快速往返：产品功能，与工程量和权衡。因为这一切都在头脑中进行，凭借工程与产品两方面的洞察，他们能异常迅速地得出有价值的结论。</p>
+<h3 id="6-务实地处理边界情况"><a href="#6-务实地处理边界情况" class="headerlink" title="6. 务实地处理边界情况"></a>6. 务实地处理边界情况</h3><p>边界情况是个有趣的东西。一个极端是，工程师常常漏掉其中许多，不得不在测试者或最终用户给出反馈之后再回头补救；另一个极端是，把新产品或新功能所有可能的边界情况都处理掉，又会耗费大量时间。</p>
+<p>产品思维型工程师会快速梳理出边界情况，并想办法减少在它们上面花的工夫：常常带来无需工程投入的解决方案。他们聚焦“最小可爱产品”的理念，评估某个边界情况的影响与处理它的成本，并给出很好的折中建议：把大多数可能出错的地方列出来，就哪些边界情况必须在发布（哪怕只是早期版本）之前处理，给出明确建议。</p>
+<p>比如，如果千分之一的用户可能碰到某个报错，他们会权衡修复的成本，并想想如果什么都不做会怎样：验证期间，客服能否在这种情况下帮到那位用户？用户重试一次，下次能否成功？能否稍微调整产品，让这个边界情况根本不会发生？</p>
+<h3 id="7-快速的产品验证循环"><a href="#7-快速的产品验证循环" class="headerlink" title="7. 快速的产品验证循环"></a>7. 快速的产品验证循环</h3><p>甚至在手头的功能达到可上线状态之前，产品思维型工程师就会想出各种有创意的办法获取早期反馈：与同事做走廊测试，把进行中的功能演示给产品经理，在 beta 版上组织团队的集中找茬（bug bash），等等。他们不断自问：“我们如何验证人们会按我们设想的方式使用这个功能？”</p>
+<h3 id="8-端到端的产品功能所有权"><a href="#8-端到端的产品功能所有权" class="headerlink" title="8. 端到端的产品功能所有权"></a>8. 端到端的产品功能所有权</h3><p>大多数有经验的工程师对工作端到端负责：从拿到规格说明，到实现，再到上线并验证一切正常。产品思维型工程师往往更进一步。</p>
+<p>直到拿到用户行为与业务指标上的结果，他们才认为工作完成。上线之后，他们仍主动与产品经理、数据科学家和客服渠道保持接触，了解功能在真实世界中的使用情况。要攒够足以得出结论的可靠数据，可能需要几周。即使已经转入新项目，他们也会把跟踪结果列为头等优先级之一。这件事并不耗时，但需要一种额外的坚持——一种想知道“我的工作到底表现如何”的坚持。</p>
+<p>当功能表现不及预期，他们会好奇哪里出了偏差。他们追查“产品计划”与“真实结果”之间偏差根源的劲头，不亚于调试代码库里一个难以复现的 bug。他们常常花不少时间与产品经理和数据科学家讨论假设与心得。</p>
+<h3 id="9-在反复的学习循环中练就强烈的产品直觉"><a href="#9-在反复的学习循环中练就强烈的产品直觉" class="headerlink" title="9. 在反复的学习循环中练就强烈的产品直觉"></a>9. 在反复的学习循环中练就强烈的产品直觉</h3><p>对产品思维型工程师来说，一个典型的项目周期通常是这样：</p>
+<ul>
+<li>他们问很多问题，弄清这个产品功能究竟为什么要做。</li>
+<li>他们把建议与权衡摆上台面，其中一些被吸收进修订后的规格。</li>
+<li>他们快速构建功能，并像往常一样尽早获取反馈。</li>
+<li>功能上线后，他们主动跟进，了解它是否达到预期。</li>
+<li>若未达到预期，他们深挖原因，弄清为什么，并从真实世界的产品使用中学到新东西。</li>
+</ul>
+<p>每个项目过后，他们对产品的理解都会加深，产品直觉也愈发敏锐。下一回，他们提出的建议会更加切中要害。久而久之，他们成为产品经理的固定咨询对象，项目尚未启动就来征求他们的意见。他们在团队之外建立起扎实的口碑，为职业成长打开了更多的门。</p>
+<h3 id="成为更有产品思维的工程师的几点建议"><a href="#成为更有产品思维的工程师的几点建议" class="headerlink" title="成为更有产品思维的工程师的几点建议"></a>成为更有产品思维的工程师的几点建议</h3><p>如果你在做一个面向用户的产品，以下是我亲见有效的几点做法，帮你锻炼产品思维肌肉：</p>
+<ul>
+<li>理解你的公司因何而成功。商业模式是什么？钱从哪里赚来？哪些部分最赚钱、哪些部分扩张最快？为什么？你的团队在其中处于什么位置？</li>
+<li>与你的产品经理建立牢固的关系。大多数产品经理巴不得有机会指导工程师：工程师对产品感兴趣，意味着他们能把自己的精力放大更多。在你带着一堆产品问题登门之前，先花时间建立这层关系，并向产品经理表明：你想更深入地参与产品话题。</li>
+<li>参与用户研究、客服支持以及一切能让你更多了解产品如何运作的活动。与设计师、用户体验（UX）人员、数据科学家、运营等经常接触用户的同事结对工作。</li>
+<li>带着有依据的产品建议上桌。在对业务、产品和利益相关方有了足够的了解之后，主动出击：可以从手头项目的小建议开始，也可以提出更大的构想，把工程量与产品价值一并讲清，方便在需求池中排定优先级。</li>
+<li>为你参与的项目提供产品／工程权衡。不仅要为团队正在构建的功能寻找工程上的权衡，也可以提出工程量更小的产品权衡方案，并对来自他人的反馈保持开放。</li>
+<li>经常向产品经理索要反馈。成为出色的产品思维型工程师，意味着在既有工程技能之上又积累了一层产品技能。最能就这层技能给你反馈的人，就是你的产品经理。主动询问他们认为你的产品建议价值如何，以及哪些方面还可以继续成长。</li>
+</ul>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/9-01-%E7%94%B1%E9%A3%9F%E7%89%A9%E5%BC%95%E5%8F%91%E7%9A%84%E6%84%9F%E6%85%A8.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">由食物引发的感慨</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/%E6%97%B6%E9%97%B4%E5%8C%86%E5%8C%86.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">时间匆匆</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#The-Product-Minded-Software-Engineer"><span class="toc-text">The Product-Minded Software Engineer</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-Proactive-with-product-ideas-opinions"><span class="toc-text">1. Proactive with product ideas&#x2F;opinions</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Interest-in-the-business-user-behavior-and-data-on-this"><span class="toc-text">2. Interest in the business, user behavior and data on this</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-Curiosity-and-a-keen-interest-in-%E2%80%9Cwhy-%E2%80%9D"><span class="toc-text">3. Curiosity and a keen interest in “why?”</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-Strong-communicators-and-great-relationships-with-non-engineers"><span class="toc-text">4. Strong communicators and great relationships with non-engineers</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-Offering-product-engineering-tradeoffs-upfront"><span class="toc-text">5. Offering product&#x2F;engineering tradeoffs upfront</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-Pragmatic-handling-of-edge-cases"><span class="toc-text">6. Pragmatic handling of edge cases</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-Quick-product-validation-cycles"><span class="toc-text">7. Quick product validation cycles</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#8-End-to-end-product-feature-ownership"><span class="toc-text">8. End-to-end product feature ownership</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#9-Strong-product-instincts-through-repeated-cycles-of-learning"><span class="toc-text">9. Strong product instincts through repeated cycles of learning</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Tips-to-Become-a-More-Product-Minded-Engineer"><span class="toc-text">Tips to Become a More Product-Minded Engineer</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%9C%89%E4%BA%A7%E5%93%81%E6%80%9D%E7%BB%B4%E7%9A%84%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%B8%88"><span class="toc-text">有产品思维的软件工程师</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E4%B8%BB%E5%8A%A8%E6%8F%90%E5%87%BA%E4%BA%A7%E5%93%81%E6%83%B3%E6%B3%95%E4%B8%8E%E8%A7%82%E7%82%B9"><span class="toc-text">1. 主动提出产品想法与观点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%85%B3%E6%B3%A8%E4%B8%9A%E5%8A%A1%E3%80%81%E7%94%A8%E6%88%B7%E8%A1%8C%E4%B8%BA%E4%B8%8E%E7%9B%B8%E5%85%B3%E6%95%B0%E6%8D%AE"><span class="toc-text">2. 关注业务、用户行为与相关数据</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E5%AF%B9%E2%80%9C%E4%B8%BA%E4%BB%80%E4%B9%88%E2%80%9D%E6%80%80%E6%9C%89%E5%BC%BA%E7%83%88%E7%9A%84%E5%A5%BD%E5%A5%87%E5%BF%83"><span class="toc-text">3. 对“为什么”怀有强烈的好奇心</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E6%B2%9F%E9%80%9A%E8%83%BD%E5%8A%9B%E5%BC%BA%EF%BC%8C%E4%B8%8E%E9%9D%9E%E5%B7%A5%E7%A8%8B%E5%B2%97%E4%BD%8D%E5%85%B3%E7%B3%BB%E8%89%AF%E5%A5%BD"><span class="toc-text">4. 沟通能力强，与非工程岗位关系良好</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E6%8F%90%E5%89%8D%E7%BB%99%E5%87%BA%E4%BA%A7%E5%93%81%EF%BC%8F%E5%B7%A5%E7%A8%8B%E6%9D%83%E8%A1%A1"><span class="toc-text">5. 提前给出产品／工程权衡</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E5%8A%A1%E5%AE%9E%E5%9C%B0%E5%A4%84%E7%90%86%E8%BE%B9%E7%95%8C%E6%83%85%E5%86%B5"><span class="toc-text">6. 务实地处理边界情况</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E5%BF%AB%E9%80%9F%E7%9A%84%E4%BA%A7%E5%93%81%E9%AA%8C%E8%AF%81%E5%BE%AA%E7%8E%AF"><span class="toc-text">7. 快速的产品验证循环</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#8-%E7%AB%AF%E5%88%B0%E7%AB%AF%E7%9A%84%E4%BA%A7%E5%93%81%E5%8A%9F%E8%83%BD%E6%89%80%E6%9C%89%E6%9D%83"><span class="toc-text">8. 端到端的产品功能所有权</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#9-%E5%9C%A8%E5%8F%8D%E5%A4%8D%E7%9A%84%E5%AD%A6%E4%B9%A0%E5%BE%AA%E7%8E%AF%E4%B8%AD%E7%BB%83%E5%B0%B1%E5%BC%BA%E7%83%88%E7%9A%84%E4%BA%A7%E5%93%81%E7%9B%B4%E8%A7%89"><span class="toc-text">9. 在反复的学习循环中练就强烈的产品直觉</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%88%90%E4%B8%BA%E6%9B%B4%E6%9C%89%E4%BA%A7%E5%93%81%E6%80%9D%E7%BB%B4%E7%9A%84%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E5%87%A0%E7%82%B9%E5%BB%BA%E8%AE%AE"><span class="toc-text">成为更有产品思维的工程师的几点建议</span></a></li></ol></li></ol>
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19px;">留学</a> <a href="/tags/reflection/" style="font-size: 18px;">反思</a> <a href="/tags/writing/" style="font-size: 17px;">写作</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/ethics/" style="font-size: 16px;">伦理</a> <a href="/tags/literature/" style="font-size: 15px;">文学</a> <a href="/tags/career/" style="font-size: 14px;">职场</a> <a href="/tags/self/" style="font-size: 13px;">自我</a> <a href="/tags/art/" style="font-size: 12px;">艺术</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>
