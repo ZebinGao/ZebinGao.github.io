@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appium 的历史：从 iOSAuto 到 Appium 3 | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷，以及中二病段子小剧场":"A long scroll of youthful memories, plus chūnibyō skits","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","Python并行编程":"Parallel Programming in Python","Python+MPI 并行编程课程笔记：并行计算、点对点与集合通信、问题分解":"Course notes on parallel programming with Python and MPI: parallel computing, point-to-point and collective communication, and problem decomposition","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷，以及中二病段子小剧场":"Ein langes Panorama der Jugenderinnerungen, dazu Chūnibyō-Sketche","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","Python并行编程":"Parallele Programmierung mit Python","Python+MPI 并行编程课程笔记：并行计算、点对点与集合通信、问题分解":"Vorlesungsnotizen zur parallelen Programmierung mit Python und MPI: Parallelisierung, Punkt-zu-Punkt- und Kollektivkommunikation sowie Problemdekomposition","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">Appium 的历史：从 iOSAuto 到 Appium 3</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2026年12月17日</span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <h1 id="Appium-的历史：从-iOSAuto-到-Appium-3"><a href="#Appium-的历史：从-iOSAuto-到-Appium-3" class="headerlink" title="Appium 的历史：从 iOSAuto 到 Appium 3"></a>Appium 的历史：从 iOSAuto 到 Appium 3</h1><p>Appium 官方文档的「项目历史」一篇，原文：<a target="_blank" rel="noopener" href="https://appium.io/docs/zh/v4/intro/history/">https://appium.io/docs/zh/v4/intro/history/</a>。Appium 自 2012 年以来以某种形式存在至今，先后由不同的个人和组织掌舵，甚至用三种编程语言实现过——C#、Python、Node.js。这条时间线讲的是一件事：一个测试经理为了解决自己的痛点鼓捣出来的内部工具，怎么一步步长成移动自动化的事实标准。</p>
+<h2 id="早期灵感：iOSAuto-诞生（2011）"><a href="#早期灵感：iOSAuto-诞生（2011）" class="headerlink" title="早期灵感：iOSAuto 诞生（2011）"></a>早期灵感：iOSAuto 诞生（2011）</h2><p>Dan Cuellar 当时是 Zoosk 的测试经理，遇到一个绕不开的问题：iOS 产品的测试通过时间越来越长，难以控制。砍测试用例当然能省时间，但会带来额外的风险——尤其当时给已上架的应用提交一个补丁，光过 App Store 审核就要好几天。他回想起做网站的日子，意识到答案是自动化。</p>
+<p>他调研了现有的工具，发现都有硬伤：</p>
+<ul>
+<li>Apple 官方的 UIAutomation：测试必须用 JavaScript 编写，不允许实时调试或解释执行，还只能在 Xcode 的性能分析工具 Instruments 里运行</li>
+<li>第三方工具：用的是私有 API，要求把 SDK 和 HTTP 服务器嵌进被测应用里</li>
+</ul>
+<p>对现有选项都不满意，Dan 向经理要了一些额外的时间，看看能不能找到更好的办法。他花了两周探索和试验，目标是用 Apple 批准的技术来自动化 iOS 应用。第一版实现用 AppleScript 通过 OS X 辅助功能 API 给 Mac UI 元素发消息，勉强能跑，但真机上完全不行。于是他换了个思路：<strong>如果能让 UIAutomation 框架像解释器一样实时运行呢？</strong> 他确定了关键就一件事——找到办法在 UIAutomation 的 JavaScript 程序里接收、执行、回复命令。利用 Apple 提供的执行 shell 命令的实用工具，他先 <code>cat</code> 按顺序排好的文本文件来接收命令，<code>eval()</code> 输出执行它们，再用 Python 把结果写回磁盘；外面套一层 C# 代码，提供 Selenium 风格的语法来组织 JavaScript 命令。<strong>iOSAuto 就此诞生。</strong></p>
+<h2 id="2012-年-Selenium-大会：五分钟的闪电演讲"><a href="#2012-年-Selenium-大会：五分钟的闪电演讲" class="headerlink" title="2012 年 Selenium 大会：五分钟的闪电演讲"></a>2012 年 Selenium 大会：五分钟的闪电演讲</h2><p>Dan 本来是去 2012 年伦敦 Selenium 大会讲一个完全不同的主题。作为演讲的一部分，他演示了这套 Selenium 语法的 iOS 自动化——本意是展示平台无关的测试怎么写：测试逻辑通用，底下垫一层接口一致的平台专属页面对象。让他意外的是，这套架构让 iOS 测试跑起来跟 WebDriver 测试一样。有几个人建议他稍后在会上做个闪电演讲，讲讲它是怎么工作的。</p>
+<p>大会第二天，Dan 上台。Selenium 联合创始人 Jason Huggins 主持闪电演讲环节。Dan 加载演示文稿时出了技术故障，Jason 几乎要放下一个演讲了，屏幕才在最后一刻亮起来。他讲了实现细节和工作原理，呼吁大家贡献代码，五分钟后讲完。观众礼貌地鼓了掌，他下了台。</p>
+<h2 id="电话响起：开源与-WebDriver-协议"><a href="#电话响起：开源与-WebDriver-协议" class="headerlink" title="电话响起：开源与 WebDriver 协议"></a>电话响起：开源与 WebDriver 协议</h2><p>大会四个月后，Jason 打电话给 Dan。Jason 当时正在 Sauce Labs 给客户做 iOS 测试支持，还记得那场闪电演讲，觉得这项目用得上——但 Dan 的源代码没有公开。Jason 约他见面。那周晚些时候，两人在旧金山一家酒吧碰头，Dan 给 Jason 看了 iOSAuto 的源码。</p>
+<p>Jason 是多年的开源倡导者，劝 Dan 把代码以开源许可发布。8 月，C# 源码上了 GitHub（<a target="_blank" rel="noopener" href="https://github.com/penguinho/appium-old/commit/3ab56d3a5601897b2790b5256351f9b5af3f9e90">首个提交</a>）。Jason 又建议换一门对潜在贡献者更有吸引力的语言，Dan 传了 <a target="_blank" rel="noopener" href="https://github.com/penguinho/appium-old/commit/9b891207be0957bf209a77242750da17d3eb8eda">Python 版本</a>。9 月，Jason 给项目加了 Web 服务器，开始通过 HTTP 实现 <a target="_blank" rel="noopener" href="https://github.com/hugs/appium-old/commit/ae8fe4578640d9af9137d0546190fa29317d1499">WebDriver 协议</a>——从此任何语言写的任何 Selenium WebDriver 客户端库，都能给 iOSAuto 写脚本了。</p>
+<h2 id="移动测试峰会：改名-Appium"><a href="#移动测试峰会：改名-Appium" class="headerlink" title="移动测试峰会：改名 Appium"></a>移动测试峰会：改名 Appium</h2><p>Jason 决定让项目在 11 月的移动测试峰会上亮相，但建议先改个新名字。众人提了不少想法，最终选定了 AppleCart。一天后，Jason 在浏览 Apple 关于版权和商标的指导文件时注意到：在“Apple 会保护其商标的名称”示例那一节，第一个例子就是 AppleCart。他打电话告知 Dan 这个情况，两人又集思广益了一阵，然后 Jason 中了大奖：<strong>Appium——应用程序的 Selenium（Selenium for apps）。</strong></p>
+<h2 id="Sauce-Labs-与-Node-js：推倒重来"><a href="#Sauce-Labs-与-Node-js：推倒重来" class="headerlink" title="Sauce Labs 与 Node.js：推倒重来"></a>Sauce Labs 与 Node.js：推倒重来</h2><p>2013 年 1 月，移动测试峰会后不久，Sauce Labs 决定全力投入 Appium，投入更多开发力量，并组建工作组评估项目现状、规划前进方向。工作组成员包括 Jonathan Lipps（后来的项目负责人）。他们得出两个决定：Appium 需要重生；框架选 Node.js。理由很直接——Node 以快速高效的 Web 服务器后端著称，而 Appium 说到底就是一个高度专业化的 Web 服务器；同时 JavaScript 作为一门语言足够平易近人，能让 Appium 长成比其他选项更大的开源开发者社区。</p>
+<p>仅仅几天之内，团队就基于 Appium 的现有工作做出了功能与 Python 版持平的新版本，为 Appium 的基本架构奠定了基础——从那时起一直沿用到今天。冲刺开始几周后，Jonathan Lipps 被正式指定为项目负责人，开始规划如何让更多社区成员参与 Appium 的开发。</p>
+<h2 id="走向世界（2013）"><a href="#走向世界（2013）" class="headerlink" title="走向世界（2013）"></a>走向世界（2013）</h2><p>Jonathan 认定，吸引用户和贡献者的最佳方式，是去会议和聚会上让尽可能多的开发者见到 Appium。新版 Appium 在 2013 年谷歌测试自动化大会上（<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=1J0aXDbjiUE">视频</a>）首次公开亮相；同年晚些时候又出现在美国各地以及英国、波兰、葡萄牙、澳大利亚的会议和聚会上。值得一提的有两场：Jonathan 让 Appium 作为乐队中的一件乐器登台表演，Dan 则为 Selenium 大会制作了一个 Appium 视频集锦。</p>
+<p>布道的同时项目也没停下：2013 年初发布了 Android 和 Selendroid 支持，Appium 成为第一个真正的跨平台自动化框架；到 2013 年底，提交数已超过 1,000。</p>
+<h2 id="通往-1-0（2014）"><a href="#通往-1-0（2014）" class="headerlink" title="通往 1.0（2014）"></a>通往 1.0（2014）</h2><p>Appium 开始显著增长和成熟。2014 年 5 月，Appium 1.0 发布，是项目发展的里程碑。Appium 拿下 Black Duck 开源新秀奖、InfoWorld Bossie 奖等多个奖项，成为最流行的开源跨平台移动自动化框架。稳定性得到改善，bug 得到优先处理和修复，功能持续加入。Sauce Labs 又增加了投入 Appium 的开发者人数，但整个社区继续参与项目的方向把控和贡献，治理仍在公开的邮件列表和 GitHub issue 里进行。</p>
+<h2 id="面向生态的架构重写"><a href="#面向生态的架构重写" class="headerlink" title="面向生态的架构重写"></a>面向生态的架构重写</h2><p>提交者团队渐渐看清一件事：当时的代码库对大型分布式团队里的兼职贡献者并不友好。于是他们抓住机会从头重写了 Appium：使用更现代的 JavaScript 语言版本，重做架构，让用户和第三方开发者能轻松构建自己的 Appium“驱动（driver）”，让新贡献者更容易熟悉代码库，让核心团队之外的团队也能为 Appium 添加对新平台的支持。这一愿景很快开始兑现——微软为 Windows 桌面应用自动化添加了驱动，Youi.tv 为自己的应用自动化添加了驱动。</p>
+<h2 id="捐给基金会（2016）"><a href="#捐给基金会（2016）" class="headerlink" title="捐给基金会（2016）"></a>捐给基金会（2016）</h2><p>2016 年底，Sauce Labs 把 Appium 捐赠给 <a target="_blank" rel="noopener" href="https://js.foundation">JS 基金会</a>，向世界证明 Sauce 承诺 Appium 保持开源。JS 基金会是一个非营利性开源管理组织，替开源项目持有版权，保障它们在社区中拥有长久而成功的任期。转入基金会后，无论个人贡献者，还是代表众多对 Appium 前进有兴趣的公司的贡献者，参与的大门都开得更敞了。</p>
+<p>后来 JS 基金会并入 <a target="_blank" rel="noopener" href="https://openjsf.org">OpenJS 基金会</a>，Appium 成为该基金会的影响力项目（impact project）。</p>
+<h2 id="Appium-2-0（2023）：从项目到生态"><a href="#Appium-2-0（2023）：从项目到生态" class="headerlink" title="Appium 2.0（2023）：从项目到生态"></a>Appium 2.0（2023）：从项目到生态</h2><p>Appium 2 于 2023 年发布，引入全新架构，把重心从一体化项目转移到“作为生态系统的 Appium”：任何人都可以开发和共享自己的 Appium 扩展（驱动和插件），自动化相关的开发面向远超 iOS 和 Android 的平台打开了一个充满可能性的世界。第三方扩展因此大量涌现——Flutter 和 Windows 的新驱动、模拟 API 和管理设备农场的插件、基于 Rust 和 Swift 的新 Appium 客户端等等。</p>
+<p>大约在这个时期，Appium 还启动了赞助计划，吸引了各种大小的赞助商。这让项目有能力回馈社区，为贡献者的志愿工作提供补偿。</p>
+<h2 id="Appium-3-0（2025）：小版本，大方向"><a href="#Appium-3-0（2025）：小版本，大方向" class="headerlink" title="Appium 3.0（2025）：小版本，大方向"></a>Appium 3.0（2025）：小版本，大方向</h2><p>2025 年迎来了 Appium 3 的发布。这次更新比 Appium 2 小得多：只包含少量行为变化，重点是删除已弃用的代码、兼容更现代的生态。范围收窄也在意料之中——自 Appium 2 起，主要的功能开发工作已转移到各个驱动和插件上，其中许多在 Appium 2 时代都经历了多次重大更新。</p>
+<h2 id="关键要点"><a href="#关键要点" class="headerlink" title="关键要点"></a>关键要点</h2><ul>
+<li>Appium 的起点是一位测试经理的两周探索：绕开私有 API 和嵌入式 SDK，只用 Apple 批准的技术做自动化</li>
+<li>WebDriver 协议加 HTTP 服务器是它的立身之本——任何语言的 Selenium 客户端都能连上来写测试</li>
+<li>三次语言更替（C# → Python → Node.js）和几次架构重写，每次都是为了降低贡献门槛</li>
+<li>2.0 之后 Appium 本体退居“生态内核”，功能开发转移到驱动和插件</li>
+</ul>
+
+        
+    </div>
+</article>
+
+
+
+
+
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19px;">留学</a> <a href="/tags/reflection/" style="font-size: 18px;">反思</a> <a href="/tags/writing/" style="font-size: 17px;">写作</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/ethics/" style="font-size: 16px;">伦理</a> <a href="/tags/literature/" style="font-size: 15px;">文学</a> <a href="/tags/career/" style="font-size: 14px;">职场</a> <a href="/tags/self/" style="font-size: 13px;">自我</a> <a href="/tags/art/" style="font-size: 12px;">艺术</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>
