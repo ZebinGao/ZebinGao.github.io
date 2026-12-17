@@ -1060,6 +1060,50 @@ a.movie-item:hover {
 }
 
 /* =========================================================
+   链接清单页（frontmatter 写 linklist: true 的页面）
+   一行式 md 清单的美化：条目分隔线、悬停高亮、行内代码徽章化
+========================================================= */
+.link-list-page .content.markdown ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0 0 20px;
+}
+.link-list-page .content.markdown ul li {
+    margin: 0;
+    padding: 12px 6px;
+    border-bottom: 1px dashed var(--border-color);
+    line-height: 1.8;
+    transition: background 0.2s;
+}
+.link-list-page .content.markdown ul li:last-child {
+    border-bottom: none;
+}
+.link-list-page .content.markdown ul li:hover {
+    background: rgba(var(--accent-rgb), 0.06);
+}
+.link-list-page .content.markdown ul li a {
+    font-weight: 600;
+    color: var(--text-main);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(var(--accent-rgb), 0.4);
+    transition: color 0.2s, border-color 0.2s;
+}
+.link-list-page .content.markdown ul li a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+}
+.link-list-page .content.markdown ul li code {
+    background: rgba(var(--accent-rgb), 0.08);
+    border: 1px solid rgba(var(--accent-rgb), 0.35);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 1px 10px;
+    font-size: 0.8rem;
+    font-family: inherit;
+    white-space: nowrap;
+}
+
+/* =========================================================
    右侧挂件通用样式
 ========================================================= */
 .widget {
