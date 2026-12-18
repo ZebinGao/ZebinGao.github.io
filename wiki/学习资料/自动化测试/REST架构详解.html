@@ -119,7 +119,7 @@
     <div class="content markdown">
         
             <p>这篇是博客园文章《REST架构详解》的整理稿。原文由寒江雪_独钓写于 2019 年 5 月 21 日：<a target="_blank" rel="noopener" href="https://www.cnblogs.com/hanjiangxuedudiao/articles/10898976.html">https://www.cnblogs.com/hanjiangxuedudiao/articles/10898976.html</a>，后来被原样转载过，比如我家有只江小白 2024 年 3 月 26 日发的这一篇：<a target="_blank" rel="noopener" href="https://www.cnblogs.com/cqx6388/p/18097076">https://www.cnblogs.com/cqx6388/p/18097076</a>。文章是一篇综述，讲 REST 是什么、为什么值得用、RESTful API 具体怎么设计，最后附一份各端框架的清单。设计细则那一节和阮一峰《RESTful API 设计指南》的结构一致，成熟度模型出自 Martin Fowler 的文章，推导过程引自 Fielding 的博士论文，文末列了参考资料。它和同目录<a href="/wiki/学习资料/自动化测试/视频连接/">视频连接</a>里的 Flask 课程对得上：Flask 讲的路由、request、返回 JSON，做的就是 REST 说的这一套。</p>
-<h2 id="REST-是什么"><a href="#REST-是什么" class="headerlink" title="REST 是什么"></a>REST 是什么</h2><p>REST 是 Representational State Transfer 的缩写，一般译作”表现层状态转化”。先要分清两个词：REST 是一种设计风格，不是标准；一个架构符合 REST 的原则，就叫 RESTful 架构。</p>
+<h2 id="REST-是什么"><a href="#REST-是什么" class="headerlink" title="REST 是什么"></a>REST 是什么</h2><p>REST 是 Representational State Transfer 的缩写，一般译作“表现层状态转化”。先要分清两个词：REST 是一种设计风格，不是标准；一个架构符合 REST 的原则，就叫 RESTful 架构。</p>
 <h3 id="起源"><a href="#起源" class="headerlink" title="起源"></a>起源</h3><p>Web 发展到 1995 年前后，CGI、ASP 这些技术出现了，沿用了多年、主要面向静态文档的 HTTP/1.0 满足不了 Web 应用的需要，得设计新版本的协议。Roy Fielding 是 Apache HTTP 服务器的核心开发者，也是 Apache 软件基金会的合作创始人。他在 HTTP/1.0 协议专家组里显露了洞察力，后来成了 HTTP/1.1 专家组的负责人。HTTP/1.1 的第一个草稿在 1996 年 1 月发布，修了三年多，1999 年 6 月成为 IETF 的正式规范，包括 RFC 2616 和管客户端身份认证的 RFC 2617。</p>
 <p>设计 HTTP/1.1 的时候，Fielding 和同事总结了 Web 在技术架构上成功的原因，把它们纳入一套理论框架，再用这套框架指导协议的设计。这套理论起初以备忘录的形式在专家组成员之间交流，没有在外界流传。Fielding 做完 HTTP/1.1 回到加州大学欧文分校读博士，2000 年在博士论文里把它系统地写出来，并推导出一种新的架构风格，取名 REST。</p>
 <p>原文作者觉得通行的中译不好懂，说这个名字少了主语，全称应该是 Resource Representational State Transfer，通俗地讲就是：资源在网络中以某种表现形式进行状态转移。拆开来是三段：</p>
@@ -129,7 +129,7 @@
 <li><strong>State Transfer</strong>：状态变化，通过 HTTP 动词实现</li>
 </ul>
 <h3 id="成熟度模型"><a href="#成熟度模型" class="headerlink" title="成熟度模型"></a>成熟度模型</h3><p>Martin Fowler 介绍过理查德森成熟度模型（Richardson Maturity Model），用一个接口做到了哪一级来衡量它离 REST 有多远。原文按这个模型分四级讲。</p>
-<p><strong>Level 0，POX。</strong> 整个应用只有一个 URL 上的”上帝接口”，靠交换的 XML 内容操作所有资源，接口越做越复杂，越来越难维护。这一级不算 REST。</p>
+<p><strong>Level 0，POX。</strong> 整个应用只有一个 URL 上的“上帝接口”，靠交换的 XML 内容操作所有资源，接口越做越复杂，越来越难维护。这一级不算 REST。</p>
 <p><strong>Level 1，资源。</strong> 每种资源有了自己的 URL，每个接口更紧凑、更内聚，好维护了。但它带来两个问题。URL 模板让服务器端和客户端紧耦合，服务器一想改 URL 方案，就会弄坏已有的客户端应用。URL 隧道（tunneling）除了有同样的问题，还放弃了 HTTP 协议标准带来的好处。早期 Rails 的路由就是这一级，Rails 3 起开始向 Level 2 靠拢。</p>
 <p><strong>Level 2，HTTP 动词。</strong> 用 POST、GET、PUT、DELETE 对各种资源做增删改查，接口更统一，语义更明确，HTTP 提供的好处差不多能免费得到。这时候不同的 URI 要代表不同的资源，HTTP 头和有效载荷都带业务逻辑：方法对应增删改查，状态码对应操作结果。这一级有两样实惠：</p>
 <ul>
@@ -137,9 +137,9 @@
 <li><strong>健壮</strong>。HEAD、GET、PUT、DELETE 是幂等的，对同一资源的多次请求永远代表同一个意思。服务器没有响应或者返回了错误码，客户端可以放心地再执行一次同样的操作，不用担心重复操作带来别的结果。POST、PATCH 就不行，客户端得先和服务器确认资源现在的状态，才能决定下一步。</li>
 </ul>
 <p>原文说，绝大部分 RESTful 应用就停在这一级，也满足了大多数需求。</p>
-<p><strong>Level 3，超媒体控件。</strong> 把网站想成一台状态机：用户在一连串状态转换里完成自己的目标，每一步页面都告诉你现在的状态和可能的下一步操作。链接、按钮这类东西就是超媒体控件（Hypermedia Controls），是这台状态机的引擎，带来的是服务可发现（service discoverability）和自我描述（self-documenting）。这一级想给超媒体控件定一套标准的、高度可扩展的语义和表现形式，让机器和机器之间不靠人工干预也能通用交互。原文举的例子：对一个通用的购物客户端说”给我买个最便宜的 Xbox”，它自己去搜索，在前 10 个购物网站比价，挑出最便宜的，然后下单、付款、填收件地址。</p>
+<p><strong>Level 3，超媒体控件。</strong> 把网站想成一台状态机：用户在一连串状态转换里完成自己的目标，每一步页面都告诉你现在的状态和可能的下一步操作。链接、按钮这类东西就是超媒体控件（Hypermedia Controls），是这台状态机的引擎，带来的是服务可发现（service discoverability）和自我描述（self-documenting）。这一级想给超媒体控件定一套标准的、高度可扩展的语义和表现形式，让机器和机器之间不靠人工干预也能通用交互。原文举的例子：对一个通用的购物客户端说“给我买个最便宜的 Xbox”，它自己去搜索，在前 10 个购物网站比价，挑出最便宜的，然后下单、付款、填收件地址。</p>
 <p>原文接着归纳了四条基本原则，做到了就可以叫 RESTful 架构：使用 HTTP 动词 GET、POST、PUT、DELETE；无状态连接，服务器端不保存过多上下文，每个请求都是独立的；为每个资源设置 URI；通过 XML、JSON 传递数据。它换来三点：互联网环境下，任何应用的架构和 API 都能被快速理解；分布式环境下，任何请求都可以发给任意一台服务器；异构环境下，任何资源的访问和使用方式都统一。一句话概括：URL 定位资源，用 HTTP 动词描述操作。</p>
-<h3 id="超媒体与-HATEOAS"><a href="#超媒体与-HATEOAS" class="headerlink" title="超媒体与 HATEOAS"></a>超媒体与 HATEOAS</h3><p>Fielding 有严格的规定：超媒体（hypermedia）是 REST 的先决条件，别的东西都不该自称 REST。超媒体是多媒体系统里用超链接构成的那部分，关键角色是超链接。”超媒体作为应用引擎的状态”意思是：应用引擎的状态变更，由客户端访问不同的超媒体资源来驱动。</p>
+<h3 id="超媒体与-HATEOAS"><a href="#超媒体与-HATEOAS" class="headerlink" title="超媒体与 HATEOAS"></a>超媒体与 HATEOAS</h3><p>Fielding 有严格的规定：超媒体（hypermedia）是 REST 的先决条件，别的东西都不该自称 REST。超媒体是多媒体系统里用超链接构成的那部分，关键角色是超链接。“超媒体作为应用引擎的状态”意思是：应用引擎的状态变更，由客户端访问不同的超媒体资源来驱动。</p>
 <p>原文拿一个 API 响应做例子：</p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs text">GET https://api.github.com/authorizations<br>&#123;<br>  &quot;author&quot;: &quot;github&quot;,<br>  &quot;video&quot;: &#123;<br>    &quot;large&quot;:  &quot;https://api.github.com/Japan/large.avi.png&quot;,<br>    &quot;medium&quot;: &quot;https://api.github.com/Japan/media.avi.png&quot;,<br>    &quot;small&quot;:  &quot;https://api.github.com/Japan/small.avi.png&quot;<br>  &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
 <p>响应里带的是三种清晰度的链接，不是三个视频本身。客户端因此知道有哪些选择、地址在哪里，可以按自己的场景挑一种，只需要高清的就不必把三种都下载。原文说这是一箭三雕：减少了网络负载，增进了客户端的灵活性，也增进了 API 的可探索性。</p>
@@ -154,7 +154,7 @@
 <li><strong>无状态</strong>：通信的会话状态全部由客户端负责维护</li>
 <li><strong>缓存</strong>：响应内容可以在通信连接的某处缓存，改善网络效率</li>
 <li><strong>统一接口</strong>：通信链上的组件通过统一的接口相互通信，提高交互的可见性</li>
-<li><strong>分层系统</strong>：每个组件只能”看到”和它交互的紧邻层，结构因此分成若干等级</li>
+<li><strong>分层系统</strong>：每个组件只能“看到”和它交互的紧邻层，结构因此分成若干等级</li>
 <li><strong>按需代码</strong>（可选）：支持下载并执行一些代码，扩展客户端的功能，原文举的例子是 Java Applet、Flash 和 JS</li>
 </ul>
 <p>HTTP/1.1 是 REST 的一个实例。原文按过程视图讲了它：用户代理处在三个并行交互（a、b、c）的中间，自己的缓存满足不了请求，就根据每个资源标识符的属性和客户端的配置，把请求路由到资源的来源。</p>
@@ -216,7 +216,7 @@
 <li><strong>可伸缩性</strong>：用好通信链各个位置的 HTTP 缓存组件。很多时候在前端做性能优化，效果不亚于只在服务器端做，但 HTTP 协议层的缓存常被忽略。</li>
 <li><strong>松耦合</strong>：统一接口加超媒体驱动，让服务器和客户端能在很大范围内相对独立地运行。给企业内网设计 API，松耦合不是重点；给互联网设计 API，它是必选项，不仅在设计时要关注，而且应该排在最前面。</li>
 </ul>
-<p>原文最后引了知乎上覃超的一段话作通俗的总结：”古代”网页前后端是融在一起的，比如 PHP、JSP，桌面时代问题不大；移动互联网发展起来后，各种类型的客户端层出不穷，RESTful 用一套统一的接口同时给 Web、iOS 和 Android 提供服务。开放平台不需要显式的前端，只需要一套提供服务的接口，RESTful 更是它们最好的选择。</p>
+<p>原文最后引了知乎上覃超的一段话作通俗的总结：“古代”网页前后端是融在一起的，比如 PHP、JSP，桌面时代问题不大；移动互联网发展起来后，各种类型的客户端层出不穷，RESTful 用一套统一的接口同时给 Web、iOS 和 Android 提供服务。开放平台不需要显式的前端，只需要一套提供服务的接口，RESTful 更是它们最好的选择。</p>
 <h2 id="RESTful-API-怎么设计"><a href="#RESTful-API-怎么设计" class="headerlink" title="RESTful API 怎么设计"></a>RESTful API 怎么设计</h2><h3 id="1-协议"><a href="#1-协议" class="headerlink" title="1. 协议"></a>1. 协议</h3><p>API 和用户之间的通讯协议用 HTTP/HTTPS。</p>
 <h3 id="2-域名"><a href="#2-域名" class="headerlink" title="2. 域名"></a>2. 域名</h3><p>尽量把 API 部署在专用域名之下：</p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">https://api.example.com<br></code></pre></td></tr></table></figure>
@@ -296,8 +296,8 @@
 <hr>
 <blockquote>
 <p>备注：原文有几处笔误，本文按正确的写：HEAD 误作 HRAD，OPTIONS 误作 PTIONS，<code>?page=2</code> 误作 <code>?page-2</code>，还有 ULR、DETC。</p>
-<p>原文说”HEAD，GET，PUT，DELETE 是安全的，幂等的”，把两个概念并在了一起。按现行规范 <a target="_blank" rel="noopener" href="https://www.rfc-editor.org/rfc/rfc9110">RFC 9110</a>，安全方法只有 GET、HEAD、OPTIONS 和 TRACE，意思是不改服务器的状态；幂等方法除了这四个还有 PUT 和 DELETE，意思是重复执行结果不变。原文紧接着说的”没响应可以放心重发”，依据的是幂等，不是安全。</p>
-<p>原文说成熟度模型”有 3 分等级”，Fowler 的模型是 0 到 3，一共四级，Level 0 本身也算一级。</p>
+<p>原文说“HEAD，GET，PUT，DELETE 是安全的，幂等的”，把两个概念并在了一起。按现行规范 <a target="_blank" rel="noopener" href="https://www.rfc-editor.org/rfc/rfc9110">RFC 9110</a>，安全方法只有 GET、HEAD、OPTIONS 和 TRACE，意思是不改服务器的状态；幂等方法除了这四个还有 PUT 和 DELETE，意思是重复执行结果不变。原文紧接着说的“没响应可以放心重发”，依据的是幂等，不是安全。</p>
+<p>原文说成熟度模型“有 3 分等级”，Fowler 的模型是 0 到 3，一共四级，Level 0 本身也算一级。</p>
 <p>文中的例子和清单停留在 2019 年。按需代码举的 Java Applet 和 Flash 已经停用，AngularJS 在 2022 年 1 月停止维护。RFC 2616 在 2014 年被 RFC 7230 到 7235 取代，2022 年又被 RFC 9110 到 9112 取代，查状态码的定义以新规范为准。GitHub 的 API 文档从 developer.github.com/v3 迁到了 <a target="_blank" rel="noopener" href="https://docs.github.com/en/rest">docs.github.com 的 REST 一节</a>。</p>
 </blockquote>
 
