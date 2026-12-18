@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST 架构详解 | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">REST 架构详解</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2026年12月18日</span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>这篇是博客园文章《REST架构详解》的整理稿。原文由寒江雪_独钓写于 2019 年 5 月 21 日：<a target="_blank" rel="noopener" href="https://www.cnblogs.com/hanjiangxuedudiao/articles/10898976.html">https://www.cnblogs.com/hanjiangxuedudiao/articles/10898976.html</a>，后来被原样转载过，比如我家有只江小白 2024 年 3 月 26 日发的这一篇：<a target="_blank" rel="noopener" href="https://www.cnblogs.com/cqx6388/p/18097076">https://www.cnblogs.com/cqx6388/p/18097076</a>。文章是一篇综述，讲 REST 是什么、为什么值得用、RESTful API 具体怎么设计，最后附一份各端框架的清单。设计细则那一节和阮一峰《RESTful API 设计指南》的结构一致，成熟度模型出自 Martin Fowler 的文章，推导过程引自 Fielding 的博士论文，文末列了参考资料。它和同目录<a href="/wiki/学习资料/自动化测试/视频连接/">视频连接</a>里的 Flask 课程对得上：Flask 讲的路由、request、返回 JSON，做的就是 REST 说的这一套。</p>
+<h2 id="REST-是什么"><a href="#REST-是什么" class="headerlink" title="REST 是什么"></a>REST 是什么</h2><p>REST 是 Representational State Transfer 的缩写，一般译作”表现层状态转化”。先要分清两个词：REST 是一种设计风格，不是标准；一个架构符合 REST 的原则，就叫 RESTful 架构。</p>
+<h3 id="起源"><a href="#起源" class="headerlink" title="起源"></a>起源</h3><p>Web 发展到 1995 年前后，CGI、ASP 这些技术出现了，沿用了多年、主要面向静态文档的 HTTP/1.0 满足不了 Web 应用的需要，得设计新版本的协议。Roy Fielding 是 Apache HTTP 服务器的核心开发者，也是 Apache 软件基金会的合作创始人。他在 HTTP/1.0 协议专家组里显露了洞察力，后来成了 HTTP/1.1 专家组的负责人。HTTP/1.1 的第一个草稿在 1996 年 1 月发布，修了三年多，1999 年 6 月成为 IETF 的正式规范，包括 RFC 2616 和管客户端身份认证的 RFC 2617。</p>
+<p>设计 HTTP/1.1 的时候，Fielding 和同事总结了 Web 在技术架构上成功的原因，把它们纳入一套理论框架，再用这套框架指导协议的设计。这套理论起初以备忘录的形式在专家组成员之间交流，没有在外界流传。Fielding 做完 HTTP/1.1 回到加州大学欧文分校读博士，2000 年在博士论文里把它系统地写出来，并推导出一种新的架构风格，取名 REST。</p>
+<p>原文作者觉得通行的中译不好懂，说这个名字少了主语，全称应该是 Resource Representational State Transfer，通俗地讲就是：资源在网络中以某种表现形式进行状态转移。拆开来是三段：</p>
+<ul>
+<li><strong>Resource</strong>：资源，也就是数据</li>
+<li><strong>Representational</strong>：某种表现形式，比如 XML、JSON</li>
+<li><strong>State Transfer</strong>：状态变化，通过 HTTP 动词实现</li>
+</ul>
+<h3 id="成熟度模型"><a href="#成熟度模型" class="headerlink" title="成熟度模型"></a>成熟度模型</h3><p>Martin Fowler 介绍过理查德森成熟度模型（Richardson Maturity Model），用一个接口做到了哪一级来衡量它离 REST 有多远。原文按这个模型分四级讲。</p>
+<p><strong>Level 0，POX。</strong> 整个应用只有一个 URL 上的”上帝接口”，靠交换的 XML 内容操作所有资源，接口越做越复杂，越来越难维护。这一级不算 REST。</p>
+<p><strong>Level 1，资源。</strong> 每种资源有了自己的 URL，每个接口更紧凑、更内聚，好维护了。但它带来两个问题。URL 模板让服务器端和客户端紧耦合，服务器一想改 URL 方案，就会弄坏已有的客户端应用。URL 隧道（tunneling）除了有同样的问题，还放弃了 HTTP 协议标准带来的好处。早期 Rails 的路由就是这一级，Rails 3 起开始向 Level 2 靠拢。</p>
+<p><strong>Level 2，HTTP 动词。</strong> 用 POST、GET、PUT、DELETE 对各种资源做增删改查，接口更统一，语义更明确，HTTP 提供的好处差不多能免费得到。这时候不同的 URI 要代表不同的资源，HTTP 头和有效载荷都带业务逻辑：方法对应增删改查，状态码对应操作结果。这一级有两样实惠：</p>
+<ul>
+<li><strong>缓存</strong>。按 HTTP 协议，GET 是安全的、幂等的，对同一资源 GET 多少次都不会改它的状态，所以 GET 的结果可以放心缓存。只在响应里加上缓存指令，就能免费得到网络上各级缓存服务器、代理服务器和客户端的支持。原文引了一个粗略的统计：互联网上几乎所有应用，GET 和非 GET 请求的比例约为 4:1，给 GET 加上缓存，性能提升很大。</li>
+<li><strong>健壮</strong>。HEAD、GET、PUT、DELETE 是幂等的，对同一资源的多次请求永远代表同一个意思。服务器没有响应或者返回了错误码，客户端可以放心地再执行一次同样的操作，不用担心重复操作带来别的结果。POST、PATCH 就不行，客户端得先和服务器确认资源现在的状态，才能决定下一步。</li>
+</ul>
+<p>原文说，绝大部分 RESTful 应用就停在这一级，也满足了大多数需求。</p>
+<p><strong>Level 3，超媒体控件。</strong> 把网站想成一台状态机：用户在一连串状态转换里完成自己的目标，每一步页面都告诉你现在的状态和可能的下一步操作。链接、按钮这类东西就是超媒体控件（Hypermedia Controls），是这台状态机的引擎，带来的是服务可发现（service discoverability）和自我描述（self-documenting）。这一级想给超媒体控件定一套标准的、高度可扩展的语义和表现形式，让机器和机器之间不靠人工干预也能通用交互。原文举的例子：对一个通用的购物客户端说”给我买个最便宜的 Xbox”，它自己去搜索，在前 10 个购物网站比价，挑出最便宜的，然后下单、付款、填收件地址。</p>
+<p>原文接着归纳了四条基本原则，做到了就可以叫 RESTful 架构：使用 HTTP 动词 GET、POST、PUT、DELETE；无状态连接，服务器端不保存过多上下文，每个请求都是独立的；为每个资源设置 URI；通过 XML、JSON 传递数据。它换来三点：互联网环境下，任何应用的架构和 API 都能被快速理解；分布式环境下，任何请求都可以发给任意一台服务器；异构环境下，任何资源的访问和使用方式都统一。一句话概括：URL 定位资源，用 HTTP 动词描述操作。</p>
+<h3 id="超媒体与-HATEOAS"><a href="#超媒体与-HATEOAS" class="headerlink" title="超媒体与 HATEOAS"></a>超媒体与 HATEOAS</h3><p>Fielding 有严格的规定：超媒体（hypermedia）是 REST 的先决条件，别的东西都不该自称 REST。超媒体是多媒体系统里用超链接构成的那部分，关键角色是超链接。”超媒体作为应用引擎的状态”意思是：应用引擎的状态变更，由客户端访问不同的超媒体资源来驱动。</p>
+<p>原文拿一个 API 响应做例子：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs text">GET https://api.github.com/authorizations<br>&#123;<br>  &quot;author&quot;: &quot;github&quot;,<br>  &quot;video&quot;: &#123;<br>    &quot;large&quot;:  &quot;https://api.github.com/Japan/large.avi.png&quot;,<br>    &quot;medium&quot;: &quot;https://api.github.com/Japan/media.avi.png&quot;,<br>    &quot;small&quot;:  &quot;https://api.github.com/Japan/small.avi.png&quot;<br>  &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>响应里带的是三种清晰度的链接，不是三个视频本身。客户端因此知道有哪些选择、地址在哪里，可以按自己的场景挑一种，只需要高清的就不必把三种都下载。原文说这是一箭三雕：减少了网络负载，增进了客户端的灵活性，也增进了 API 的可探索性。</p>
+<p>互相链接的资源描述的是一个协议，也就是引导你达成某个目标的一系列步骤，比如点单、付款、取咖啡。所以超媒体的本质是：经由资源之间的链接，改变整个应用的状态。有一点要注意：服务器和消费者之间交换的是资源状态的表述，不是应用的状态；被转移的表述里，带着反映应用状态的链接。</p>
+<h3 id="常见的误解"><a href="#常见的误解" class="headerlink" title="常见的误解"></a>常见的误解</h3><p>原文回顾了误解是怎么来的。2000 年的时候 REST 超前于时代，Web 开发者对 HTTP 的设计意图有大量误解，导致对 HTTP 的低效率误用，一直持续到 2005 年 Web 2.0 崛起。DCOM、EJB、SOAP/WSDL 这些 DO 风格的架构满足不了互联网环境对分布式应用的约束，和 Web 自己的架构风格 REST 相冲突，很难融进 Web。所谓的 Web Services，除了把 HTTP 当底层的传输协议，和真正的 Web 没什么关系。</p>
+<p>Ruby on Rails 开始大力支持 REST 之后，一线的 Web 开发者才真正接触到它。但 Rails 把对资源的操作局限在增删改查的语义上，也就是把 CRUD 映射到 GET、POST、PUT、DELETE 四个方法，这其实收窄了 REST 的适用范围。Struts、Spring MVC 这些框架跟着模仿，一线开发者于是以为 REST 就是用四个方法对资源做 CRUD。还有很多只是没用 SOAP 的 Web 服务 API，也自称 RESTful。</p>
+<p>2008 年 10 月，Fielding 写了一篇博客，下了明确的断言：REST APIs must be hypertext-driven，REST API 必须是超文本驱动的。超文本驱动这个理念后来缩写成 HATEOAS，出自博士论文里的一句话：hypermedia as the engine of application state，把超媒体作为应用状态的引擎。原文的判断是：超文本驱动才是 REST 最核心的理念，也是 REST 达到松耦合的根本原因。</p>
+<h2 id="六个约束"><a href="#六个约束" class="headerlink" title="六个约束"></a>六个约束</h2><p>Fielding 在论文里把 REST 一路推导出来。原文配了三张图：一张是 REST 继承的架构风格和约束（图 1，每个椭圆是一种架构风格，箭头旁的词是一种约束），一张是推导出 REST 的过程图，一张是基于 REST 的架构的过程视图。图不搬过来，见原文。</p>
+<p>推导的结果是六个约束，最后一个可选：</p>
+<ul>
+<li><strong>客户-服务器</strong>：通信只能由客户端单方面发起，是请求—响应的模式</li>
+<li><strong>无状态</strong>：通信的会话状态全部由客户端负责维护</li>
+<li><strong>缓存</strong>：响应内容可以在通信连接的某处缓存，改善网络效率</li>
+<li><strong>统一接口</strong>：通信链上的组件通过统一的接口相互通信，提高交互的可见性</li>
+<li><strong>分层系统</strong>：每个组件只能”看到”和它交互的紧邻层，结构因此分成若干等级</li>
+<li><strong>按需代码</strong>（可选）：支持下载并执行一些代码，扩展客户端的功能，原文举的例子是 Java Applet、Flash 和 JS</li>
+</ul>
+<p>HTTP/1.1 是 REST 的一个实例。原文按过程视图讲了它：用户代理处在三个并行交互（a、b、c）的中间，自己的缓存满足不了请求，就根据每个资源标识符的属性和客户端的配置，把请求路由到资源的来源。</p>
+<ul>
+<li>请求 a 发给本地代理，代理经 DNS 查找找到一个缓存网关，网关把请求转发给能满足它的来源服务器。这台服务器的内部资源由一个封装过的对象请求代理架构来定义。</li>
+<li>请求 b 直接发给一台来源服务器，它用自己的缓存就能满足。</li>
+<li>请求 c 发给一个代理，这个代理能直接访问 WAIS（一种和 Web 架构分离的信息服务），并把 WAIS 的响应翻译成通用的连接器接口能识别的格式。</li>
+</ul>
+<p>每个组件只知道和自己这一侧的客户端或服务器连接器的交互。</p>
+<h2 id="为什么用-RESTful"><a href="#为什么用-RESTful" class="headerlink" title="为什么用 RESTful"></a>为什么用 RESTful</h2><p>常见的分布式应用架构风格有三种，抽象的工具各不相同：</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>风格</th>
+<th>抽象工具</th>
+<th>实例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>分布式对象（Distributed Objects，DO）</td>
+<td>对象</td>
+<td>CORBA、RMI、EJB、DCOM、.NET Remoting</td>
+</tr>
+<tr>
+<td>远程过程调用（Remote Procedure Call，RPC）</td>
+<td>过程</td>
+<td>SOAP、XML-RPC、Hessian、Flash AMF、DWR</td>
+</tr>
+<tr>
+<td>表现层状态转移（REST）</td>
+<td>资源</td>
+<td>HTTP/1.1、WebDAV</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>DO 和 RPC 在企业应用里很普遍，REST 是 Web 应用的架构风格。</p>
+<p><strong>REST 和 DO 的差别：</strong></p>
+<ul>
+<li>REST 建模的工具是资源，DO 是对象。对象的定义在各种编程语言里差别很大，所以 DO 风格通常和某种编程语言绑定，跨语言交互即使做得到，也很复杂。资源不偏向任何开发平台和编程语言。</li>
+<li>DO 没有统一接口的概念，不同 API 的接口风格可以完全不同，操作语义对中间件也不可见。</li>
+<li>DO 不用超文本，响应里只有对象本身。REST 用超媒体，交互的颗粒度更大，效率更高。</li>
+<li>REST 支持数据流和管道，DO 不支持。</li>
+<li>DO 通常带来客户端和服务器端的紧耦合。三种风格里 DO 的耦合度最大，REST 的最小，REST 的松耦合来自统一接口加超媒体驱动。</li>
+</ul>
+<p><strong>REST 和 RPC 的差别：</strong></p>
+<ul>
+<li>REST 建模的工具是资源，RPC 是过程。REST 以名词为核心，RPC 以动词为核心，可以类比成面向对象编程和面向过程编程。</li>
+<li>没有统一接口、语义对中间件不可见，这两条和 DO 一样。</li>
+<li>RPC 也不用超媒体，响应里只有消息本身。</li>
+<li>REST 支持数据流和管道，RPC 不支持。</li>
+<li>RPC 用的是平台中立的消息，耦合度比 DO 小一些，但常常还是会带来客户端和服务器端的紧耦合。统一接口加超媒体驱动，耦合度最小。</li>
+</ul>
+<p>从实用的角度看，原文说 REST 给 Web 开发者带来三方面的利益：</p>
+<ul>
+<li><strong>简单性</strong>：对开发、测试、运维人员都更简单。HTTP 的服务端和客户端开发库、功能和性能测试工具、缓存、代理服务器、防火墙，这些都是现成的日常用品，不需要昂贵的服务器和中间件就能解决大多数可伸缩性的问题。</li>
+<li><strong>可伸缩性</strong>：用好通信链各个位置的 HTTP 缓存组件。很多时候在前端做性能优化，效果不亚于只在服务器端做，但 HTTP 协议层的缓存常被忽略。</li>
+<li><strong>松耦合</strong>：统一接口加超媒体驱动，让服务器和客户端能在很大范围内相对独立地运行。给企业内网设计 API，松耦合不是重点；给互联网设计 API，它是必选项，不仅在设计时要关注，而且应该排在最前面。</li>
+</ul>
+<p>原文最后引了知乎上覃超的一段话作通俗的总结：”古代”网页前后端是融在一起的，比如 PHP、JSP，桌面时代问题不大；移动互联网发展起来后，各种类型的客户端层出不穷，RESTful 用一套统一的接口同时给 Web、iOS 和 Android 提供服务。开放平台不需要显式的前端，只需要一套提供服务的接口，RESTful 更是它们最好的选择。</p>
+<h2 id="RESTful-API-怎么设计"><a href="#RESTful-API-怎么设计" class="headerlink" title="RESTful API 怎么设计"></a>RESTful API 怎么设计</h2><h3 id="1-协议"><a href="#1-协议" class="headerlink" title="1. 协议"></a>1. 协议</h3><p>API 和用户之间的通讯协议用 HTTP/HTTPS。</p>
+<h3 id="2-域名"><a href="#2-域名" class="headerlink" title="2. 域名"></a>2. 域名</h3><p>尽量把 API 部署在专用域名之下：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">https://api.example.com<br></code></pre></td></tr></table></figure>
+<p>如果确定 API 很简单，不会有修改和进一步的扩展，可以考虑放在主域名下：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">https://example.com/api/...<br></code></pre></td></tr></table></figure>
+<h3 id="3-版本号"><a href="#3-版本号" class="headerlink" title="3. 版本号"></a>3. 版本号</h3><p>放在 URL 里，或者放在 HTTP 头里：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">https://api.example.com/v1/...<br></code></pre></td></tr></table></figure>
+<h3 id="4-路径"><a href="#4-路径" class="headerlink" title="4. 路径"></a>4. 路径</h3><p>每个网址代表一种资源，所以网址里不要有动词，只能用名词。资源是一种实体，动词应该放进 HTTP 协议。动词进 URL 还可能破坏 GET 的安全性和幂等性：原文的例子是，客户端在下面这个地址上执行 GET（而不是 POST），就能创建一笔新的咖啡订单，而按理 GET 不该改变服务的任何状态。</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">http://example.com/updateOrder?id=1234&amp;coffee=latte<br></code></pre></td></tr></table></figure>
+<p>所用的名词往往对应数据库里的表，表是同种记录的集合。比如 API 提供动物园的信息，可以这样设计：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs text">https://api.example.com/v1/zoos<br>https://api.example.com/v1/animals<br>https://api.example.com/v1/dogs<br></code></pre></td></tr></table></figure>
+<h3 id="5-HTTP-动词"><a href="#5-HTTP-动词" class="headerlink" title="5. HTTP 动词"></a>5. HTTP 动词</h3><div class="table-container">
+<table>
+<thead>
+<tr>
+<th>动词</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td>获取资源</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>新建资源，也可以用于更新资源</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>更新资源</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td>在服务器端更新资源，客户端只提供改变的属性</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>删除资源</td>
+</tr>
+<tr>
+<td>HEAD</td>
+<td>获取资源的元数据</td>
+</tr>
+<tr>
+<td>OPTIONS</td>
+<td>获取信息，看资源的哪些属性是客户端可以改变的</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="6-过滤信息"><a href="#6-过滤信息" class="headerlink" title="6. 过滤信息"></a>6. 过滤信息</h3><p>记录数量很多时，服务器不可能全部返回，要提供参数返回过滤后的数据：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs text">?limit=10                  指定返回记录的数量<br>?offset=10                 指定返回记录的开始位置<br>?page=2&amp;per_page=100       指定第几页，以及每页返回的数量<br>?sortby=name&amp;order=asc     指定按哪个属性排序，以及升序还是降序<br>?animal_type_id=1          指定筛选条件<br></code></pre></td></tr></table></figure>
+<p>参数的设计允许冗余，也就是允许 API 路径和 URL 参数偶尔重复。比如 GET /zoo/ID/animals 和 GET /animals?zoo_id=ID 的含义相同。</p>
+<h3 id="7-状态码"><a href="#7-状态码" class="headerlink" title="7. 状态码"></a>7. 状态码</h3><p>服务器返回的状态码和提示信息，常见的有下面这些。方括号里是对应的 HTTP 动词，星号表示任意动词：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs text">200 OK                    [GET]             成功返回数据，该操作幂等<br>201 Created               [POST/PUT/PATCH]  用户新建或修改数据成功<br>202 Accepted              [*]               请求进入后台排队，是异步任务<br>204 No Content            [DELETE]          删除数据成功<br>400 Bad Request           [POST/PUT/PATCH]  用户发出的请求有错，服务器没有新建或修改，该操作幂等<br>401 Unauthorized          [*]               没有权限，令牌、用户名或密码错误<br>403 Forbidden             [*]               用户得到了授权（和 401 相对），但访问被禁止<br>404 Not Found             [*]               请求针对的记录不存在，服务器没有操作，该操作幂等<br>406 Not Acceptable        [GET]             用户请求的格式不可得，比如请求 JSON，只有 XML<br>410 Gone                  [GET]             请求的资源被永久删除，不会再得到<br>422 Unprocessable Entity  [POST/PUT/PATCH]  创建一个对象时发生了验证错误<br>500 Internal Server Error [*]               服务器发生错误，用户无法判断发出的请求是否成功<br></code></pre></td></tr></table></figure>
+<p>原文建议对照 GitHub 的 API 设计，更有参考价值。</p>
+<h2 id="各端的框架"><a href="#各端的框架" class="headerlink" title="各端的框架"></a>各端的框架</h2><p>原文按 2019 年的情况列了一份清单：服务端统一提供一套 RESTful API，Web、Android、iOS 作为同级的客户端调用它。</p>
+<ul>
+<li><strong>服务端</strong>：推荐 Spring MVC、Jersey 或 Play Framework。原文给的教程是 Spring 的 Building a RESTful Web Service。</li>
+<li><strong>Android</strong>：推荐 Retrofit 或 Volley。</li>
+<li><strong>iOS</strong>：推荐 RestKit。</li>
+<li><strong>Web</strong>：可以用重量级的 AngularJS，也可以用轻量级的 Backbone 加 jQuery。</li>
+</ul>
+<p>原文的最后一节说 Django REST Framework 留到下一篇文章再详细分析，这篇里没有内容。</p>
+<h2 id="参考资料"><a href="#参考资料" class="headerlink" title="参考资料"></a>参考资料</h2><p>原文列出的参考资料：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven">REST APIs must be hypertext-driven</a>：Fielding 2008 年的博客</li>
+<li><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/27785028">REST 架构该怎么生动地理解？</a>：知乎问题</li>
+<li><a target="_blank" rel="noopener" href="https://www.ruanyifeng.com/blog/2011/09/restful.html">理解RESTful架构</a>：阮一峰，2011 年</li>
+<li><a target="_blank" rel="noopener" href="https://www.ruanyifeng.com/blog/2014/05/restful_api.html">RESTful API 设计指南</a>：阮一峰，2014 年</li>
+<li><a target="_blank" rel="noopener" href="https://martinfowler.com/articles/richardsonMaturityModel.html">Richardson Maturity Model</a>：Martin Fowler</li>
+<li><a target="_blank" rel="noopener" href="https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html">Status Code Definitions</a>：RFC 2616 第 10 节</li>
+<li><a target="_blank" rel="noopener" href="https://www.infoq.cn/article/understanding-restful-style">理解本真的 REST 架构风格</a>：InfoQ</li>
+<li><a target="_blank" rel="noopener" href="https://www.infoq.cn/article/dissertation-rest-cn">架构风格与基于网络的软件架构设计</a>：Fielding 博士论文中文版，InfoQ</li>
+</ul>
+<hr>
+<blockquote>
+<p>备注：原文有几处笔误，本文按正确的写：HEAD 误作 HRAD，OPTIONS 误作 PTIONS，<code>?page=2</code> 误作 <code>?page-2</code>，还有 ULR、DETC。</p>
+<p>原文说”HEAD，GET，PUT，DELETE 是安全的，幂等的”，把两个概念并在了一起。按现行规范 <a target="_blank" rel="noopener" href="https://www.rfc-editor.org/rfc/rfc9110">RFC 9110</a>，安全方法只有 GET、HEAD、OPTIONS 和 TRACE，意思是不改服务器的状态；幂等方法除了这四个还有 PUT 和 DELETE，意思是重复执行结果不变。原文紧接着说的”没响应可以放心重发”，依据的是幂等，不是安全。</p>
+<p>原文说成熟度模型”有 3 分等级”，Fowler 的模型是 0 到 3，一共四级，Level 0 本身也算一级。</p>
+<p>文中的例子和清单停留在 2019 年。按需代码举的 Java Applet 和 Flash 已经停用，AngularJS 在 2022 年 1 月停止维护。RFC 2616 在 2014 年被 RFC 7230 到 7235 取代，2022 年又被 RFC 9110 到 9112 取代，查状态码的定义以新规范为准。GitHub 的 API 文档从 developer.github.com/v3 迁到了 <a target="_blank" rel="noopener" href="https://docs.github.com/en/rest">docs.github.com 的 REST 一节</a>。</p>
+</blockquote>
+
+        
+    </div>
+</article>
+
+
+
+
+
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19px;">留学</a> <a href="/tags/reflection/" style="font-size: 18px;">反思</a> <a href="/tags/marriage/" style="font-size: 18px;">婚姻</a> <a href="/tags/writing/" style="font-size: 17px;">写作</a> <a href="/tags/ethics/" style="font-size: 16px;">伦理</a> <a href="/tags/literature/" style="font-size: 15px;">文学</a> <a href="/tags/career/" style="font-size: 14px;">职场</a> <a href="/tags/self/" style="font-size: 13px;">自我</a> <a href="/tags/art/" style="font-size: 12px;">艺术</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

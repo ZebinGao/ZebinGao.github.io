@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>车站：有故事的站、关掉的站和没启用的站 | 与买桂花同载酒</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="与买桂花同载酒">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单":"A curated list of software worth keeping","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单":"Eine kuratierte Liste empfehlenswerter Software","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">与买桂花同载酒</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/podcast">
+                <span></span>
+                播客
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/news">
+                <span></span>
+                热点
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">车站：有故事的站、关掉的站和没启用的站</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2026年12月18日</span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>德文维基《U-Bahn Berlin》Strecken 一节后半部分的中文笔记，原文：<a target="_blank" rel="noopener" href="https://de.wikipedia.org/wiki/U-Bahn_Berlin">https://de.wikipedia.org/wiki/U-Bahn_Berlin</a>。Kochstraße 一站在那篇原文里没有正文，材料取自维基的另外两个条目：《U-Bahnhof Kochstraße (Checkpoint Charlie)》和《Checkpoint Charlie》。这一页讲车站本身：几个有故事的站，站台长什么样，无障碍做到哪一步，哪些站关掉了，哪些站和隧道建好了却一直没启用。</p>
+<h2 id="每个站都有一个代号"><a href="#每个站都有一个代号" class="headerlink" title="每个站都有一个代号"></a>每个站都有一个代号</h2><p>除了站名，每个车站还有一个一到四个字母的代号，供运营内部使用。用处之一是在换乘站里精确指明是哪一层站台。老站的代号是一个大写字母，后面可能跟一个小写字母。两德统一以后新开或者改名的站，代号全部由大写字母组成。</p>
+<h2 id="几个值得单独说的站"><a href="#几个值得单独说的站" class="headerlink" title="几个值得单独说的站"></a>几个值得单独说的站</h2><ul>
+<li><p><strong>Kochstraße（U6），查理检查站那一站</strong>。站的全名现在是 Kochstraße (Checkpoint Charlie)，BVG 网站上写作 Kochstr./Checkpoint Charlie。站在 Kreuzberg，Friedrichstraße 和 Kochstraße、Rudi-Dutschke-Straße 的路口下面，站里有电梯，算无障碍车站。图纸出自 Heinrich Jennen，他在 1920 年就去世了，实际由 Alfred Grenander 和 Alfred Fehse 两位建筑师完成。1923 年 1 月 30 日随当时的南北地铁（Nord-Süd-Bahn，1928 年到 1966 年叫 C 线）通车，在 BVG 的车站目录里代号是 Ks。样式和 Friedrichstraße 下面其他几座站一样朴素：墙面是刷白的灰泥，站台中间一排支柱漆成黄色，为的是好认。岛式站台两头都有出口，直接上到 Friedrichstraße。</p>
+<p>柏林墙立起来以后，从 1961 年 8 月 13 日到 1989 年 12 月 22 日，往北开的车在这里停过，就一路穿过东柏林的”幽灵车站”不停靠，所以这里是这条线在西柏林地界上的最后一站。那段时间站牌上加了一行小字”Letzter Bahnhof in Berlin (West)”，意思是”柏林（西）的最后一站”。每次到站都要广播一遍，先说”Letzter Bahnhof im Westsektor”，后来改成”Letzter Bahnhof in Berlin West”，意思相同。1990 年代站台从 80 米加长到 110 米，为了停得下大断面线常见的 6 节编组。站名里的”Checkpoint Charlie”是 1996 年加上去的，在那以前就叫 Kochstraße。</p>
+<p>查理检查站（Checkpoint Charlie）本身不是地铁站，是地上的边境口岸，在 Friedrichstraße 上 Zimmerstraße 和 Kochstraße 之间，出站走几步就到。1961 年到 1990 年，它是柏林墙上的过境点之一，一边是苏占区，属于东柏林的 Mitte，一边是美占区，属于西柏林的 Kreuzberg。柏林墙修起来以后，西方盟国在 1961 年 8 月、9 月间把它设起来，为的是让自己的军人还能越过占领区边界，过境的人先登记，再听一遍交代。名字来自美国人用的三个盟军检查点，按国际字母读法取字母表里的第三个字母 C，读作 Charlie；Alpha 是 Helmstedt 和 Marienborn 之间的边境口岸，Bravo 是 Dreilinden 检查点的美方一侧，1969 年迁到了 Drewitz。</p>
+<p>这里出过几件有名的事。1961 年 10 月 27 日，苏联和美国的坦克在这里进入战斗状态，面对面停着；后来才知道，两边的指挥官都接到过命令，必要时可以使用坦克。1962 年 8 月 17 日，逃跑的 Peter Fechter 就在附近被东德边防兵开枪打中，在西方观察者的眼前失血而死。1986 年 8 月 29 日，三个东德公民开着一辆装了 5 吨砂石的卡车，撞开了边境的路障。1989 年 8 月 18 日，Hans-Peter Spitzner 带着女儿，藏在一辆盟军汽车的后备箱里过了境，他是从这里逃出去的最后一个人。西柏林这一侧紧贴着边境墙修了一座观景台，能看到东柏林那边的死亡地带和边境口岸。东柏林一侧对应的是 Friedrichstraße 过境站（GÜSt Friedrichstraße/Zimmerstraße），工作人员穿的是东德边防军的制服，其实都是国家安全部（MfS）的人。</p>
+<p>1990 年 6 月 22 日，两德统一以前，检查站在一场纪念仪式上被拆除，原建筑现在在盟军博物馆（AlliiertenMuseum）里。2000 年 8 月 13 日，第一座检查营房的原样复制品立了起来，堆着的沙袋里面灌的是混凝土，不是沙子，今天游客看到的就是它。旁边的柏林墙博物馆（Mauermuseum）1963 年 6 月 14 日开馆，2007 年有 85 万访客。</p>
+</li>
+<li><strong>Hermannplatz（U7、U8）</strong>。这里客流量不小。U7 的站台在下层，造得像一座教堂：7 米高，132 米长，22 米宽，U8 穿过的地方断开。它是随南北地铁一起修的。修建的时候 Karstadt 百货公司正好在 Hermannplatz 开业，康采恩出了一笔不小的钱来装点这座建筑，换来一个直通车站的出入口，今天还在。柏林地铁的第一批自动扶梯也是在这里启用的。</li>
+<li><strong>Alexanderplatz（U2、U5、U8）</strong>。三条线经过这里，全柏林只有 Nollendorfplatz 比它多，那里是四条。车站最早的一部分是 1913 年随今天 U2 这条线修的。1920 年代，这个广场地上地下整个翻修了一遍，给当时要修的 D 线（今天的 U8）和 E 线（今天的 U5）修了站台。改建由地铁总建筑师 Alfred Grenander 主持，做成了一座朴实的、蓝绿色调的车站。施工时还开了柏林第一条地下商业通道，今天在 U2 和 U8 之间换乘时还能看到它。</li>
+<li><strong>Wittenbergplatz（U1、U2、U3）</strong>。1902 年按 Paul Wittig 的设计建成，是一座带两个侧式站台的普通车站。1912 年按 Grenander 的设计整个改了一遍，因为多出两条线，一条往 Dahlem，一条往 Kurfürstendamm（选帝侯大街）。改完有 5 条轨道、3 个并排的站台，第 6 条轨道也预留好了。这次改建还包括新站房，对着 Wittenbergplatz 和对面的西方百货公司（KaDeWe），修得很体面。它是柏林同一层里站台最多的车站。</li>
+<li><strong>Gleisdreieck（U1、U2、U3）</strong>。站名来自一段三角线，今天已经不存在了，三角线在 1902 年通车以前建成。这条线位早就不合需要，改建计划提了很久，最后促成改建的是 1908 年 9 月 26 日的一次事故。今天这座上下两层的交叉站，是一边运营一边施工改到 1912 年的。二战后，下层站台 1945 年 10 月 21 日、上层站台 11 月 18 日恢复运营。往 Pankow 去的线路在 1961 年 8 月被柏林墙切断。1972 年起下层站台不再有车，因为 U2 只开到 Gleisdreieck，和平行的 U1 重复，不划算。1983 年下层站台重新启用过一次，当时从 Gleisdreieck 到 Kemperplatz 修了一条无人驾驶磁浮列车（M-Bahn）的试验线。两德转折以后磁浮被拆掉了，因为它挡着 U2 重新全线开通。1993 年起，两条线的车又在这里相交。2018 年 5 月 7 日 U3 延长到 Warschauer Straße 以后，上层是 U1 和 U3，下层是 U2。</li>
+<li><strong>U3 沿线 Wilmersdorf 的站</strong>。Hohenzollernplatz 到 Breitenbachplatz 之间这几座，修得明显漂亮。它们属于 1920 年行政区划改革以前还独立的城市 Wilmersdorf。Heidelberger Platz 的车站大厅像教堂，是老站里唯一有双层高度的，因为 Ringbahn 在南口以地下方式从这里穿过。直通 S-Bahn 的通道直到 1993 年 S-Bahn 恢复运营才建。Dahlem-Dorf 的站房是一栋茅草屋顶的木桁架小屋。</li>
+</ul>
+<h2 id="站台长什么样"><a href="#站台长什么样" class="headerlink" title="站台长什么样"></a>站台长什么样</h2><p>早期站台长短不一，同一条线上也有长有短。现在所有车站都改到了能跑长编组：大断面线上是 6 节编组，车长约 100 米；小断面线里负荷重的几条是 8 节编组，车长约 110 米。1950 年代以后的新站都按这个标准建。</p>
+<p>和里斯本、巴黎的地铁不同，柏林的车站没有统一的模式，不过大多数是岛式站台。修 U9 的时候，在 U1、U3、U6 的换乘站里另修了侧式站台，这样对既有隧道动得少。Unter den Linden 站修 U6 那一层、和 U5 交叉时也是这么做的。除了少数例外，其余的侧式站台都在小断面最老的那几段上，也就是 1908 年 3 月以前通车的路段。</p>
+<p>全柏林只有三座车站，不同的线路停在同一层的同一个站台上：</p>
+<ul>
+<li><strong>Mehringdamm（U6、U7）</strong>：两个岛式站台，U6 的车停外侧，U7 的车停内侧。</li>
+<li><strong>Nollendorfplatz（U1 到 U4）</strong>：一共三层。上层是 U2。中层，U1 和 U3 开往 Warschauer Straße 方向的车共用一个站台面，对面是 U4 的始发终到。下层开往 Wittenbergplatz 方向，从 Warschauer Straße 来的 U1 和 U3 共用一个站台面，对面是在 Nollendorfplatz 终到的 U3 发车。</li>
+<li><strong>Wittenbergplatz（U1、U2、U3）</strong>：一个岛式站台上，U1、U2、U3 往西或者往南；另一个岛式站台上，U2 和 U3 往东。往东的 U1 停在第三个站台，那个站台只开一侧。</li>
+</ul>
+<p>另外，Kurfürstenstraße 到 Warschauer Straße 之间的车站由 U1 和 U3 共用，两条线的车停同一个站台面。</p>
+<h2 id="无障碍"><a href="#无障碍" class="headerlink" title="无障碍"></a>无障碍</h2><p>1990 年代以来，柏林的公共交通优先做无障碍，让坐轮椅的、推婴儿车的、用助行器的人都能不靠别人乘车。一方面是车辆和站台齐平，公交和有轨电车用低地板车；另一方面是在车站修坡道和电梯。原计划到 2020 年把地铁所有车站（当时 173 座）都做完。到 2020 年 12 月底，做到的有 138 座。每座站同时铺盲道。</p>
+<h2 id="关掉的站"><a href="#关掉的站" class="headerlink" title="关掉的站"></a>关掉的站</h2><ul>
+<li><strong>Stralauer Tor</strong>。在施普雷河北岸，Warschauer Straße 和 Schlesisches Tor 两站之间。1902 年通车，1924 年改名 Osthafen，二战中完全被毁。今天只有高架桥上的桥墩还能看出点痕迹。它是唯一一座毁于战争以后没有重建的地铁站。</li>
+<li><strong>Potsdamer Platz 老站</strong>。1902 年 2 月 18 日通车，1907 年 9 月 28 日关闭。替代的车站叫 Leipziger Platz，在东北边约 120 米处，后来改名为 Potsdamer Platz。老站台拆掉了，那块地方现在是存车线。</li>
+<li><strong>Nürnberger Platz</strong>。1959 年 7 月 1 日关闭，因为旁边修了 Spichernstraße 站，用来换乘新线 G（今天的 U9）。新站还利用了 Nürnberger Platz 往 Hohenzollernplatz 方向那条很宽的折返线隧道。老站今天一点不剩，隧道在那里因为老站台而比别处宽，被用来铺 Spichernstraße 的两条折返线。作为补偿，新建了 Augsburger Straße 站。</li>
+<li><strong>Richard-Wagner-Platz 老站</strong>。在 Charlottenburg，从 1906 年 5 月 14 日用到 1970 年 5 月 1 日，1935 年 1 月 31 日以前叫 Wilhelmplatz。这段线 1906 年从 Knie 站（今天的 Ernst-Reuter-Platz）延长出来，在 Bismarckstraße 站（今天的 Deutsche Oper）岔出去。它是干线原先的西端终点，战后只有摆渡车在最后两站之间跑，先叫 AIII，1966 年起叫 5 号线。1970 年 5 月 2 日因为修 U7 关闭，由 U7 上 1978 年 4 月 28 日通车的新 Richard-Wagner-Platz 站取代。老线的轨道作为作业线，还一直通到新站的南口。</li>
+<li><strong>Französische Straße（U6）</strong>。2020 年 12 月 4 日，U5 从 Alexanderplatz 到 Brandenburger Tor 通车，Unter den Linden 站同时启用，这座站就关了，列车现在直接开过去不停。</li>
+</ul>
+<h2 id="建好了却没启用的站和隧道"><a href="#建好了却没启用的站和隧道" class="headerlink" title="建好了却没启用的站和隧道"></a>建好了却没启用的站和隧道</h2><p>柏林到处都是给规划中的线路留的预留工程。</p>
+<ul>
+<li><strong>Potsdamer Platz</strong>。这里有一座给未来线路修的车站主体结构，那条线从 Charlottenburg 通到 Weißensee。实现的可能性很小，车站现在经常临时用来办活动。</li>
+<li><strong>Oranienplatz</strong>。修当时的 D 线（今天的 U8）时一起建的，很长时间里电力公司 Bewag 把它当开关站用。线路本来可以笔直地从 Dresdener Straße 下面走，但为了接上 Moritzplatz 改了线位，所以今天 Moritzplatz 和 Kottbusser Tor 之间还有一个 90 度的弯。Dresdener Straße 下面那段隧道当时有一部分只修了单线。今天它分成三段，因为东德时期这条隧道在地上边界线的位置也被一堵墙封住了。另有一道混凝土墙把隧道和 Oranienplatz 站隔开。因为结构有问题，承受不住上面的 Dresdener Straße，这段隧道到 2015 年 7 月已经填死。</li>
+<li><strong>给 U10 留的</strong>。Rathaus Steglitz、Schloßstraße、Walther-Schreiber-Platz、Innsbrucker Platz、Kleistpark 五座站修好了车站或者主体结构。Schloßstraße 是换乘站，上下两层是方向不同的站台。U9 往 Rathaus Steglitz 或者往 Gesundbrunnen 的 Osloer Straße 去，走的其实是给 U10 准备的轨道，终点 Rathaus Steglitz 用的也是给 U10 修的站台和折返线。其余的站台空着，有参观活动的时候可以进去看。</li>
+<li><strong>Jungfernheide</strong>。和 Schloßstraße 一样，修了一座双层的车站，给 U5 的延长线用。没用的那一侧站台用围栏挡着。一并修好的、朝着原来的 Tegel 机场方向的隧道口，现在是消防的训练设施。</li>
+<li><strong>ICC 下面的 60 米</strong>。在 Masurenallee 和 Messedamm 的路口、国际会议中心（ICC）下面，有一段约 60 米长的隧道。它和那里的大型地下人行通道一起修，就在通道的正下方。它是留给一条从 Adenauerplatz 旁边经过的线路的，也就是按新规划的 U3 延长的 Uhlandstraße – Theodor-Heuss-Platz 连接线，平时当仓库用。Adenauerplatz 站本身也已经有了给这条线修的车站主体结构，是修 U7 和那里的公路隧道时一起修的。</li>
+<li><strong>通往 Otzenstraße 车辆段的旧隧道</strong>。有一条隧道曾经把今天的 U4 和 Schöneberg 的 Otzenstraße 的一座车辆段连起来，现在还剩一段。Innsbrucker Platz 的存车线在 1970 年代初修高速公路隧道时拆了。接着的隧道从 Eisackstraße 下面开始，还有约 270 米能走人，尽头是 Schöneberg 线车辆段在 Otzenstraße 的旧出口。车辆段的旧址上今天是一所学校。</li>
+<li><strong>Rathaus Spandau</strong>。修站的时候预留了两条轨道槽和站台面，给延长过来的 U2 用。</li>
+</ul>
+<hr>
+<blockquote>
+<p>备注：维基在这里链到《Liste der Berliner U-Bahnhöfe》，那是全部 175 座车站的列表，本页没有搬。无障碍的数字是 2020 年底的。Kochstraße 一站和查理检查站的材料出自维基条目《U-Bahnhof Kochstraße (Checkpoint Charlie)》和《Checkpoint Charlie》。站名加上”Checkpoint Charlie”是 1996 年，这个年份维基的条目里没写，取自 <a target="_blank" rel="noopener" href="https://ubahnberlin.org/u6/kochstrasse-checkpoint-charlie/">https://ubahnberlin.org/u6/kochstrasse-checkpoint-charlie/</a>。</p>
+</blockquote>
+
+        
+    </div>
+</article>
+
+
+
+
+
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/study-abroad/" style="font-size: 19px;">留学</a> <a href="/tags/reflection/" style="font-size: 18px;">反思</a> <a href="/tags/marriage/" style="font-size: 18px;">婚姻</a> <a href="/tags/writing/" style="font-size: 17px;">写作</a> <a href="/tags/ethics/" style="font-size: 16px;">伦理</a> <a href="/tags/literature/" style="font-size: 15px;">文学</a> <a href="/tags/career/" style="font-size: 14px;">职场</a> <a href="/tags/self/" style="font-size: 13px;">自我</a> <a href="/tags/art/" style="font-size: 12px;">艺术</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>
