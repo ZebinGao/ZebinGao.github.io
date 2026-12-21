@@ -601,6 +601,11 @@ body {
     border-color: var(--accent);
 }
 
+/* 标签条里混进的真链接（「文章」页第六个「功劳簿」）：去掉浏览器默认下划线 */
+.link-category-tabs a.category-tab {
+    text-decoration: none;
+}
+
 .link-card-wrap.hidden {
     display: none;
 }

@@ -88,7 +88,7 @@
             month_suffix: '',
             months: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
             days: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],
-            menu: {'首页':'Home','索引':'Index','文章':'Articles','归档':'Archives','此刻':'Moments','总结':'Summary','分类':'Categories','标签':'Tags','友链':'Links','兴趣爱好':'Hobbies','关于':'About','足迹':'Footprints','Wiki':'Wiki','每日一诗':'Daily Poem','朝华章':'Morning Verse','古诗词':'Poetry','热点':'Trending','工具':'Tools','2048小游戏':'2048','设置':'Settings'},
+            menu: {'首页':'Home','索引':'Index','文章':'Articles','归档':'Archives','此刻':'Moments','总结':'Summary','功劳簿':'Merit Book','分类':'Categories','标签':'Tags','友链':'Links','兴趣爱好':'Hobbies','关于':'About','足迹':'Footprints','Wiki':'Wiki','每日一诗':'Daily Poem','朝华章':'Morning Verse','古诗词':'Poetry','热点':'Trending','工具':'Tools','2048小游戏':'2048','设置':'Settings'},
                     },
         de: {
             search: 'Suche',
@@ -174,7 +174,7 @@
             month_suffix: '',
             months: ['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'],
             days: ['So','Mo','Di','Mi','Do','Fr','Sa'],
-            menu: {'首页':'Startseite','索引':'Inhalt','文章':'Artikel','归档':'Archiv','此刻':'Momente','总结':'Zusammenfassung','分类':'Kategorien','标签':'Tags','友链':'Links','兴趣爱好':'Hobbys','关于':'Über mich','足迹':'Fußspuren','Wiki':'Wiki','每日一诗':'Gedicht des Tages','朝华章':'Morgenvers','古诗词':'Gedichte','热点':'Schlagzeilen','工具':'Werkzeuge','2048小游戏':'2048','设置':'Einstellungen'},
+            menu: {'首页':'Startseite','索引':'Inhalt','文章':'Artikel','归档':'Archiv','此刻':'Momente','总结':'Zusammenfassung','功劳簿':'Lobbuch','分类':'Kategorien','标签':'Tags','友链':'Links','兴趣爱好':'Hobbys','关于':'Über mich','足迹':'Fußspuren','Wiki':'Wiki','每日一诗':'Gedicht des Tages','朝华章':'Morgenvers','古诗词':'Gedichte','热点':'Schlagzeilen','工具':'Werkzeuge','2048小游戏':'2048','设置':'Einstellungen'},
                     },
         zh: {
             search: '搜索',
