@@ -1,16 +1,16 @@
 {
   "site": "人须在事上磨",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-24T08:06:50.262Z",
-  "posts": 617,
+  "generatedAt": "2026-12-24T08:46:58.496Z",
+  "posts": 618,
   "encrypted": 26,
-  "totalWords": 1525587,
-  "readingTimeMinutes": 3814,
+  "totalWords": 1533678,
+  "readingTimeMinutes": 3834,
   "byYear": [
     {
       "year": 2026,
-      "posts": 218,
-      "words": 584144
+      "posts": 219,
+      "words": 592235
     },
     {
       "year": 2025,
@@ -111,8 +111,8 @@
   "byCategory": [
     {
       "name": "转载",
-      "posts": 123,
-      "words": 577514
+      "posts": 124,
+      "words": 585605
     },
     {
       "name": "生活随笔",
