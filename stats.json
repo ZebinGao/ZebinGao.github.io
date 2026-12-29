@@ -1,11 +1,11 @@
 {
   "site": "人须在事上磨",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-29T09:04:40.800Z",
-  "posts": 620,
+  "generatedAt": "2026-12-29T09:41:17.225Z",
+  "posts": 631,
   "encrypted": 26,
-  "totalWords": 1537219,
-  "readingTimeMinutes": 3843,
+  "totalWords": 1550177,
+  "readingTimeMinutes": 3875,
   "byYear": [
     {
       "year": 2026,
@@ -14,8 +14,8 @@
     },
     {
       "year": 2025,
-      "posts": 53,
-      "words": 143152
+      "posts": 54,
+      "words": 145351
     },
     {
       "year": 2024,
@@ -34,18 +34,18 @@
     },
     {
       "year": 2021,
-      "posts": 34,
-      "words": 48063
+      "posts": 40,
+      "words": 54212
     },
     {
       "year": 2020,
-      "posts": 54,
-      "words": 105333
+      "posts": 55,
+      "words": 106351
     },
     {
       "year": 2019,
-      "posts": 19,
-      "words": 48535
+      "posts": 22,
+      "words": 52127
     },
     {
       "year": 2018,
@@ -116,8 +116,8 @@
     },
     {
       "name": "情感与心理",
-      "posts": 107,
-      "words": 210078
+      "posts": 118,
+      "words": 223036
     },
     {
       "name": "生活随笔",
