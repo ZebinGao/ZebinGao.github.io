@@ -1,5 +1,5 @@
 // 播客页：卡片墙 + 单档节目详情
-// 数据是每日定时构建抓好的静态 JSON（tools/fetch-podcasts.mjs → /podcast/data.json，
+// 数据是每日定时构建抓好的静态 JSON（tools/fetch-podcasts.mjs → /wiki/兴趣爱好/podcast/data.json，
 // 机制同热点页的文学/英文/德语 tab），本页只做 fetch 同源文件 + 客户端渲染。
 // 两层视图：卡片墙（全部节目）⇄ 节目详情（最近 10 期，点条目原地展开 shownotes
 // + 内嵌播放器）。视图切换走 location.hash（#guiguzaozhidao 这类 show key），

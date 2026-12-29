@@ -14,7 +14,7 @@
 // k= 关键词过滤也废了（传什么都原样返回）——新浪滚动没有的频道做不了（如美食；
 // 新浪读书频道 2025 年起实质停更）。文学 2026-10-29 上线：国内文学媒体没有可
 // 直连的接口（所谓开放 RSS 全是幻觉），改由中国作家网构建期抓取生成静态 JSON
-// （tools/fetch-literature.mjs → source/news/literature.json），本页 fetch 同源文
+// （tools/fetch-literature.mjs → source/wiki/tools/news/literature.json），本页 fetch 同源文
 // 件，内容随每日构建更新——所以它不走 JSONP，页脚也不写"每 10 分钟刷新"。
 // 娱乐（lid 2513，条目近半走电影路径）同日应用户要求换成文学，lid 留此备查。
 // 英文/德语 2026-11-02 上线：国际媒体的 RSS 本身就是无 key 的开放接口，构建期
@@ -29,7 +29,7 @@
 (function() {
     var CHANNELS = [
         { key: 'finance', label: '财经', page: 153, lids: [2509] },
-        { key: 'lit', label: '文学', json: 'literature.json', src: '中国作家网' }, // 相对 /news/ 页面解析的静态文件
+        { key: 'lit', label: '文学', json: 'literature.json', src: '中国作家网' }, // 相对 /wiki/tools/news/ 页面解析的静态文件
         { key: 'eng', label: '英文', json: 'english.json', src: 'BBC · 卫报 · NPR · France 24' }, // 同上：构建期抓四家 RSS 合并
         { key: 'de', label: '德语', json: 'german.json', src: 'DW · Tagesschau · SPIEGEL · FAZ' }, // 同上：德语四家，DW 是 RDF 格式
         { key: 'tech', label: '科技', page: 153, lids: [2515] }
