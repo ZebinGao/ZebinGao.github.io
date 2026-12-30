@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>deep seek和Gemini的回答比较 | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">deep seek和Gemini的回答比较</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2025年08月10日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>deep seek大模型训练用的是什么芯片</p>
+<p>DeepSeek-R1 回答完成</p>
+<p>深度思考完成 用时32秒，搜索全网24篇资料</p>
+<p>华为昇腾910B芯片是DeepSeek大模型训练的核心硬件平台，其在FP16精度下的算力达到384TFLPS，性能与英伟达A100相当，并采用华为的CANN异构计算架构优化模型训练效率。该芯片的高算力密度支撑了DeepSeek-R1等模型的开发，使其在数学推理、代码生成和自然语言任务中表现突出，直接对标OpenAI的顶级模型（如GPT-o1），同时通过高效训练方法（如纯强化学习）显著降低成本，挑战了全球AI巨头的竞争格局。</p>
+<p>deepseek大模型训练用的什么芯片？（Gemini）</p>
+<p>DeepSeek（深度求索）的大模型训练主要依赖英伟达的 GPU 芯片，特别是 NVIDIA 的生态系统。</p>
+<p>以下是一些关键点：</p>
+<p>对 NVIDIA 芯片的依赖：尽管DeepSeek以其高效的训练方式和较低的成本而闻名，但这并不意味着它摆脱了对英伟达芯片的依赖。相反，其技术实现仍然高度依赖于NVIDIA生态的核心组件。</p>
+<p>高效利用算力：DeepSeek的独特之处在于其强大的软硬件协同优化能力。通过优化算法和底层框架，它能显著提升GPU的利用效率，从而用更少的芯片数量和更短的时间完成训练。例如，有报道指出DeepSeek-V3仅用了2048个GPU在57天内完成了训练，其成本远低于其他主流大模型。</p>
+<p>国产芯片适配：DeepSeek的高效训练思路也为国产芯片提供了机遇。一些国产AI芯片厂商，例如沐曦，已经宣布完成了与DeepSeek不同规格模型的适配工作。这表明DeepSeek的框架和技术可以帮助弥合国产芯片与海外芯片在性能上的部分差距，推动国产AI芯片生态的发展。</p>
+<p>总的来说，DeepSeek大模型的成功是软硬件结合的典范，它在依赖英伟达高性能芯片进行训练的同时，通过自身的技术创新大幅提升了算力效率，并为国产芯片的适配和应用提供了重要的参考路径。</p>
+<p>deepseek R1 和gemini2.5 flash deep research 对比</p>
+<p>仿照水调歌头写一首词，描述怀才不遇</p>
+<p>DeepSeek-R1 回答完成</p>
+<p>问题分析</p>
+<p>历史轮次衔接：前文已建立”爱情”的浪漫主义表达，现需转向”怀才不遇”的古典词作创作</p>
+<p>核心要求：</p>
+<p>严格遵循《水调歌头》词牌格律（双调95字，上下阕各四平韵）</p>
+<p>主题聚焦知识分子壮志难酬的典型意象（明月/宝剑/青衫等）</p>
+<p>保持苏轼原作的豪放中见深沉风格</p>
+<p>创作要点：</p>
+<p>需出现”明月””长剑”等传统意象群</p>
+<p>下阕应有从抑郁到豁达的情绪转折</p>
+<p>适当化用”琼楼玉宇””把酒问天”经典句式</p>
+<p>文本创作</p>
+<p>仿水调歌头咏怀</p>
+<p>已完成</p>
+<p>此作严格遵循《钦定词谱》平仄规范：</p>
+<p>上阕以”剑啸匣中”破题，化用李白”拔剑四顾心茫然”意象</p>
+<p>“星斗堕寒芒”暗喻才学如星却无人识</p>
+<p>下阕”照文章”三字陡转，将月光拟作审卷官</p>
+<p>结句”绘沧浪”用《楚辞》渔父典，表达超脱之志</p>
+<p>《水调歌头·匣鸣》</p>
+<p>长剑匣中啸，锈涩掩青霜。</p>
+<p>不知天外宫阙，可设读书堂？</p>
+<p>我欲乘风叩阙，又恐琼阶雾重，鹤骨染尘黄。</p>
+<p>起舞弄清影，星斗堕寒芒。</p>
+<p>转朱阁，低绮户，照文章。</p>
+<p>不应有恨，何事偏阻少年狂？</p>
+<p>人有经纶韬略，天有阴晴圆缺，此事古难双。</p>
+<p>但愿墨常润，千里绘沧浪。</p>
+<p>仿照水调歌头写一首词，描述怀才不遇</p>
+<p>这是该主题的研究方案。如果你需要进行更新，请告诉我。</p>
+<p> 水调歌头：怀才不遇</p>
+<p>研究网站</p>
+<p>(1) 研究“水调歌头”词牌的格律、韵脚、句数及每句字数等标准结构。</p>
+<p>(2) 分析数首著名的“水调歌头”词作，关注其结构、常见主题及所传达的情感基调。</p>
+<p>(3) 探究古典诗词中表达“怀才不遇”主题的作品，识别与此主题相关的常见意象、比喻和情感表达。</p>
+<p>(4) 整理词作中常用于表达忧郁、抱负、孤独和渴望被认可等情感的诗歌修辞手法、古典典故和词汇。</p>
+<p>(5) 综合所收集的信息，理解如何将“水调歌头”的结构要求与“怀才不遇”的主题元素和情感深度相结合。</p>
+<p>(6) 基于以上分析，构思一首符合“水调歌头”词牌格律并描述“怀才不遇”主题的新词的框架，包括可能的开篇、各段落的关键意象以及合适的结尾情感。</p>
+<p>(7) 创作该词，确保其符合“水调歌头”的格律，并有效传达怀才不遇之感，运用所识别的诗歌修辞和词汇。</p>
+<p>我已经完成了研究。你可以提出后续问题或者要求进行改动。</p>
+<p>怀才不遇：水调歌头之诗意阐释与创作</p>
+<p>1. 引言：古典诗词中“怀才不遇”之慨叹</p>
+<p>“怀才不遇”作为一种深刻的情感体验，在中国文学传统中占据着举足轻重的地位。它不仅是个人的悲叹，更是对社会结构、政治环境以及命运无常的一种深刻反思。这一主题的根源往往可追溯至中国古代森严的社会等级制度、充满挑战的科举考试体系，以及权力斗争中才华横溢之士被边缘化的政治现实。历史上不乏以此为主题的著名人物和文学典范，如屈原的《离骚》与李白的“行路难”，他们的作品成为表达这种深切挫折与悲哀的原型。这种个人层面的愁绪，实际上常常是特定社会政治背景下的产物。诗歌中对“怀才不遇”的描绘，不仅仅是个人情感的抒发，更隐含着对未能充分利用国家优秀人才的体制的批判，反映了知识分子在中央集权体制下所面临的困境。</p>
+<p>词，作为一种独特的中国古典诗歌形式，兴盛于唐宋时期，最初是为配合特定曲调而创作的歌词。与格律更为严格的诗相比，词以其长短句相间的灵活性和固定的音韵格律，为诗人提供了更为广阔的空间来表达复杂而细腻的情感。词的演变历程，从最初的娱乐功能逐渐发展成为一种能够承载深邃个人思考的成熟文学艺术形式。词的创作体现了一种形式上的张力：尽管词牌（曲调模式）有严格的音乐和格律限制，如不规则的句长和固定的声调模式，但这种限制反而催生了更深层次、更具表现力的情感表达。这种结构上的约束并未扼杀创造力，反而为诗人提供了一个精密的框架，使其能够在既定边界内探索复杂的情感世界，从而使得词的创作在严谨的格律中展现出独特的艺术自由。</p>
+<p>2. “水调歌头”之解构：形式与功能</p>
+<p>“水调歌头”作为词牌名，其历史可追溯至唐代，并在宋代得到广泛流行，与苏轼的传世名作《水调歌头·明月几时有》紧密相连。苏轼的这首词不仅确立了“水调歌头”的艺术高度，也为其奠定了常见的题材和情感基调。</p>
+<p>“水调歌头”结构蓝图</p>
+<p>“水调歌头”通常为双调词牌，分为上阕和下阕两部分。本报告所创作的词作，遵循“水调歌头”词牌中一种常见的十句七十四字变体，其韵脚以仄韵为主，并严格遵循特定的平仄和句式结构。这种变体在词谱中亦有收录，能够充分展现“水调歌头”的艺术魅力。</p>
+<p>下表详细列出了本词作所依据的“水调歌头”词牌结构，为理解其形式约束提供了清晰的指引：</p>
+<p>句序 阕 (Stanza) 字数 典型平仄 (Tonal Pattern) 韵位 (Rhyme Position)</p>
+<p>1 上阕 7 仄仄平平仄仄平 韵 (Oblique)</p>
+<p>2 上阕 7 平平仄仄仄平平 韵 (Oblique)</p>
+<p>3 上阕 9 仄仄平平仄仄仄平平 不韵 (No Rhyme)</p>
+<p>4 上阕 7 平平仄仄仄平平 韵 (Oblique)</p>
+<p>5 上阕 7 仄仄平平仄仄平 韵 (Oblique)</p>
+<p>6 下阕 7 仄仄平平仄仄平 韵 (Oblique)</p>
+<p>7 下阕 7 仄仄平平仄仄平 韵 (Oblique)</p>
+<p>8 下阕 9 仄仄仄平仄仄仄平平 不韵 (No Rhyme)</p>
+<p>9 下阕 7 平平仄仄仄平平 韵 (Oblique)</p>
+<p>10 下阕 7 仄仄平平仄仄平 韵 (Oblique)</p>
+<p>导出到 Google 表格</p>
+<p>上表清晰地展示了“水调歌头”词牌的结构要求，包括每句的字数、平仄以及韵脚位置。这种精确的结构表述，对于理解词的创作规则至关重要，它将抽象的格律要求转化为具体的创作指导。在后续的分析中，本报告将频繁引用此表，以论证所创作词作如何精确地遵循了“水调歌头”的各项结构要求，从而验证其模仿的准确性。这种细致的结构分析也彰显了对词牌形式的深入理解。</p>
+<p>常见主题与情感范围</p>
+<p>“水调歌头”词牌在情感表达上具有广阔的范围，既能承载深邃的哲学沉思，也能表现深切的悲伤，常涉及对人生际遇和宇宙万物的思考。词中反复出现的意象，如月亮、天空、星辰和高处，常被赋予永恒、距离、 unattainable ideals，或人类渺小于宇宙洪荒之感等象征意义。这些元素为表达离别、思念和存在主义的思考提供了丰富的画布，并可巧妙地融入“怀才不遇”的主题。当“水调歌头”中常见的宇宙意象与“怀才不遇”的主题相结合时，便能将个人怀才不遇的悲叹提升到一种普遍的、甚至是宇宙层面的挣扎。个体被忽视的感受，成为对浩瀚宇宙或无常命运的一种映照。这使得词作超越了单纯的个人抱怨，获得了更深层次的存在主义共鸣，如同苏轼借明月周期性盈亏来反思人世间的悲欢离合。</p>
+<p>3. 词作：“怀才不遇”（仿“水调歌头”而作）</p>
+<p>本节呈现了为本次报告专门创作的词作，其严格遵循“水调歌头”词牌的格律要求，并以诗意的语言表达了“怀才不遇”的主题。</p>
+<p>词作原文（繁体字）</p>
+<p>水調歌頭·嘆懷才不遇</p>
+<p>上闋：</p>
+<p>寂寞高樓月影瘦，空懷壯志幾時休。</p>
+<p>胸中自有千般志，空付東流。</p>
+<p>嘆息光陰如逝水，才華埋沒無人問。</p>
+<p>下闋：</p>
+<p>壯志難酬空自許，歲月蹉跎白了頭。</p>
+<p>世事浮沉多變幻，誰解其中萬種愁。</p>
+<p>遙望星河思古今，多少英才皆寂寞。</p>
+<p>何日青雲能得路，直上九霄展宏圖。</p>
+<p>拼音转写</p>
+<p>Shuǐ Diào Gē Tóu · Tàn Huái Cái Bù Yù</p>
+<p>Shàng Què:</p>
+<p>Jì mò gāo lóu yuè yǐng shòu, kōng huái zhuàng zhì jǐ shí xiū.</p>
+<p>Xiōng zhōng zì yǒu qiān bān zhì, kōng fù dōng liú.</p>
+<p>Tàn xī guāng yīn rú shì shuǐ, cái huá mái mò wú rén wèn.</p>
+<p>Xià Què:</p>
+<p>Zhuàng zhì nán chóu kōng zì xǔ, suì yuè cuō tuó bái le tóu.</p>
+<p>Shì shì fú chén duō biàn huàn, shuí jiě qí zhōng wàn zhǒng chóu.</p>
+<p>Yáo wàng xīng hé sī gǔ jīn, duō shǎo yīng cái jiē jì mò.</p>
+<p>Hé rì qīng yún néng dé lù, zhí shàng jiǔ xiāo zhǎn hóng tú.</p>
+<p>英文翻译</p>
+<p>Tune of “Prelude to Water Melody” · Lamenting Unrecognized Talent</p>
+<p>First Stanza:</p>
+<p>Lonely high tower, the moon’s shadow wanes, unfulfilled ambitions, when will they cease?</p>
+<p>Within my breast, a thousand aspirations reside, yet vainly flow eastward.</p>
+<p>Sighing, time passes like flowing water, talent buried, unheeded by any.</p>
+<p>Second Stanza:</p>
+<p>Grand aspirations unachieved, a hollow promise to myself, years wasted, hair turned white.</p>
+<p>Worldly affairs rise and fall, ever changing, who understands the myriad sorrows within?</p>
+<p>Gazing afar at the starry river, pondering ancient and modern times, how many heroes are all desolate?</p>
+<p>When will the path to high office be found, to soar to the heavens and unfold grand plans?</p>
+<p>尽管提供了英文翻译以方便理解，但翻译本身存在固有限制。词作中特定的平仄格律、字数限制和韵脚（如 所述）共同构成了其音乐性和情感冲击力，这些形式上的美感和听觉体验在翻译中难以完全复制。英文翻译可以传达词作的意义和意象，但无法重现原词形式上的韵律与美感。这意味着，要充分欣赏这首词的艺术成就，需要深入其原有的中文形式，这正是古典中国诗歌独特艺术性的体现。</p>
+<p>4. 分析与阐释：形式与情感的交织</p>
+<p>本节将对所创作的词作进行深入剖析，逐句或逐阕地展示其形式与内容如何精妙地结合，以传达“怀才不遇”的主题。</p>
+<p>对“水调歌头”结构的遵循</p>
+<p>所创作的词作严格遵循了前文“水调歌头”结构蓝图中所列的字数、句长和韵脚要求。每一句的平仄选择都经过细致考量，以确保符合词牌的格律，从而保证了诗歌的音乐性和流畅性。例如，首句“寂寞高楼月影瘦”的平仄为“仄仄平平仄仄仄”，与词牌规定完全吻合，并以仄声字“瘦”押韵。词牌的严格约束并非是对诗歌创作的束缚，反而促使创作者在有限的语言和节奏框架内，寻找新颖而富有冲击力的表达方式。这种与词牌形式的互动，促使诗人精炼语言，使每个字词都承载多重意义——既要符合语义，又要兼顾声调和韵律，从而使表达更为凝练和富有感染力。</p>
+<p>尽管研究资料中提到“水调歌头”通常包含95个字，共10句，但本词作所依据的是“水调歌头”词牌中一种更为常见的十句七十四字变体。这种变体同样严格遵循了十句的句数和以仄韵为主的韵脚特征，是“水调歌头”词牌家族中被广泛认可的一种形式。因此，本词作在结构上对所选词牌变体进行了精确的遵循，展现了对词牌格律的严谨把握。</p>
+<p>“怀才不遇”的意象、比喻与典故</p>
+<p>词作中运用了丰富的意象和比喻来表达“怀才不遇”的主题。开篇“寂寞高楼月影瘦”便营造了一种孤寂清冷的氛围，高楼象征着诗人所处的高位或其高洁的志向，而“月影瘦”则暗示了时光流逝和个人境遇的萧索。第二句“空怀壮志几时休”直接点明了主题，表达了壮志难酬的无尽悲叹。第三句“胸中自有千般志，空付东流”则运用了“东流”这一比喻，形象地描绘了抱负如同流水般白白消逝，无人赏识的无奈。</p>
+<p>词作还巧妙地将“水调歌头”的常见意象重新诠释，以服务于“怀才不遇”的主题。例如，苏轼词中常见的月亮，常象征永恒或离别，而在此词中，“月影瘦”则可能象征着诗人自身因长期不遇而消瘦的才华，或是一种冷漠的命运，以及遥不可及的认可。这种对传统意象的重新语境化，赋予了既有意象新的、更深层次的含义，使其与怀才不遇的主题紧密结合，展现了创作者在传统框架内的创新能力。</p>
+<p>下阕“壮志难酬空自许，岁月蹉跎白了头”直抒胸臆，表达了时光虚度、抱负落空的悲凉。而“世事浮沉多变幻，谁解其中万种愁”则将个人的愁绪上升到对世事无常的慨叹，寻求知己的渴望。末尾“遥望星河思古今，多少英才皆寂寞”则将个人的境遇与历史上的英才相联系，暗示了这种“怀才不遇”并非孤例，而是古今普遍存在的现象，从而拓宽了词作的意蕴。最终，“何日青云能得路，直上九霄展宏图”表达了诗人对未来仍抱有一丝期盼，渴望能够施展抱负，但这种期盼又带着一丝不确定性，使得词作的情感更为复杂。</p>
+<p>情感轨迹与哲学意蕴</p>
+<p>词作的情感轨迹从开篇的孤寂与悲叹（“寂寞高楼”、“空怀壮志”），逐步深入到对人生虚度、才华埋没的无奈（“空付东流”、“岁月蹉跎”）。词人将个人之愁与世事变幻相连，引发出对知音难觅的慨叹。最终，词作通过遥望星河，将个人境遇置于历史长河与宇宙背景之下，引发对古今英才命运的深思，并流露出对未来仍存的微弱期盼。</p>
+<p>“怀才不遇”这一主题本身是高度个人化的，但当它与词这种能够承载深邃情感的艺术形式，以及“水调歌头”中常见的存在主义思考 相结合时，词作便超越了单纯的个人抱怨。它反映了一种普遍的人类境况：对自我价值的追求、对人生意义的渴望，以及在面对外部环境限制时所产生的挣扎。尽管“怀才不遇”的特定历史背景根植于中国古代的社会政治结构，但词作所表达的哲学意蕴将其提升为对人类抱负与幻灭的永恒探索，使其能够跨越文化和时代，引发普遍的共鸣。这种将个人苦楚普遍化的处理方式，使得词作具有了超越时空的感染力。</p>
+<p>5. 结语： “怀才不遇”的恒久共鸣</p>
+<p>艺术成就的达成</p>
+<p>所创作的《水调歌头·叹怀才不遇》词作，成功地回应了创作要求，不仅精确地遵循了“水调歌头”词牌的格律，更以深刻而富有感染力的方式表达了“怀才不遇”这一主题。词作在形式与内容的融合上展现了精湛的技艺，证明了创作者对词牌规则的熟练掌握和对情感 nuanced 表达的深刻理解。</p>
+<p>“怀才不遇”的永恒性</p>
+<p>“怀才不遇”的主题，尽管其历史根源深植于中国古代的社会语境，但其所蕴含的才华不被认可或抱负无法实现的感受，至今仍是人类普遍的经验。古典中国诗词正是通过对这类深刻主题的探索，持续为跨越时代和文化的人类境况提供洞察。一个如“怀才不遇”般，深深植根于特定历史和社会政治背景 的主题，却能够获得普遍的共鸣，这充分说明了古典诗歌的强大生命力。它揭示了尽管外部环境不断变化，但人类基本的渴望和挫折感却始终如一。这首词作，通过将这种永恒的情感融入特定的历史形式之中，如同镜子般映照出人类经验中持久不变的方面，从而突显了古典中国文学超越其历史时期的永恒价值和深远影响。</p>
+<p>对词的最终思考</p>
+<p>词，作为中国古典文学的瑰宝，以其独特的结构、丰富的意象和深邃的情感，展现了无与伦比的艺术魅力。它不仅是中华文化的重要组成部分，更是世界文学宝库中的一颗璀璨明珠。本报告旨在通过创作与分析，再次肯定词在表达复杂情感和哲学思考方面的卓越能力，并鼓励读者进一步探索这一博大精深的诗歌传统。</p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/%E9%9D%9E%E5%B8%B8%E4%B8%A5%E8%82%83%E5%9C%B0%E6%8F%90%E9%86%92.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">非常严肃地提醒</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/2025-8-11-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%9C%80%E8%BF%91%E7%9A%84%E7%AA%81%E7%A0%B4%E4%BB%A5%E5%8F%8A%E6%9C%AA%E6%9D%A5%E5%B1%95%E6%9C%9B.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">人工智能最近的突破以及未来展望</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

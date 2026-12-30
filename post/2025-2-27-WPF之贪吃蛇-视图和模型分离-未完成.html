@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WPF之贪吃蛇(视图和模型分离，未完成) | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">WPF之贪吃蛇(视图和模型分离，未完成)</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2025年02月27日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>至少可以跑起来了，这算一个巨大的进步。。。</p>
+<p><img src="/img/posts/2025-2-27-WPF之贪吃蛇-视图和模型分离-未完成/image.webp" alt=""></p>
+<p>结果如上，事实证明，遇到复杂的问题，人工智能就会漏洞百出，各种想当然。</p>
+<p>第一个问题，Canva使用不当，正确的使用方式如下。单独问AI，答案是正确的，但是把这个问题融入到游戏里面，AI就会显得力不从心，漏掉了最外面的标签&lt;Canvas&gt;&lt;/Canvas&gt;。</p>
+<figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs xml"><span class="hljs-tag">&lt;<span class="hljs-name">Canvas</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">Ellipse</span> <span class="hljs-attr">Width</span>=<span class="hljs-string">&quot;15&quot;</span> <span class="hljs-attr">Height</span>=<span class="hljs-string">&quot;15&quot;</span> <span class="hljs-attr">Fill</span>=<span class="hljs-string">&quot;#4caf50&quot;</span></span><br><span class="hljs-tag">       <span class="hljs-attr">Canvas.Left</span>=<span class="hljs-string">&quot;&#123;Binding X, Converter=&#123;StaticResource PositionConverter&#125;&#125;&quot;</span></span><br><span class="hljs-tag">       <span class="hljs-attr">Canvas.Top</span>=<span class="hljs-string">&quot;&#123;Binding Y, Converter=&#123;StaticResource PositionConverter&#125;&#125;&quot;</span>/&gt;</span><br><span class="hljs-tag">&lt;/<span class="hljs-name">Canvas</span>&gt;</span><br></code></pre></td></tr></table></figure>
+<p>第二个问题，equals比较的是引用而不是值，需要比较值。</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs bash">(newHead.X==FoodPosition.X)&amp;&amp;(newHead.Y==FoodPosition.Y)<br>//newHead.Equals(FoodPosition)得到的始终是<span class="hljs-literal">false</span><br></code></pre></td></tr></table></figure>
+<p>值得一提的是，除了普通断点，条件断点，还有操作断点。</p>
+<p><img src="/img/posts/2025-2-27-WPF之贪吃蛇-视图和模型分离-未完成/image-1.webp" alt=""></p>
+<p>第三个问题，订阅模型写了一半，没写完。</p>
+<figure class="highlight typescript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br></pre></td><td class="code"><pre><code class="hljs typescript"><span class="hljs-comment">// Model 实现 INotifyPropertyChanged</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">DataModel</span> : <span class="hljs-title class_">INotifyPropertyChanged</span><br>&#123;<br>    <span class="hljs-keyword">private</span> <span class="hljs-built_in">string</span> _data;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-built_in">string</span> <span class="hljs-title class_">Data</span><br>    &#123;<br>        <span class="hljs-function"><span class="hljs-params">get</span> =&gt;</span> _data;<br>        set<br>        &#123;<br>            <span class="hljs-keyword">if</span> (_data != value)<br>            &#123;<br>                _data = value;<br>                <span class="hljs-title class_">OnPropertyChanged</span>();  <span class="hljs-comment">// C# 7.0 使用nameof简化</span><br>            &#125;<br>        &#125;<br>    &#125;<br><br>    <span class="hljs-keyword">public</span> event <span class="hljs-title class_">PropertyChangedEventHandler</span> <span class="hljs-title class_">PropertyChanged</span>;<br><br>    <span class="hljs-keyword">protected</span> virtual <span class="hljs-built_in">void</span> <span class="hljs-title class_">OnPropertyChanged</span>([<span class="hljs-title class_">CallerMemberName</span>] <span class="hljs-built_in">string</span> propertyName = <span class="hljs-literal">null</span>)<br>    &#123;<br>        <span class="hljs-title class_">PropertyChanged</span>?.<span class="hljs-title class_">Invoke</span>(<span class="hljs-variable language_">this</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">PropertyChangedEventArgs</span>(propertyName));<br>    &#125;<br>&#125;<br><br><span class="hljs-comment">// ViewModel 消费Model变更</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MainViewModel</span><br>&#123;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">readonly</span> <span class="hljs-title class_">DataModel</span> _model;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-title class_">MainViewModel</span>(<span class="hljs-title class_">DataModel</span> model)<br>    &#123;<br>        _model = model;<br>        _model.<span class="hljs-property">PropertyChanged</span> += <span class="hljs-title class_">OnModelPropertyChanged</span>;<br>    &#125;<br><br>    <span class="hljs-keyword">private</span> <span class="hljs-built_in">void</span> <span class="hljs-title class_">OnModelPropertyChanged</span>(<span class="hljs-built_in">object</span> sender, <span class="hljs-title class_">PropertyChangedEventArgs</span> e)<br>    &#123;<br>        <span class="hljs-comment">// 处理特定属性变更（C# 7.0模式匹配）</span><br>        <span class="hljs-keyword">switch</span> (e.<span class="hljs-property">PropertyName</span>)<br>        &#123;<br>            <span class="hljs-keyword">case</span> <span class="hljs-title function_">nameof</span>(<span class="hljs-title class_">DataModel</span>.<span class="hljs-property">Data</span>) when sender is <span class="hljs-title class_">DataModel</span> <span class="hljs-attr">model</span>:<br>                <span class="hljs-comment">// 同步到ViewModel属性或执行业务逻辑</span><br>                <span class="hljs-title class_">Console</span>.<span class="hljs-title class_">WriteLine</span>($<span class="hljs-string">&quot;New value: &#123;model.Data&#125;&quot;</span>);<br>                <span class="hljs-keyword">break</span>;<br>        &#125;<br>    &#125;<br><br>    <span class="hljs-comment">// 其他ViewModel逻辑...</span><br>&#125;<br></code></pre></td></tr></table></figure>
+<p>而在VielModel中实现INPC，则是下面这样的，View中直接绑定即可。</p>
+<figure class="highlight kotlin"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><code class="hljs kotlin">using System.ComponentModel;<br>using System.Runtime.CompilerServices;<br><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MyViewModel</span> : <span class="hljs-type">INotifyPropertyChanged</span><br>&#123;<br>    <span class="hljs-keyword">private</span> string _name;<br><br>    <span class="hljs-keyword">public</span> string Name<br>    &#123;<br>        <span class="hljs-keyword">get</span> &#123; <span class="hljs-keyword">return</span> _name; &#125;<br>        <span class="hljs-keyword">set</span><br>        &#123;<br>            _name = value;<br>            OnPropertyChanged(); <span class="hljs-comment">// 触发属性变更通知</span><br>        &#125;<br>    &#125;<br><br>    <span class="hljs-keyword">public</span> event PropertyChangedEventHandler PropertyChanged;<br>    <span class="hljs-comment">// 触发属性变更通知的方法</span><br>    <span class="hljs-keyword">protected</span> virtual void OnPropertyChanged([CallerMemberName] string propertyName = <span class="hljs-literal">null</span>)<br>    &#123;<br>        PropertyChanged?.Invoke(<span class="hljs-keyword">this</span>, new PropertyChangedEventArgs(propertyName));<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>最后，半吊子模型如下：</p>
+<figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br></pre></td><td class="code"><pre><code class="hljs xml"><span class="hljs-tag">&lt;<span class="hljs-name">Window</span> <span class="hljs-attr">x:Class</span>=<span class="hljs-string">&quot;snakeGame_MVVM.MainWindow&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">xmlns</span>=<span class="hljs-string">&quot;http://schemas.microsoft.com/winfx/2006/xaml/presentation&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">xmlns:x</span>=<span class="hljs-string">&quot;http://schemas.microsoft.com/winfx/2006/xaml&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">xmlns:d</span>=<span class="hljs-string">&quot;http://schemas.microsoft.com/expression/blend/2008&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">xmlns:mc</span>=<span class="hljs-string">&quot;http://schemas.openxmlformats.org/markup-compatibility/2006&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">xmlns:local</span>=<span class="hljs-string">&quot;clr-namespace:snakeGame_MVVM&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">xmlns:common</span>=<span class="hljs-string">&quot;clr-namespace:snakeGame_MVVM.Utils&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">mc:Ignorable</span>=<span class="hljs-string">&quot;d&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">Title</span>=<span class="hljs-string">&quot;Modern Snake Game&quot;</span> <span class="hljs-attr">Height</span>=<span class="hljs-string">&quot;450&quot;</span> <span class="hljs-attr">Width</span>=<span class="hljs-string">&quot;600&quot;</span></span><br><span class="hljs-tag">        <span class="hljs-attr">KeyDown</span>=<span class="hljs-string">&quot;Window_KeyDown&quot;</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">Window.DataContext</span>&gt;</span><br>        <span class="hljs-tag">&lt;<span class="hljs-name">local:SnakeViewModel</span>/&gt;</span><br>    <span class="hljs-tag">&lt;/<span class="hljs-name">Window.DataContext</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">Window.Resources</span>&gt;</span><br>        <span class="hljs-tag">&lt;<span class="hljs-name">common:PositionConverter</span> <span class="hljs-attr">x:Key</span>=<span class="hljs-string">&quot;PositionConverter&quot;</span>/&gt;</span><br>    <span class="hljs-tag">&lt;/<span class="hljs-name">Window.Resources</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">Grid</span>&gt;</span><br>        <span class="hljs-tag">&lt;<span class="hljs-name">Grid.RowDefinitions</span>&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">RowDefinition</span> <span class="hljs-attr">Height</span>=<span class="hljs-string">&quot;Auto&quot;</span>/&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">RowDefinition</span> <span class="hljs-attr">Height</span>=<span class="hljs-string">&quot;*&quot;</span>/&gt;</span><br>        <span class="hljs-tag">&lt;/<span class="hljs-name">Grid.RowDefinitions</span>&gt;</span><br><br>        <span class="hljs-tag">&lt;<span class="hljs-name">ItemsControl</span> <span class="hljs-attr">Grid.Row</span>=<span class="hljs-string">&quot;1&quot;</span>  <span class="hljs-attr">ItemsSource</span>=<span class="hljs-string">&quot;&#123;Binding SnakeBody&#125;&quot;</span>&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">ItemsControl.ItemsPanel</span>&gt;</span><br>                <span class="hljs-tag">&lt;<span class="hljs-name">ItemsPanelTemplate</span>&gt;</span><br>                    <span class="hljs-tag">&lt;<span class="hljs-name">Canvas</span> <span class="hljs-attr">Background</span>=<span class="hljs-string">&quot;Black&quot;</span>/&gt;</span><br>                <span class="hljs-tag">&lt;/<span class="hljs-name">ItemsPanelTemplate</span>&gt;</span><br>            <span class="hljs-tag">&lt;/<span class="hljs-name">ItemsControl.ItemsPanel</span>&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">ItemsControl.ItemTemplate</span>&gt;</span><br>                <span class="hljs-tag">&lt;<span class="hljs-name">DataTemplate</span>&gt;</span><br>                    <span class="hljs-tag">&lt;<span class="hljs-name">Canvas</span>&gt;</span><br>                        <span class="hljs-tag">&lt;<span class="hljs-name">Ellipse</span> <span class="hljs-attr">Width</span>=<span class="hljs-string">&quot;15&quot;</span> <span class="hljs-attr">Height</span>=<span class="hljs-string">&quot;15&quot;</span> <span class="hljs-attr">Fill</span>=<span class="hljs-string">&quot;#4caf50&quot;</span></span><br><span class="hljs-tag">                           <span class="hljs-attr">Canvas.Left</span>=<span class="hljs-string">&quot;&#123;Binding X, Converter=&#123;StaticResource PositionConverter&#125;&#125;&quot;</span></span><br><span class="hljs-tag">                           <span class="hljs-attr">Canvas.Top</span>=<span class="hljs-string">&quot;&#123;Binding Y, Converter=&#123;StaticResource PositionConverter&#125;&#125;&quot;</span>/&gt;</span><br>                    <span class="hljs-tag">&lt;/<span class="hljs-name">Canvas</span>&gt;</span><br>                <span class="hljs-tag">&lt;/<span class="hljs-name">DataTemplate</span>&gt;</span><br>            <span class="hljs-tag">&lt;/<span class="hljs-name">ItemsControl.ItemTemplate</span>&gt;</span><br>        <span class="hljs-tag">&lt;/<span class="hljs-name">ItemsControl</span>&gt;</span><br><br>        <span class="hljs-tag">&lt;<span class="hljs-name">Canvas</span>&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">Ellipse</span> <span class="hljs-attr">Grid.Row</span>=<span class="hljs-string">&quot;1&quot;</span> <span class="hljs-attr">Width</span>=<span class="hljs-string">&quot;15&quot;</span> <span class="hljs-attr">Height</span>=<span class="hljs-string">&quot;15&quot;</span> <span class="hljs-attr">Fill</span>=<span class="hljs-string">&quot;#ff4081&quot;</span></span><br><span class="hljs-tag">                <span class="hljs-attr">Canvas.Left</span>=<span class="hljs-string">&quot;&#123;Binding FoodPosition.X, Converter=&#123;StaticResource PositionConverter&#125;&#125;&quot;</span></span><br><span class="hljs-tag">                <span class="hljs-attr">Canvas.Top</span>=<span class="hljs-string">&quot;&#123;Binding FoodPosition.Y, Converter=&#123;StaticResource PositionConverter&#125;&#125;&quot;</span>/&gt;</span><br>        <span class="hljs-tag">&lt;/<span class="hljs-name">Canvas</span>&gt;</span><br><br>        <span class="hljs-tag">&lt;<span class="hljs-name">StackPanel</span> <span class="hljs-attr">Orientation</span>=<span class="hljs-string">&quot;Horizontal&quot;</span>&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">Button</span> <span class="hljs-attr">Content</span>=<span class="hljs-string">&quot;Start&quot;</span> <span class="hljs-attr">Command</span>=<span class="hljs-string">&quot;&#123;Binding StartCommand&#125;&quot;</span>  <span class="hljs-attr">Margin</span>=<span class="hljs-string">&quot;10&quot;</span>/&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">Button</span> <span class="hljs-attr">Content</span>=<span class="hljs-string">&quot;New Game&quot;</span> <span class="hljs-attr">Command</span>=<span class="hljs-string">&quot;&#123;Binding RestartCommand&#125;&quot;</span> <span class="hljs-attr">Margin</span>=<span class="hljs-string">&quot;10&quot;</span>/&gt;</span><br>            <span class="hljs-tag">&lt;<span class="hljs-name">TextBlock</span> <span class="hljs-attr">Text</span>=<span class="hljs-string">&quot;&#123;Binding SScore, StringFormat=&#x27;Score:&#123;0&#125;&#x27;&#125;&quot;</span> <span class="hljs-attr">FontSize</span>=<span class="hljs-string">&quot;20&quot;</span> <span class="hljs-attr">Margin</span>=<span class="hljs-string">&quot;0 10&quot;</span>/&gt;</span><br>        <span class="hljs-tag">&lt;/<span class="hljs-name">StackPanel</span>&gt;</span><br><br>    <span class="hljs-tag">&lt;/<span class="hljs-name">Grid</span>&gt;</span><br><span class="hljs-tag">&lt;/<span class="hljs-name">Window</span>&gt;</span><br>namespace snakeGame_MVVM<br>&#123;<br>    /// <span class="hljs-tag">&lt;<span class="hljs-name">summary</span>&gt;</span><br>    /// MainWindow.xaml 的交互逻辑<br>    /// <span class="hljs-tag">&lt;/<span class="hljs-name">summary</span>&gt;</span><br>    public partial class MainWindow : Window<br>    &#123;<br>        public MainWindow()<br>        &#123;<br>            InitializeComponent();<br>            DataContext = new SnakeViewModel();<br>        &#125;<br>        private void Window_KeyDown(object sender, KeyEventArgs e)<br>        &#123;<br>            var vm = (SnakeViewModel)DataContext;<br>            vm.ChangeDirection(e.Key);<br>        &#125;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>viewmodel</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br><span class="line">96</span><br><span class="line">97</span><br><span class="line">98</span><br><span class="line">99</span><br></pre></td><td class="code"><pre><code class="hljs java">using System;<br>using System.Collections.Generic;<br>using System.Collections.ObjectModel;<br>using System.ComponentModel;<br>using System.Linq;<br>using System.Text;<br>using System.Threading.Tasks;<br>using System.Windows.Input;<br>using System.Windows.Threading;<br>using snakeGame_MVVM.Models;<br>using snakeGame_MVVM.Utils;<br>using System.Runtime.CompilerServices;<br>using System.Globalization;<br>using System.Windows.Data;<br><br>namespace snakeGame_MVVM<br>&#123;<br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">SnakeViewModel</span>: INotifyPropertyChanged<br>    &#123;<br>        <span class="hljs-keyword">public</span> event PropertyChangedEventHandler PropertyChanged;<br><br>        <span class="hljs-keyword">protected</span> virtual <span class="hljs-keyword">void</span> <span class="hljs-title function_">OnpropertyChanged</span><span class="hljs-params">([CallerMemberName] string propertyName = <span class="hljs-literal">null</span>)</span><br>        &#123;<br>            PropertyChanged?.Invoke(<span class="hljs-built_in">this</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">PropertyChangedEventArgs</span>(propertyName));<br>        &#125;<br>        <span class="hljs-keyword">private</span> readonly <span class="hljs-type">snakeModel</span> <span class="hljs-variable">_game</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">snakeModel</span>();<br><br>        <span class="hljs-keyword">public</span> <span class="hljs-title function_">SnakeViewModel</span><span class="hljs-params">()</span><br>        &#123;<br>            _game.PropertyChanged += OnScorePropertyChanged;<br>            FoodPosition = _game.FoodPosition;<br>        &#125;<br><br>        <span class="hljs-keyword">private</span> Position _foodPosition; <span class="hljs-comment">// 引入一个私有字段来追踪食物的位置</span><br><br>        <span class="hljs-comment">// FoodPosition属性的完整定义，包含读写功能</span><br>        <span class="hljs-keyword">public</span> Position FoodPosition<br>        &#123;<br>            get =&gt; _foodPosition; <span class="hljs-comment">// 读取时，返回_foodPosition字段的值</span><br>            set<br>            &#123;<br>                <span class="hljs-keyword">if</span> (_foodPosition != value) <span class="hljs-comment">// 检查新值是否与当前值不同</span><br>                &#123;<br>                    _foodPosition = value; <span class="hljs-comment">// 若不同，则更新_foodPosition字段</span><br>                                           <span class="hljs-comment">// 假设_game对象也需要同步更新，且它有一个可设置的FoodPosition属性</span><br>                    <span class="hljs-comment">//_game.FoodPosition = value;</span><br>                    OnpropertyChanged(nameof(FoodPosition)); <span class="hljs-comment">// 通知界面属性已发生变更</span><br>                &#125;<br>            &#125;<br>        &#125;<br>        <span class="hljs-keyword">private</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">OnScorePropertyChanged</span><span class="hljs-params">(object sender, PropertyChangedEventArgs e)</span><br>        &#123;<br>            SScore = _game.Score;<br>            FoodPosition = _game.FoodPosition;<br>            <span class="hljs-comment">//OnpropertyChanged();</span><br>        &#125;<br><br>        <span class="hljs-keyword">public</span> ObservableCollection&lt;Position&gt; SnakeBody =&gt; _game.SnakeBody;<br><br>        <span class="hljs-keyword">public</span> <span class="hljs-type">int</span> SScore<br>        &#123;<br>            get<br>            &#123;<br>                <span class="hljs-keyword">return</span> _game.Score;<br>            &#125;<br>            set<br>            &#123;<br>                _game.Score = value;<br>                OnpropertyChanged();<br>            &#125;<br>        &#125;<br>        <span class="hljs-keyword">public</span> <span class="hljs-type">ICommand</span> <span class="hljs-variable">StartCommand</span> <span class="hljs-operator">=</span>&gt; <span class="hljs-keyword">new</span> <span class="hljs-title class_">RelayCommand</span>(_ =&gt; _game.StartGame());<br>        <span class="hljs-keyword">public</span> <span class="hljs-type">ICommand</span> <span class="hljs-variable">RestartCommand</span> <span class="hljs-operator">=</span>&gt; <span class="hljs-keyword">new</span> <span class="hljs-title class_">RelayCommand</span>(_ =&gt; ResetGame());<br><br>        <span class="hljs-keyword">public</span> <span class="hljs-type">ICommand</span> <span class="hljs-variable">KeyPressCommand</span> <span class="hljs-operator">=</span>&gt; <span class="hljs-keyword">new</span> <span class="hljs-title class_">RelayCommand</span>(ChangeDirection);<br>        <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">ChangeDirection</span><span class="hljs-params">(object parameter)</span><br>        &#123;<br>            <span class="hljs-keyword">switch</span>(parameter)<br>            &#123;<br>                <span class="hljs-keyword">case</span> Key.Up:<br>                    <span class="hljs-keyword">if</span> (_game.CurrentDirection != Direction.Down) _game.CurrentDirection = Direction.Up; <span class="hljs-keyword">break</span>;<br>                <span class="hljs-keyword">case</span> Key.Down:<br>                    <span class="hljs-keyword">if</span> (_game.CurrentDirection != Direction.Up) _game.CurrentDirection = Direction.Down; <span class="hljs-keyword">break</span>;<br>                <span class="hljs-keyword">case</span> Key.Left:<br>                    <span class="hljs-keyword">if</span> (_game.CurrentDirection != Direction.Right) _game.CurrentDirection = Direction.Left; <span class="hljs-keyword">break</span>;<br>                <span class="hljs-keyword">case</span> Key.Right:<br>                    <span class="hljs-keyword">if</span> (_game.CurrentDirection != Direction.Left) _game.CurrentDirection = Direction.Right; <span class="hljs-keyword">break</span>;<br>            &#125;<br>        &#125;<br>        <span class="hljs-keyword">private</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">ResetGame</span><span class="hljs-params">()</span><br>        &#123;<br>            _game.InitializeSnake();<br>            _game.GenerateFood();<br>            _game.IsGameOver = <span class="hljs-literal">false</span>;<br>            SScore = <span class="hljs-number">10</span>;<br>        &#125;<br>    &#125;<br><br>&#125;<br></code></pre></td></tr></table></figure>
+<p>model</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br><span class="line">96</span><br><span class="line">97</span><br><span class="line">98</span><br><span class="line">99</span><br></pre></td><td class="code"><pre><code class="hljs java">using snakeGame_MVVM.Utils;<br>using System;<br>using System.Collections.Generic;<br>using System.Collections.ObjectModel;<br>using System.ComponentModel;<br>using System.Linq;<br>using System.Runtime.CompilerServices;<br>using System.Text;<br>using System.Threading.Tasks;<br>using System.Windows.Input;<br>using System.Windows.Threading;<br>namespace snakeGame_MVVM.Models<br>&#123;<br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">snakeModel</span>:INotifyPropertyChanged<br>    &#123;<br>        <span class="hljs-keyword">public</span> event PropertyChangedEventHandler  PropertyChanged;<br><br>        <span class="hljs-keyword">protected</span> virtual <span class="hljs-keyword">void</span> <span class="hljs-title function_">OnpropertyChanged</span><span class="hljs-params">([CallerMemberName]string propertyName = <span class="hljs-literal">null</span>)</span><br>        &#123;<br>            PropertyChanged?.Invoke(<span class="hljs-built_in">this</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">PropertyChangedEventArgs</span>(propertyName));<br>        &#125;<br><br>        <span class="hljs-keyword">private</span> const <span class="hljs-type">int</span> <span class="hljs-variable">GridSize</span> <span class="hljs-operator">=</span> <span class="hljs-number">15</span>;<br>        <span class="hljs-keyword">private</span> readonly DispatcherTimer _gameTimer;<br><br>        <span class="hljs-keyword">public</span> ObservableCollection&lt;Position&gt; SnakeBody &#123; get; &#125; = <span class="hljs-keyword">new</span> <span class="hljs-title class_">ObservableCollection</span>&lt;Position&gt;();<br>        <span class="hljs-keyword">public</span> Position FoodPosition &#123; get; set; &#125;<br>        <span class="hljs-keyword">public</span> <span class="hljs-type">int</span> Score &#123; get; set; &#125;<br><br>        <span class="hljs-keyword">public</span> Direction CurrentDirection &#123; get; set; &#125; = Direction.Right;<br>        <span class="hljs-keyword">public</span> bool IsGameOver &#123; get; set; &#125;<br><br>        <span class="hljs-keyword">public</span> <span class="hljs-title function_">snakeModel</span><span class="hljs-params">()</span><br>        &#123;<br>            InitializeSnake();<br>            GenerateFood();<br><br>            _gameTimer = <span class="hljs-keyword">new</span> <span class="hljs-title class_">DispatcherTimer</span> &#123; Interval = TimeSpan.FromMilliseconds(<span class="hljs-number">650</span>) &#125;;<br>            _gameTimer.Tick += GameLoop;<br>        &#125;<br>        <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">InitializeSnake</span><span class="hljs-params">()</span><br>        &#123;<br>            SnakeBody.Clear();<br>            SnakeBody.Add(<span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(<span class="hljs-number">3</span>, <span class="hljs-number">5</span>));<br>            SnakeBody.Add(<span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(<span class="hljs-number">4</span>, <span class="hljs-number">5</span>));<br>            SnakeBody.Add(<span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(<span class="hljs-number">5</span>, <span class="hljs-number">5</span>));<br>        &#125;<br>        <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">StartGame</span><span class="hljs-params">()</span> =&gt; _gameTimer.Start();<br>        <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">StopGame</span><span class="hljs-params">()</span> =&gt; _gameTimer.Stop();<br>        <span class="hljs-keyword">private</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">GameLoop</span><span class="hljs-params">(object sender, EventArgs e)</span><br>        &#123;<br>            <span class="hljs-type">var</span> <span class="hljs-variable">head</span> <span class="hljs-operator">=</span> SnakeBody.First();<br>            <span class="hljs-type">var</span> <span class="hljs-variable">newHead</span> <span class="hljs-operator">=</span> head;<br>            <span class="hljs-keyword">switch</span> (CurrentDirection)<br>            &#123;<br>                <span class="hljs-keyword">case</span> Direction.Up: newHead = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(head.X, head.Y - <span class="hljs-number">1</span>); <span class="hljs-keyword">break</span>;<br>                <span class="hljs-keyword">case</span> Direction.Down: newHead = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(head.X, head.Y + <span class="hljs-number">1</span>); <span class="hljs-keyword">break</span>;<br>                <span class="hljs-keyword">case</span> Direction.Left: newHead = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(head.X - <span class="hljs-number">1</span>, head.Y); <span class="hljs-keyword">break</span>;<br>                <span class="hljs-keyword">case</span> Direction.Right: newHead = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(head.X + <span class="hljs-number">1</span>, head.Y); <span class="hljs-keyword">break</span>;<br>            &#125;<br><br>            SnakeBody.Insert(<span class="hljs-number">0</span>, newHead);<br>            <span class="hljs-keyword">if</span> ((newHead.X==FoodPosition.X)&amp;&amp;(newHead.Y==FoodPosition.Y))<br>            &#123;<br>                Score += <span class="hljs-number">10</span>;<br>                <span class="hljs-comment">//SnakeBody.Add(new Position(-1, -1));</span><br>                GenerateFood();<br>                OnpropertyChanged();<br>            &#125;<br>            <span class="hljs-keyword">else</span><br>            &#123;<br>                SnakeBody.RemoveAt(SnakeBody.Count - <span class="hljs-number">1</span>);<br>            &#125;<br>            CheckCollision();<br>        &#125;<br><br>        <span class="hljs-keyword">private</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">CheckCollision</span><span class="hljs-params">()</span><br>        &#123;<br>            <span class="hljs-type">var</span> <span class="hljs-variable">position</span> <span class="hljs-operator">=</span> SnakeBody[<span class="hljs-number">0</span>];<br>            <span class="hljs-keyword">if</span> (position.X &lt; <span class="hljs-number">0</span> || position.X &gt;= GridSize || position.Y &lt; <span class="hljs-number">0</span> || position.Y &gt;= GridSize<br>                || SnakeBody.Skip(<span class="hljs-number">1</span>).Any(p =&gt; p.Equals(position)))<br>            &#123;<br>                IsGameOver = <span class="hljs-literal">true</span> ;<br>            &#125;<br><br>        &#125;<br><br>        <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">GenerateFood</span><span class="hljs-params">()</span><br>        &#123;<br>            <span class="hljs-type">var</span> <span class="hljs-variable">random</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Random</span>();<br>            <span class="hljs-keyword">do</span><br>            &#123;<br>                FoodPosition = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Position</span>(<br>                    random.Next(<span class="hljs-number">0</span>, GridSize),random.Next(<span class="hljs-number">0</span>, GridSize)<br>                    );<br>            &#125; <span class="hljs-keyword">while</span> (SnakeBody.Any(p =&gt; p.Equals(FoodPosition)));<br>        &#125;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<figure class="highlight css"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs css">public enum <span class="hljs-attribute">Direction</span><br>&#123;<br>    Up,<br>    Down,<br>    <span class="hljs-attribute">Left</span>,<br>    <span class="hljs-attribute">Right</span><br>&#125;<br></code></pre></td></tr></table></figure>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Position</span><br>&#123;<br>    <span class="hljs-keyword">public</span> <span class="hljs-type">int</span> X &#123; get; set; &#125;<br>    <span class="hljs-keyword">public</span> <span class="hljs-type">int</span> Y &#123; get; set; &#125;<br><br>    <span class="hljs-keyword">public</span> <span class="hljs-title function_">Position</span><span class="hljs-params">(<span class="hljs-type">int</span> x, <span class="hljs-type">int</span> y)</span><br>    &#123;<br>        X = x;<br>        Y = y;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<figure class="highlight typescript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br></pre></td><td class="code"><pre><code class="hljs typescript"><span class="hljs-keyword">namespace</span> <span class="hljs-title class_">snakeGame_MVVM</span>.<span class="hljs-property">Utils</span><br>&#123;<br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">RelayCommand</span>: <span class="hljs-title class_">ICommand</span><br>    &#123;<br>        <span class="hljs-keyword">private</span> <span class="hljs-keyword">readonly</span> <span class="hljs-title class_">Action</span>&lt;<span class="hljs-built_in">object</span>&gt; _execute;<br>        <span class="hljs-keyword">public</span> <span class="hljs-title class_">RelayCommand</span>(<span class="hljs-title class_">Action</span>&lt;<span class="hljs-built_in">object</span>&gt; excute) =&gt; _execute = excute;<br>        <span class="hljs-keyword">public</span> bool <span class="hljs-title class_">CanExecute</span>(<span class="hljs-built_in">object</span> prarmeter) =&gt; <span class="hljs-literal">true</span>;<br>        <span class="hljs-keyword">public</span> <span class="hljs-built_in">void</span> <span class="hljs-title class_">Execute</span>(<span class="hljs-built_in">object</span> prarmeter)=&gt;<span class="hljs-title function_">_execute</span>(prarmeter);<br><br>        <span class="hljs-keyword">public</span> event <span class="hljs-title class_">EventHandler</span> <span class="hljs-title class_">CanExecuteChanged</span>;<br>    &#125;<br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">PositionConverter</span>: <span class="hljs-title class_">IValueConverter</span><br>    &#123;<br>        <span class="hljs-keyword">public</span> <span class="hljs-built_in">object</span> <span class="hljs-title class_">Convert</span>(<span class="hljs-built_in">object</span> value, <span class="hljs-title class_">Type</span> targetType, <span class="hljs-built_in">object</span> parameter, <span class="hljs-title class_">CultureInfo</span> culture)<br>            =&gt; (int)value * <span class="hljs-number">20</span> + <span class="hljs-number">2</span>;<br>        <span class="hljs-keyword">public</span> <span class="hljs-built_in">object</span> <span class="hljs-title class_">ConvertBack</span>(<span class="hljs-built_in">object</span> value, <span class="hljs-title class_">Type</span> targetType, <span class="hljs-built_in">object</span> parameter, <span class="hljs-title class_">CultureInfo</span> culture)<br>        &#123;<br>            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">NotImplementedException</span>();<br>        &#125;<br><br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p><img src="/img/posts/2025-2-27-WPF之贪吃蛇-视图和模型分离-未完成/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-27-WPF之贪吃蛇-视图和模型分离-未完成/image-1.webp" alt=""></p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/2025-2-26-WPF%E4%B9%8B%E8%B4%AA%E5%90%83%E8%9B%87-%E6%A8%A1%E5%9E%8B%E5%92%8C%E8%A7%86%E5%9B%BE%E4%B8%8D%E5%88%86%E7%A6%BB.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">WPF之贪吃蛇(模型和视图不分离)</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/2025-2-28-%E5%9F%BA%E6%A1%8C%E6%B5%8B-24-WinApp%E9%87%8D%E5%90%AF%E7%9A%84%E5%8F%AF%E9%9D%A0%E5%8A%9E%E6%B3%95.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">基桌测(24,WinApp重启的可靠办法)</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

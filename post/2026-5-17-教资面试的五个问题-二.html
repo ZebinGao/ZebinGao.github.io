@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教资面试的五个问题(二) | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">教资面试的五个问题(二)</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2026年05月17日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>提问，总书记强调双减，要提高课堂效率，作为教师你怎么做？</p>
+<ol>
+<li><p><strong>破题表态</strong>：高度认同“双减”理念（减负增效），点明提高课堂效率是落实“双减”的关键。</p>
+</li>
+<li><p><strong>具体措施</strong>（按教学流程展开）：</p>
+</li>
+</ol>
+<ul>
+<li><p><strong>备课环节（输入端）</strong>：精准定位，优化设计。</p>
+</li>
+<li><p><strong>课堂环节（运行端）</strong>：创设情境，启发探究。</p>
+</li>
+<li><p><strong>作业环节（输出端）</strong>：分层设计，拒绝题海。</p>
+</li>
+<li><p><strong>课后环节（迭代端）</strong>：教学相长，自我反思。</p>
+</li>
+</ul>
+<ol>
+<li><strong>总结升华</strong>：回归教育本质，强调对学生长远发展的关注。</li>
+</ol>
+<hr>
+<h3 id="🎙-面试高分逐字稿示范"><a href="#🎙-面试高分逐字稿示范" class="headerlink" title="🎙 面试高分逐字稿示范"></a>🎙 面试高分逐字稿示范</h3><p><strong>“各位考官，关于总书记强调的‘双减’政策与提高课堂效率，我的看法和具体做法如下：”</strong></p>
+<p><strong>“首先，‘双减’的核心在于减轻学生过重的作业负担和校外培训负担。在这个大背景下，课堂作为教育的主阵地，提高其效率不仅是政策的要求，更是我们每一位教师的责任。如果我有幸成为一名高中物理教师，我将从以下四个维度来落实：”</strong></p>
+<p><strong>“第一，向备课要效率，做到精准设计。</strong>高中物理概念抽象，我会在课前深入研究教材和学情，精准把握重难点。不把时间浪费在边缘知识上，而是像搭建高效的系统架构一样，梳理出清晰的物理知识主线，确保课堂上的每一分钟都有明确的教学指向。”</p>
+<p><strong>“第二，向课堂要质量，坚持启发探究。</strong>物理是一门基于实验的科学。在课堂上，我不会采用‘满堂灌’的方式，而是通过创设真实的生活和科技情境（例如半导体制造、自动化控制中的物理原理），激发学生的内在兴趣。多采用探究式教学，引导学生通过逻辑推导和动手实验来掌握知识，让学生知其然更知其所以然，从而在课堂内消化核心难点。”</p>
+<p><strong>“第三，向作业要精炼，实施分层布置。</strong>坚决摒弃机械重复的‘题海战术’。我会根据学生的吸收能力设计基础、巩固、拓展三个层次的作业。通过高质量、有针对性的练习，让不同基础的学生都能在最短的时间内获得最大的成就感和提升。”</p>
+<p><strong>“第四，向反思要长效，保持自我迭代。</strong>课后我会密切关注学生的学习状态和身心发展，用包容和同理心去倾听他们的反馈。同时，不断反思自己的教学方法并进行优化迭代，持续提升自身的专业素养。”</p>
+<p><strong>“总之，‘双减’减去的是不合理的负担，增加的是教学的质量。我将秉持育人初心，打造高效、灵动的高中物理课堂，为学生的全面发展保驾护航。回答完毕，谢谢各位考官。”</strong></p>
+<p>第二个问题，学生不爱参加大课间活动，还不以为然，你作为班主任应该怎么做？</p>
+<h3 id="答题核心逻辑"><a href="#答题核心逻辑" class="headerlink" title="答题核心逻辑"></a>答题核心逻辑</h3><ol>
+<li><p><strong>亮明态度</strong>：不急躁、不强迫，认识到身心健康是学习的硬件基础。</p>
+</li>
+<li><p><strong>排查归因（找Bug）</strong>：私下沟通，找出不爱参加的真实原因（是太累？怕出汗？觉得无聊？还是想在教室刷题？）。</p>
+</li>
+<li><p><strong>重构认知（打补丁）</strong>：通过班会等形式，讲透“劳逸结合”的逻辑，打破“不以为然”的态度。</p>
+</li>
+<li><p><strong>优化体验（迭代UI/功能）</strong>：联合体育老师创新形式，甚至结合物理学科特色增加趣味性。</p>
+</li>
+<li><p><strong>率先垂范（系统维护）</strong>：班主任带头参与，形成长效机制。</p>
+</li>
+</ol>
+<hr>
+<h3 id="🎙-面试高分逐字稿示范-1"><a href="#🎙-面试高分逐字稿示范-1" class="headerlink" title="🎙 面试高分逐字稿示范"></a>🎙 面试高分逐字稿示范</h3><p><strong>“各位考官，苏霍姆林斯基曾说：‘体育是教育的源泉。’大课间活动不仅是为了强身健体，更是学生释放学业压力、实现身心平衡的重要途径。面对学生不爱参加且不以为然的情况，作为班主任，我会采取以下措施来引导和改善：”</strong></p>
+<p><strong>“第一步，倾听沟通，精准把脉。</strong>我不会一上来就进行强硬的纪律约束，而是会通过课下闲聊、个别谈心的方式，了解他们真实的想法。是因为高中学业压力大，想留在教室多刷两道题？是因为活动形式单一、觉得枯燥？还是因为青春期怕出汗影响形象？只有找到最底层的真实原因，才能‘对症下药’。”</p>
+<p><strong>“第二步，召开班会，重构认知。</strong>针对学生‘不以为然’的态度，我会利用班会课，不空谈大道理，而是用逻辑和事实说话。例如，我会向他们科普运动对大脑多巴胺分泌的积极作用，引导他们明白：高强度的脑力劳动需要高质量的体力释放来支撑。大课间不是浪费时间，而是帮大脑‘清理内存’，是为了后续更加高效地运行。”</p>
+<p><strong>“第三步，创新形式，优化体验。</strong>如果是活动形式过于枯燥，我会主动与体育老师沟通，在学校允许的范围内，为班级量身定制一些有趣味性的微型团建。作为一名物理老师，我甚至可以把物理知识融入其中，比如组织一场关于‘重心与平衡’的趣味竞技赛。通过寓教于乐的方式，把大课间变成学生们期待的团队放松时刻。”</p>
+<p><strong>“第四步，率先垂范，长效陪伴。</strong>‘喊破嗓子，不如甩开膀子’。到了大课间，我不会只站在场边监督，而是会换上运动鞋，和学生们一起跑步、一起参与活动。用我的实际行动去感染他们，在运动中拉近师生距离，增强班级的向心力。”</p>
+<p><strong>“总之，面对班级管理中的小摩擦，我会秉持同理心与教育智慧，将生硬的‘管理’转化为柔性的‘引导’，让每一个学生都能在阳光下健康、全面地发展。回答完毕，谢谢各位考官。”</strong></p>
+<h3 id="🎙-焦耳定律-·-面试高分逐字稿"><a href="#🎙-焦耳定律-·-面试高分逐字稿" class="headerlink" title="🎙 焦耳定律 · 面试高分逐字稿"></a>🎙 焦耳定律 · 面试高分逐字稿</h3><p><strong>【开场致意】</strong></p>
+<p>各位考官好，我是高中物理组的候选人。我今天试讲的题目是《焦耳定律》。现在我开始我的试讲。</p>
+<p><strong>【创设情境，导入新课】（1.5分钟）</strong></p>
+<p>同学们，上课！请坐。</p>
+<p>大家看大屏幕，这是一台拥有高性能处理器和独立显卡的计算机机箱内部结构。我们注意到，在主板上最核心的半导体芯片上方，总是安装着巨大的金属散热鳍片，甚至还有水冷系统。</p>
+<p>大家思考一下，电脑明明是用来处理数据的，为什么会产生这么多热量？如果不散热会发生什么？</p>
+<p>（停顿，目光扫视全班，微笑点头）</p>
+<p>前排的男生反应很快，他说因为有电流通过，不散热电脑就会死机甚至烧毁。</p>
+<p>非常准确！当电流通过导体时，导体会发热，这种现象我们在初中就学过，叫做<strong>电流的热效应</strong>。那么，这股神秘的热量到底由哪些因素决定？它又是如何计算的呢？今天，就让我们用严谨的物理逻辑，一起走进伟大物理学家焦耳的世界，学习——《焦耳定律》。（转身，在黑板上写下标题：焦耳定律）</p>
+<p><strong>【理论推导，新课讲授】（3.5分钟）</strong></p>
+<p>同学们，高中物理不仅要求我们“知其然”，更要“知其所以然”。</p>
+<p>在上一节课中，我们学习了电功的概念。哪位同学能帮大家回忆一下，电流做功的本质是什么？</p>
+<p>（指引左侧学生）好，这位课代表你来说。</p>
+<p>很好，请坐。他提到，<strong>电流做功的本质，是电场力对自由电荷做功，从而将电能转化为其他形式的能</strong>。电功的计算公式是 $W = UIt$。</p>
+<p>现在我们来思考一个纯粹的模型：假设有一段电阻为 $R$ 的导体，电流通过它时，如果不发光、不产生机械运动，<strong>电能仅仅转化为内能</strong>。这种电路，我们称之为<strong>纯电阻电路</strong>。</p>
+<p>在这种情况下，根据能量守恒定律，电流所做的功 $W$，是不是完全等于导体产生的热量 $Q$？</p>
+<p>即 $W = Q$。</p>
+<p>同时，因为是纯电阻电路，它一定服从什么定律？对，欧姆定律！$U = IR$。</p>
+<p>现在，请大家拿出草稿纸，把欧姆定律代入到电功的公式中，看看你能推导出一个什么样的新表达式？</p>
+<p>（走下讲台，环视学生，假装巡视指导）</p>
+<p>好，我看大家都推导出来了。把 $U=IR$ 代入 $W=UIt$，我们就得到了：<strong>$Q = I^2Rt$</strong>。（转身板书公式：$Q = I^2Rt$）</p>
+<p>同学们，这就是著名的焦耳定律。它告诉我们：<strong>电流通过导体产生的热量，与电流的平方成正比，与导体的电阻成正比，与通电时间成正比。</strong></p>
+<p><strong>【深化拓展，突破难点】（3.5分钟）</strong></p>
+<p>（语气转为稍微低沉、充满悬念）</p>
+<p>好，推导很顺利。但是，同学们，物理世界真的这么简单吗？欧姆定律可是有适用范围的。</p>
+<p>现在，大家闭上眼睛想象一个我们非常熟悉的DIY硬件场景——<strong>组装一台两轮电动平衡车</strong>。</p>
+<p>当我们给平衡车的核心部件——直流电动机通电时，转子开始飞速旋转，车子动了起来。过了一会儿，如果你去摸一下电机的外壳，你会发现它是发烫的。</p>
+<p>请大家小组讨论三分钟：在平衡车的电动机里，电能还是百分之百转化为内能了吗？这里的发热量 $Q$，还能不能用 $W=UIt$ 来计算？</p>
+<p>（等待3秒，假装倾听讨论）</p>
+<p>好，时间到。第三小组的代表，你来分享一下。</p>
+<p>（认真倾听，频频点头）非常精彩！大家给他掌声。</p>
+<p>他指出了最核心的区别：电动机运转时，消耗的总电能 $W$，绝大部分转化为了驱动轮子转动的<strong>机械能</strong>，只有一小部分因为线圈自身的电阻 $R$ 而转化为了<strong>内能（热量）</strong>。</p>
+<p>也就是说，在电动机这种<strong>非纯电阻电路</strong>中，能量关系变成了：</p>
+<p><strong>电功 $W$ = 机械能 $E$ + 电热 $Q$</strong>。（转身在黑板侧面板书）</p>
+<p>此时，消耗的总电能依然是 $W = UIt$。而线圈发热的电热 $Q$，<strong>仍然、且只能用</strong>焦耳定律 $Q = I^2Rt$ 来计算！</p>
+<p>在这个场景下，欧姆定律 $U=IR$ 不再成立，$UIt$ 必定大于 $I^2Rt$。</p>
+<p>这就是我们这节课最核心的难点：无论是纯电阻还是非纯电阻，<strong>算电热，永远认准焦耳定律 $Q = I^2Rt$！</strong></p>
+<p><strong>【联系实际，课堂小结与作业】（1.5分钟）</strong></p>
+<p>同学们，理解了焦耳定律，我们就能更好地改造世界。</p>
+<p>当我们想要<strong>利用</strong>电流热效应时，我们会选择高电阻率的材料，比如家里的电热毯、电饭锅。</p>
+<p>而当我们想要<strong>防范</strong>它时，比如在复杂的工业自动化控制系统或半导体设备中，为了防止导线和芯片因为 $Q = I^2Rt$ 产生过高的热量导致系统崩溃，工程师们会竭尽全力降低电阻 $R$，使用粗导线、金手指，甚至研发超导材料；同时增加庞大的散热架构，把热量快速散发出去。物理，就是这样真实地支撑着现代工业的运转。</p>
+<p>今天的课就到这里。贯彻落实“双减”精神，今天我们不布置枯燥的计算题海。请大家课后完成一个探究性作业：</p>
+<p>寻找你家里的两件电器，一件是纯电阻电器（如电热水壶），一件是非纯电阻电器（如电风扇）。查看它们的铭牌，记录下额定电压和额定功率，尝试计算并对比它们在正常工作10分钟时的总耗电量和预估的发热量。下节课我们一起交流。</p>
+<p>下课，同学们再见！</p>
+<p><strong>【结束语】</strong></p>
+<p>（面向考官，鞠躬）</p>
+<p>各位考官，我的试讲到此结束，感谢您的聆听！</p>
+<p><strong>第三个环节，请写出焦耳热和电功率的全部公式，我当时写出的是Q=i2rt, w =uit=u2/rt=i2rt</strong></p>
+<figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><code class="hljs powershell">一、 电功（消耗的总电能） <span class="hljs-variable">$W</span><span class="hljs-variable">$</span><br>表示电场力做功，是电路消耗的总电能。<br>普遍适用公式（任何电路）：<br><span class="hljs-variable">$W</span> = qU<span class="hljs-variable">$</span> （基础定义，电荷量乘以电压）<br><span class="hljs-variable">$W</span> = UIt<span class="hljs-variable">$</span> （最常用核心公式）<br><span class="hljs-variable">$W</span> = Pt<span class="hljs-variable">$</span><br>仅适用纯电阻电路（因为欧姆定律 <span class="hljs-variable">$I</span>=\frac&#123;U&#125;&#123;<span class="hljs-built_in">R</span>&#125;<span class="hljs-variable">$</span> 成立）：<br><span class="hljs-variable">$W</span> = I^<span class="hljs-number">2</span>Rt<span class="hljs-variable">$</span><br><span class="hljs-variable">$W</span> = \frac&#123;U^<span class="hljs-number">2</span>&#125;&#123;<span class="hljs-built_in">R</span>&#125;t<span class="hljs-variable">$</span><br>二、 电功率（消耗总电能的快慢） <span class="hljs-variable">$P</span><span class="hljs-variable">$</span><br>表示整个电路消耗电能的速率。<br>普遍适用公式（任何电路）：<br><span class="hljs-variable">$P</span> = \frac&#123;W&#125;&#123;t&#125;<span class="hljs-variable">$</span><br><span class="hljs-variable">$P</span> = UI<span class="hljs-variable">$</span><br>仅适用纯电阻电路：<br><span class="hljs-variable">$P</span> = I^<span class="hljs-number">2</span><span class="hljs-built_in">R</span><span class="hljs-variable">$</span><br><span class="hljs-variable">$P</span> = \frac&#123;U^<span class="hljs-number">2</span>&#125;&#123;<span class="hljs-built_in">R</span>&#125;<span class="hljs-variable">$</span><br></code></pre></td></tr></table></figure>
+<p>w=uit是初中就学过的，请从高中的角度来推导一下？</p>
+<p>初中物理侧重于实验和宏观规律，所以 $W=UIt$ 很多时候是作为一个结论或者通过类比（比如水流做功）来教授的。而到了高中物理，我们建立起了“电场”和“恒定电流”的模型，就必须从<strong>微观机制</strong>和<strong>做功的本质</strong>出发来推导。</p>
+<p>你当时从 $W=Pt, P=UI$ 来推导其实是个“套娃”，因为 $P=UI$ 本身就是由 $W=UIt$ 得来的，这在逻辑上存在循环论证。</p>
+<p><strong>各位考官，如果在高中阶段讲授 $W=UIt$，我不会像初中那样直接给出结论，而是会引导学生从静电场做功的微观本质出发进行严密推导。</strong></p>
+<p><strong>我会先带学生复习静电场的知识：电流做功的本质，其实就是电场力驱使自由电荷定向移动而做的功。根据公式，电场力对电荷量为 $q$ 的电荷所做的功为 $W = qU$。</strong></p>
+<p><strong>接着，我会结合恒定电流的定义公式 $I = q/t$，推导出在时间 $t$ 内通过横截面的总电荷量 $q = It$。</strong></p>
+<p><strong>最后，将宏观的电荷量公式代入微观的做功公式，即把 $q = It$ 代入 $W = qU$，顺理成章地得出 $W = UIt$。</strong></p>
+<p><strong>通过这种从微观本质推导宏观规律的方式，能帮助学生建立起知识网络，理解物理定律背后的统一性。”</strong></p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/%E4%BA%BA%E6%80%A7%E7%9A%84%E5%85%89%E8%BE%89.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">人性的光辉（Magnifica Humanitas）：在人工智能的时代守护人的人格</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/%E5%8D%A0%E6%9C%89%E6%AC%B2%E7%9A%84%E9%81%93%E5%BE%B7%E5%A4%96%E8%A1%A3.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">两性关系的深入探讨</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%F0%9F%8E%99-%E9%9D%A2%E8%AF%95%E9%AB%98%E5%88%86%E9%80%90%E5%AD%97%E7%A8%BF%E7%A4%BA%E8%8C%83"><span class="toc-text">🎙 面试高分逐字稿示范</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AD%94%E9%A2%98%E6%A0%B8%E5%BF%83%E9%80%BB%E8%BE%91"><span class="toc-text">答题核心逻辑</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%F0%9F%8E%99-%E9%9D%A2%E8%AF%95%E9%AB%98%E5%88%86%E9%80%90%E5%AD%97%E7%A8%BF%E7%A4%BA%E8%8C%83-1"><span class="toc-text">🎙 面试高分逐字稿示范</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%F0%9F%8E%99-%E7%84%A6%E8%80%B3%E5%AE%9A%E5%BE%8B-%C2%B7-%E9%9D%A2%E8%AF%95%E9%AB%98%E5%88%86%E9%80%90%E5%AD%97%E7%A8%BF"><span class="toc-text">🎙 焦耳定律 · 面试高分逐字稿</span></a></li></ol>
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

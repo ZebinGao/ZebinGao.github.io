@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据驱动的WPF架构 | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">数据驱动的WPF架构</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2026年02月27日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>主要的 WPF 编程模型是通过托管代码提供的。在 WPF 的早期设计阶段，关于系统的托管组件和非托管组件之间的界限到底该划在哪里，曾有过诸多争论。CLR（公共语言运行时）提供了许多能让开发变得更高效、更健壮的功能（包括内存管理、错误处理、通用类型系统等），但这些功能也是有性能代价的。</p>
+<p>图中的红色部分（PresentationFramework、PresentationCore 和 milcore）是 WPF 的核心代码部分。其中，只有一个是非托管组件——milcore。Milcore 是使用非托管代码编写的，目的是为了实现与 DirectX 的紧密集成。WPF 中的所有显示渲染都是通过 DirectX 引擎完成的，从而实现了高效的硬件和软件渲染。此外，WPF 还需要对内存和执行流程进行极其精细的控制。milcore 中的组合引擎（composition engine）对性能极其敏感，因此必须放弃 CLR 的许多优势来换取极致的性能。</p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image.webp" alt=""></p>
+<p>托管代码（Managed Code）<strong>是指在运行期间由</strong>公共语言运行时（CLR，Common Language Runtime）全面接管、监控和执行的代码。在 .NET生态中（比如您经常使用的 C#），您编写的代码几乎全是托管代码。</p>
+<p><strong>线程 System.Threading.DispatcherObject</strong></p>
+<p>WPF 中的大多数对象都派生自 <code>**DispatcherObject**</code>，它为处理并发和多线程提供了基础结构。WPF 基于由调度程序（dispatcher）实现的消息传递系统。这与大家熟悉的 Win32 消息泵（message pump）的工作原理非常相似；事实上，WPF 调度程序正是使用 User32 消息来执行跨线程调用的。</p>
+<p>在讨论 WPF 中的并发机制时，真正需要理解的核心概念有两个：<strong>调度程序（dispatcher）和线程关联性（thread affinity）</strong>。</p>
+<p>在 WPF 的设计阶段，最初的目标是采用单线程执行，但使用非线程“关联（affinitized）”的模型。当组件使用当前执行线程的标识（identity）来存储某种状态时，就会产生“线程关联”。其最常见的形式是使用线程局部存储（TLS, thread local store）来保存状态。<strong>线程关联要求每个逻辑执行线程只能由操作系统中的一个物理线程拥有</strong>，这可能会变得非常消耗内存。但最终，WPF 的线程模型还是选择了与现有的 User32 单线程执行加线程关联的模型保持同步。这样做的主要原因是为了<strong>互操作性（interoperability）</strong>——像 OLE 2.0、剪贴板（clipboard）和 Internet Explorer 等系统都需要单线程单元（STA, single thread affinity）的执行环境。</p>
+<p>既然对象具备了 STA 线程特性，您就需要一种方法在不同线程之间进行通信，并验证您当前是否处于正确的线程上。这正是调度程序（dispatcher）发挥作用的地方。调度程序是一个基础的消息分发系统，包含多个按优先级排列的队列。消息的例子包括原始输入通知（如鼠标移动）、框架函数（如布局计算）或用户命令（如执行某个方法）。通过继承<code>DispatcherObject</code>，您创建了一个具有 STA 行为的 CLR 对象，并且该对象在创建时会被赋予一个指向调度程序的指针。</p>
+<p><strong>线程关联</strong>: 对象通过记录“是谁生了我”（线程 ID），并把这个记忆作为日后“谁能碰我”的唯一通行证，从而在物理上实现了将对象与特定线程强行绑定的机制。</p>
+<p><strong>依赖属性</strong></p>
+<p><strong>System.Windows.DependencyObject</strong></p>
+<p>构建 WPF 时采用的主要架构理念之一是倾向于使用属性（properties）而非方法（methods）或事件（events）。属性是声明式的，使您能够更轻松地表达意图而不是具体动作。这也支持了用于显示用户界面内容的模型驱动（或数据驱动）系统。这一理念达到了预期的效果，即创建了更多可供您绑定的属性，以便更好地控制应用程序的行为。</p>
+<p>为了让系统更多地由属性来驱动，就需要一个比 CLR（公共语言运行时）所提供的更加丰富的属性系统。这种丰富性的一个简单例子就是更改通知（change notifications）。为了实现双向绑定，您需要绑定双方都支持更改通知。为了让行为与属性值关联起来，您需要在属性值发生变化时得到通知。Microsoft .NET Framework 提供了一个 <code>INotifyPropertyChange</code>接口，允许对象发布更改通知，但这只是可选的。</p>
+<p>WPF 提供了一个更丰富的属性系统，它派生自 <code>**DependencyObject**</code>类型。这个属性系统是一个名副其实的“依赖项（dependency）”属性系统，因为它会跟踪属性表达式之间的依赖关系，并在依赖项发生变化时自动重新验证属性值。例如，如果您有一个具有继承特性的属性（如<code>FontSize</code>），当具有该属性继承值的父元素上的属性发生变化时，系统就会自动更新。</p>
+<p>WPF 属性系统的基础是“属性表达式（property expression）”的概念。在 WPF 的首个版本中，属性表达式系统是封闭的，所有的表达式都作为框架的一部分提供。正是由于表达式的存在，属性系统才没有将数据绑定（data binding）、样式（styling）或继承（inheritance）硬编码在内部，而是由框架的更上层来提供这些功能。</p>
+<p>该属性系统还提供了属性值的<strong>稀疏存储（sparse storage）</strong>功能。因为对象可能拥有几十个（甚至上百个）属性，而大部分值都处于默认状态（如继承而来、由样式设置等），所以不需要在对象的每个实例上都完整地分配所有属性的内存开销。</p>
+<p>该属性系统的最后一个新特性是<strong>附加属性（attached properties）</strong>的概念。WPF 元素建立在组合和组件重用的原则之上。通常情况下，某些容器元素（比如<code>Grid</code>布局元素）需要子元素提供额外的数据来控制其行为（比如行/列信息）。系统并没有将所有这些属性与每个元素强行关联，而是允许任何对象为其他任何对象提供属性定义。这类似于 JavaScript 中的 “expando”（动态扩展对象）特性。</p>
+<p><strong>渲染 System.Windows.Media.Visual</strong></p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image-1.webp" alt=""></p>
+<p>定义好底层系统后，下一步就是将像素绘制到屏幕上。<code>**Visual**</code>类提供了构建可视化对象树的功能，树中的每个对象都可以选择性地包含绘制指令，以及说明如何渲染这些指令的元数据（例如裁剪、坐标变换等）。<code>Visual</code>被设计得极其轻量和灵活，因此它的大多数功能都没有暴露为公开的 API，而是严重依赖受保护的（protected）回调函数。</p>
+<p><code>Visual</code>实际上是WPF 组合系统（composition system）的真正入口点。它是托管 API 与非托管的 <code>milcore</code>这两个子系统之间的桥梁。</p>
+<p>WPF 通过遍历由 <code>milcore</code>管理的非托管数据结构来显示数据。这些被称为“组合节点（composition nodes）”的结构，代表了一棵分层的显示树，树的每个节点上都附带有渲染指令。如（原图）右侧所示，这棵底层的树只能通过消息传递协议来访问。</p>
+<p>在进行 WPF 编程时，您创建的 <code>Visual</code>元素及其派生类型，在内部正是通过这种消息协议与底层的组合树进行通信的。WPF 中的每一个<code>Visual</code>可能会创建出一个、零个或多个组合节点。这里有一个极其重要的架构细节需要注意——<strong>整棵可视化树和所有的绘制指令都会被缓存（cached）起来</strong>。用图形学的术语来说，WPF 使用的是<strong>保留渲染系统（retained rendering system）</strong>。这使得底层系统能够以极高的刷新率进行界面重绘，而组合系统根本不需要停下来等待用户代码的回调。这极大程度上防止了应用程序出现“卡顿未响应”的现象。</p>
+<p>图中没有明显体现出来的另一个重要细节，是系统实际执行“组合渲染”的方式。</p>
+<p>在早期的 User32 和GDI 架构中，系统采用的是<strong>立即模式裁剪系统（immediate mode clipping system）</strong>。当一个组件需要被渲染时，系统会给它划定一个“裁剪边界”，组件绝不允许越界去碰边界外的像素，系统只要求组件在这个特定的框内绘制像素。这种机制在当年内存极度受限的系统上运行得非常好，因为一旦发生变化，系统只需重绘那个受影响的组件——在任何情况下，绝不会有两个组件去共同决定同一个像素的颜色。</p>
+<p>而 WPF 采用的则是**“画家算法（painter’s algorithm）”<strong>的绘制模型。这意味着系统不再去机械地裁剪每个组件，而是要求每个组件</strong>从后往前（from back to the front）**依次绘制到屏幕上。这就允许后画的组件直接覆盖在前面画好的组件之上。这种模型的巨大优势在于，您可以极其轻松地实现复杂的、半透明的形状重叠。在现代图形硬件（GPU）的加持下，这种模型的运行速度非常快（当然，这在 User32/GDI 诞生的那个年代是完全无法想象的）。</p>
+<p>正如之前提到的，WPF 的核心理念之一是向一种更加<strong>声明式（declarative）</strong>、“以属性为中心”的编程模型转变。在视觉系统中，这体现在几个非常有趣的地方：</p>
+<p>首先，如果您仔细思考一下“保留模式”的图形系统，就会发现它实际上正在从 <code>DrawLine/DrawLine</code>这种命令式（教计算机一步步怎么画）的模型，向 <code>new Line() / new Line()</code>这种面向数据（告诉计算机我想要什么）的模型转变。这种向数据驱动渲染的转变，允许我们直接使用“属性”来表达对绘制指令的复杂操作。实际上，所有派生自 <code>Drawing</code>的类型，就构成了这套渲染对象模型。</p>
+<p>其次，如果您去评估 WPF 的动画系统，您会发现它几乎是完全声明式的。您不再需要像以前那样（在定时器里）手动计算每一帧的下一个位置或下一种颜色，您只需将动画表达为动画对象上的一组“属性”。这些动画能够直接表达开发者或设计师的最终意图（比如：<strong>“在 5 秒内，把这个按钮从 A 点移到 B点”</strong>），然后，底层的系统会自动计算并决定用最高效的方式来完成这个意图。</p>
+<p><strong>路由事件 System.Windows.UIElement</strong></p>
+<p><code>UIElement</code>定义了核心子系统，包括布局、输入和事件。</p>
+<p>布局是 WPF 中的一个核心概念。在许多系统中，要么只有固定的几种布局模型（HTML 支持三种布局模型：流式布局、绝对定位和表格），要么根本没有真正的布局模型（User32实际上只支持绝对定位）。WPF 最初的设想是，开发者和设计师需要一种灵活且可扩展的布局模型，并且这种模型应该由属性值（property values）而非命令式逻辑（imperative logic）来驱动。在<code>UIElement</code>级别，引入了布局的基本契约——一个包含 <code>**Measure**</code><strong>（测量）</strong> 和 <code>**Arrange**</code><strong>（排列）</strong> 过程的双阶段模型。</p>
+<p><code>Measure</code>阶段允许组件决定它希望占用多少空间。它之所以与<code>Arrange</code>阶段分开，是因为在很多情况下，父元素会多次要求子元素进行测量，以确定其最佳的位置和尺寸。父元素要求子元素进行测量的机制，体现了 WPF 的另一个核心理念——<strong>按内容调整大小 (size to content)</strong>。WPF 中的所有控件都支持根据其内容的自然尺寸来调整自身大小。这极大地简化了本地化 (localization) 工作，并允许元素在尺寸改变时进行动态布局。<code>Arrange</code>阶段则允许父元素对每个子元素进行定位，并确定其最终尺寸。</p>
+<p>人们经常花大量时间讨论 WPF 的输出端——<code>Visual</code>及其相关对象。然而，在输入端也同样存在着巨大的创新。WPF 输入模型中最根本的改变，或许就是输入事件在系统中路由（routing）的一致性模型。</p>
+<p>输入最初作为内核模式设备驱动程序上的信号产生，并通过涉及 Windows 内核和 User32 的复杂过程，路由到正确的进程和线程。一旦与该输入对应的 User32 消息被路由到 WPF，它就会被转换为 WPF 原始输入消息，并发送给调度程序 (dispatcher)。WPF 允许将原始输入事件转换为多个实际事件，从而使得像 “MouseEnter” 这样的功能能够在系统的底层以确保送达的方式被实现。</p>
+<p>每个输入事件至少会被转换为两个事件——一个“预览 (preview)”事件和实际事件。WPF 中的所有事件都具有在元素树中进行“路由”的概念。如果事件从目标对象 (target) 沿着树向上层层传递直到根节点 (root)，则称为**“冒泡(bubble)”<strong>；如果事件从根节点开始向下传递直到目标对象，则称为</strong>“隧道 (tunnel)”**。输入预览事件使用隧道策略，这使得树中的任何元素都有机会在事件到达目标之前对其进行过滤或采取行动。随后，常规（非预览）事件会从目标对象冒泡回到根节点。</p>
+<p>隧道阶段和冒泡阶段的这种分离，使得像键盘快捷键 (keyboard accelerators) 这样的功能能够在组合式 (composite) 的世界中以一致的方式运行。在 User32 中，实现键盘快捷键的方法是维护一个包含您想要支持的所有快捷键（例如Ctrl+N 映射到“新建”）的单一全局表。在应用程序的消息循环中，您会调用<code>TranslateAccelerator</code>，它会嗅探 User32 中的输入消息，并判断是否有匹配的已注册快捷键。在 WPF 中，这种方法是行不通的，因为系统是完全“可组合的”——任何元素都可以处理和使用任何键盘快捷键。采用这种双阶段的输入模型，允许各个组件实现它们自己的 “TranslateAccelerator”。</p>
+<p>更进一步来说，<code>UIElement</code>还引入了 <strong>命令绑定(CommandBindings)</strong>的概念。WPF 命令系统允许开发者从“命令端点 (command end point)”的角度来定义功能——即实现了 <code>ICommand</code>接口的实体。命令绑定使得元素能够定义输入手势（如 Ctrl+N）与命令（如“New/新建”）之间的映射。输入手势和命令定义都是可扩展的，并且可以在使用时动态连接在一起。举例来说，这就使得让最终用户在应用程序中自定义他们想要使用的按键绑定变得轻而易举。</p>
+<p>讲到这里，本主题的重点一直是 WPF 的“核心”功能——即在 <code>PresentationCore</code>程序集中实现的功能。在构建 WPF 时，期望的结果是在基础部件（例如包含<code>Measure</code>和 <code>Arrange</code>的布局契约）和框架部件（例如像 <code>Grid</code>这样特定布局的具体实现）之间实现清晰的分离。其目标是在技术栈的底层提供一个可扩展点，以便外部开发者在需要时能够创建他们自己的 UI 框架。</p>
+<p><strong>绑定和样式</strong></p>
+<p><strong>System.Windows.FrameworkElement</strong></p>
+<p>可以从两个不同的角度来看待 <code>**FrameworkElement**</code>。一方面，它对 WPF 底层引入的子系统实施了一套策略和定制；另一方面，它也引入了一套全新的子系统。</p>
+<p><code>FrameworkElement</code>引入的主要策略是围绕应用程序布局展开的。<code>FrameworkElement</code>构建在 <code>UIElement</code>引入的基础布局契约之上，并添加了布局“槽（slot）”的概念，这使得布局编写者更容易拥有一致的、由属性驱动的布局语义。诸如<code>HorizontalAlignment</code>、<code>VerticalAlignment</code>、<code>MinWidth</code>和 <code>Margin</code>等属性（仅举几例），赋予了所有派生自 <code>FrameworkElement</code>的组件在布局容器内一致的行为。</p>
+<p><code>FrameworkElement</code>还为 WPF 核心层中的许多功能提供了更简便的 API 调用方式。例如，<code>FrameworkElement</code>通过 <code>BeginStoryboard</code>方法提供了对动画的直接访问。<code>Storyboard</code>（故事板）提供了一种针对一组属性编写多个动画脚本的方法。</p>
+<p><code>FrameworkElement</code>引入的最关键的两大特性是<strong>数据绑定（Data Binding）和样式（Styles）</strong>。</p>
+<p>对于任何曾使用 Windows Forms 或  ASP.NET 创建过应用程序用户界面（UI）的人来说，WPF 中的数据绑定子系统应该相对熟悉。在这些系统中，都有一种简单的方法来表达您希望将给定元素的一个或多个属性绑定到某块数据上。WPF 全面支持属性绑定、数据转换（transformation）和列表绑定。</p>
+<p>WPF 数据绑定中最有趣的特性之一是**数据模板（Data Templates）**的引入。数据模板允许您以声明的方式指定应该如何将一块数据可视化。与其去创建一个可以绑定到数据的自定义用户界面，您不如转变思路，<strong>让数据本身来决定它将以怎样的形式呈现</strong>。</p>
+<p>样式（Styling）实际上是一种轻量级的数据绑定形式。使用样式，您可以将一组属性从一个共享定义绑定到一个或多个元素实例上。将样式应用到元素上，既可以通过显式引用（通过设置<code>Style</code>属性），也可以通过将样式与元素的 CLR 类型隐式关联来实现。</p>
+<p><strong>System.Windows.Controls.Control</strong></p>
+<p><code>Control</code>（控件基类）最重要的特性就是<strong>模板化（templating）</strong>。如果您把 WPF 的组合系统看作是一个保留模式的渲染系统，那么模板化就允许控件以一种参数化、声明式的方式来描述它该如何被渲染。<code>ControlTemplate</code>（控件模板）实际上只不过是一个脚本，用来创建一组子元素，并且这些子元素与控件所提供的属性建立了绑定关系。</p>
+<p><code>Control</code>类提供了一组现成的基础属性，比如 <code>Foreground</code>（前景色）、<code>Background</code>（背景色）、<code>Padding</code>（内边距）等，模板作者随后就可以使用这些属性来定制控件的显示效果。一个控件的具体实现，提供了它的<strong>数据模型（data model）和交互模型（interaction model）</strong>。交互模型定义了一组命令（比如窗口的“关闭”命令），以及与输入手势的绑定关系（比如点击窗口右上角的红色 X）。数据模型则提供了一组属性，用于定制交互模型，或者定制显示效果（显示效果最终由模板决定）。</p>
+<p>数据模型（属性）、交互模型（命令和事件）与显示模型（模板）之间的这种彻底分离，使得我们能够完全自定义一个控件的外观和行为。</p>
+<p>控件数据模型中一个非常常见的方面，就是<strong>内容模型（content model）</strong>。如果您看一看像 <code>Button</code>（按钮）这样的控件，您会发现它有一个名为<code>Content</code>（内容）的属性，其类型是<code>Object</code>。在 Windows Forms 和 ASP.NET 中，这个属性（通常叫 Text）一般只能是字符串——然而，这极大地限制了您能放进按钮里的内容类型。在 WPF 中，按钮的 <code>Content</code>既可以是一个简单的字符串，也可以是一个复杂的数据对象，甚至可以是一整棵元素树（element tree）。如果传入的是一个纯数据对象，系统就会使用数据模板（DataTemplate）来构建它的最终显示效果。</p>
+<p><strong>Summary</strong></p>
+<p>WPF 的设计初衷是让您能够创建动态的、数据驱动的展现系统。系统中的每一个部分都旨在通过“属性集（property sets）”来创建对象并驱动其行为。数据绑定是该系统的基石，并且被深度集成到了每一层架构之中。</p>
+<p>传统的应用程序通常是先创建好显示界面，然后再把界面绑定到某些数据上。而在WPF 中，关于控件的一切、界面的每一个显示细节，本质上都是由某种形式的数据绑定生成的。例如，按钮内部显示的文本，实际上是通过在按钮内部动态创建一个组合控件，并将其显示内容绑定到按钮自身的<code>Content</code>属性上来实现的。</p>
+<p>当您刚开始开发基于 WPF 的应用程序时，您应该会感到非常熟悉。您可以像以往在使用 Windows Forms 或 ASP.NET 时那样，以几乎相同的方式去设置属性、使用对象和进行数据绑定。但是，随着对 WPF 架构更深入的探究，您会发现它为您打开了一扇大门，让您能够创建出极其丰富、且在骨子里真正将“数据”作为核心驱动力的现代应用程序。</p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image.webp" alt=""></p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image-1.webp" alt=""></p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/2-25-%E4%B8%80%E4%BB%A3%E4%BA%BA%E7%9A%84%E5%8D%9A%E5%AE%A2%EF%BC%8C%E4%B8%80%E4%BB%A3%E4%BA%BA%E7%9A%84%E9%9D%92%E6%98%A5%E6%B3%A8%E8%84%9A.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">一代人的博客，一代人的青春注脚</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/2-27-%E7%BB%86%E7%9C%8BAI%E5%8F%98%E8%84%B8.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">细看AI变脸</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

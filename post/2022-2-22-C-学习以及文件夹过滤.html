@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C++学习以及文件夹过滤 | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">C++学习以及文件夹过滤</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2022年02月22日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>目录</p>
+<p><strong>C与C++的区别</strong></p>
+<p><strong>C++的类</strong></p>
+<figure class="highlight brainfuck"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs brainfuck"><span class="hljs-comment">C</span><span class="hljs-literal">++</span><span class="hljs-comment">类的成员函数</span><br></code></pre></td></tr></table></figure>
+<p><strong>C++类的封装</strong></p>
+<p><strong>C**</strong>++的构造函<strong>**数</strong></p>
+<p><strong>C++的继承**</strong>和派生**</p>
+<p><strong>C++的多态</strong></p>
+<p><strong>文件夹过滤</strong></p>
+<p><strong>C与C++的区别</strong></p>
+<p>C语言的Struct只能包含变量，而C++中的class除了可以包含变量，还可以包含函数。C语言中可以通过结构体来定义变量，C++可以通过类名来定义变量。不同的地方在于，通过结构体定义出来的变量还是叫做变量，而通过类定义出来的变量叫做对象(Object)，这个过程叫做类的实例化，因此也称对象是类的一个实例(Instance)。</p>
+<p>有些资料也将类的成员称为属性(Property)，将类的成员函数称为方法(Instance)</p>
+<p>在面向对象设计中，被定义为包含所有共性实体的Class类型，被称为基类。</p>
+<p>C++的输入输出</p>
+<p>C++中的输入输出可以看做是一连串的数据流，输入即可以视为从文件或者键盘中输入程序中的一串数据流，而输出可以视为从程序中输出一连串的数据流到显示屏或者文件中。实际编程中需要包含头文件iostreaminput output stream。cin 和cout是C++ 里面istream和ostream类的对象，是由标准库的开发者提前创建好的，而不是关键字。endl是end of line 的缩写。</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&lt;iostream&gt;</span></span><br>usingnamespace std;<br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span>&#123;<br>    <span class="hljs-type">int</span> x;<br>    <span class="hljs-type">float</span> y;<br>    cout&lt;&lt;<span class="hljs-string">&quot;Pleaseinput an int number:&quot;</span>&lt;&lt;endl;<br>    cin&gt;&gt;x;<br>    cout&lt;&lt;<span class="hljs-string">&quot;Theint number is x= &quot;</span>&lt;&lt;x&lt;&lt;endl;<br>    cout&lt;&lt;<span class="hljs-string">&quot;Pleaseinput a float number:&quot;</span>&lt;&lt;endl;<br>    cin&gt;&gt;y;<br>    cout&lt;&lt;<span class="hljs-string">&quot;Thefloat number is y= &quot;</span>&lt;&lt;y&lt;&lt;endl;<br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p><strong>C++的类</strong></p>
+<p>一个简单类的定义：</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Student</span>&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-comment">//成员变量</span><br>    <span class="hljs-type">char</span> *name;<br>    <span class="hljs-type">int</span> age;<br>    <span class="hljs-type">float</span> score;<br><br>    <span class="hljs-comment">//成员函数</span><br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">say</span><span class="hljs-params">()</span></span>&#123;<br>        cout&lt;&lt;name&lt;&lt;<span class="hljs-string">&quot;的年龄是&quot;</span>&lt;&lt;age&lt;&lt;<span class="hljs-string">&quot;，成绩是&quot;</span>&lt;&lt;score&lt;&lt;endl;<br>    &#125;<br>&#125;;<br>Student liLei;  <span class="hljs-comment">//创建对象</span><br></code></pre></td></tr></table></figure>
+<p>我们可以把Student看做一种新的数据类型，把liLei看做一个变量。创建对象的时候，class关键字可要可不要，出于习惯我们通常会省略class关键字。</p>
+<p>补充知识点：栈（stack）和堆（heap）的区别，栈区一般有编译器自动释放，存放函数的参数值，局部变量的值，其操作方式类似于数据结构的栈。堆区一般由程序员分配释放，若程序员不释放的话，可能由操作系统回收，它与数据结构的堆是两回事，类似于数据结构的链表。</p>
+<p>下面代码中创建的对象stu在栈上分配内存，需要使用&amp;获取它的地址。pStu是一个指针，它指向Student类型的数据，也就是通过Student创建出来的对象。也可以在堆上创建对象，需要使用关键字new。在栈上创建的对象都有一个名字，比如stu，但是通过new创建的对象是匿名的，没办法直接使用，必须要用一个指针指向它，再借助指针访问它的成员变量或成员函数。通过对象名字访问成员使用点号.，通过对象指针访问成员使用箭头-&gt;，这和结构体指针类似。</p>
+<figure class="highlight nginx"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs nginx"><span class="hljs-attribute">Student</span> stu;<br><span class="hljs-attribute">Student</span> *pStu = &amp;stu;<br><span class="hljs-attribute">Student</span> *pStu = new Student;<br></code></pre></td></tr></table></figure>
+<figure class="highlight"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs"><br></code></pre></td></tr></table></figure>
+<p><strong>C++类的成员函数</strong></p>
+<p>类的成员函数和普通函数一样，都有返回值和参数列表，它与一般函数的区别</p>
+<p>是，它的作用范围由类决定，而普通函数是独立的，作用范围是全局的，或位于整个命名空间。在类体中直接定义函数时候，不需要在函数名前面加上类名。但当成员函数定义在类外时，就必须在函数名前面加上类名予以限定，::也称域解析符，用来连接类名和函数名。在函数类型名前加上关键字 inline 定义内联函数，目的是减少正常函数调用的开销，而直接应用函数体的编译代码代替函数调用，这称为函数体的内联扩展。它一般不影响函数名或其参数的作用域。（内联函数禁止使用递归（自己调用自己），防止无限编译）</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Student</span>&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-comment">//成员变量</span><br>    <span class="hljs-type">char</span> *name;<br>    <span class="hljs-type">int</span> age;<br>    <span class="hljs-type">float</span> score;<br>    <span class="hljs-comment">//成员函数</span><br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">say</span><span class="hljs-params">()</span></span>&#123;<br>        cout&lt;&lt;name&lt;&lt;<span class="hljs-string">&quot;的年龄是&quot;</span>&lt;&lt;age&lt;&lt;<span class="hljs-string">&quot;，成绩是&quot;</span>&lt;&lt;score&lt;&lt;endl;<br>    &#125;<br>&#125;;<br><span class="hljs-keyword">class</span> <span class="hljs-title class_">Student</span>&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-comment">//成员变量</span><br>    <span class="hljs-type">char</span> *name;<br>    <span class="hljs-type">int</span> age;<br>    <span class="hljs-type">float</span> score;<br>    <span class="hljs-comment">//成员函数</span><br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">say</span><span class="hljs-params">()</span></span>;  <span class="hljs-comment">//函数声明</span><br>&#125;;<br><span class="hljs-comment">//函数定义</span><br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Student::say</span><span class="hljs-params">()</span></span>&#123;<br>    cout&lt;&lt;name&lt;&lt;<span class="hljs-string">&quot;的年龄是&quot;</span>&lt;&lt;age&lt;&lt;<span class="hljs-string">&quot;，成绩是&quot;</span>&lt;&lt;score&lt;&lt;endl;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p><strong>C++类的封装</strong></p>
+<p>C++通过public，protected，private三个关键字来控制成员变量和成员函数的访问权限，它们分别表示公有的，受保护的，私有的，被称为成员访问限定符。所谓访问权限，就是你不能在外部使用该类的成员。类的声明和成员函数的定义都是类定义的一部分，在实际开发中，我们通常将类的声明放在头文件中，而将成员函数的定义放在源文件中。</p>
+<p>类的成员变量是m_name，m_age，m_score被设置成private性质，在类的外部不能通过对象访问。成员函数setname()，setage()，setscore()被设置成public属性，是公有的，可以通过对象访问。声明为private和声明为public的成员的次序任意，如果两个都不写，就默认为private。</p>
+<p>Private 关键字的作用在于更好地隐藏类的内部实现，该向外暴露的接口都声明为public，不希望外部知道，或者只在内部使用，或者对外部没有影响的成员，都建议声明为private。上面声明的三个成员函数用来设置成员变量的值，如果希望获取成员变量的值，可以再添加三个成员函数getname()，getage()，getscore()。</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;iostream&gt;</span></span><br><span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> std;<br><br><span class="hljs-comment">//类的声明</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">Student</span>&#123;<br><span class="hljs-keyword">private</span>:  <span class="hljs-comment">//私有的</span><br>    <span class="hljs-type">char</span> *m_name;<br>    <span class="hljs-type">int</span> m_age;<br>    <span class="hljs-type">float</span> m_score;<br><br><span class="hljs-keyword">public</span>:  <span class="hljs-comment">//共有的</span><br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">setname</span><span class="hljs-params">(<span class="hljs-type">char</span> *name)</span></span>;<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">setage</span><span class="hljs-params">(<span class="hljs-type">int</span> age)</span></span>;<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">setscore</span><span class="hljs-params">(<span class="hljs-type">float</span> score)</span></span>;<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">show</span><span class="hljs-params">()</span></span>;<br>&#125;;<br><br><span class="hljs-comment">//成员函数的定义</span><br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Student::setname</span><span class="hljs-params">(<span class="hljs-type">char</span> *name)</span></span>&#123;<br>    m_name = name;<br>&#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Student::setage</span><span class="hljs-params">(<span class="hljs-type">int</span> age)</span></span>&#123;<br>    m_age = age;<br>&#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Student::setscore</span><span class="hljs-params">(<span class="hljs-type">float</span> score)</span></span>&#123;<br>    m_score = score;<br>&#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Student::show</span><span class="hljs-params">()</span></span>&#123;<br>    cout&lt;&lt;m_name&lt;&lt;<span class="hljs-string">&quot;的年龄是&quot;</span>&lt;&lt;m_age&lt;&lt;<span class="hljs-string">&quot;，成绩是&quot;</span>&lt;&lt;m_score&lt;&lt;endl;<br>&#125;<br><br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span>&#123;<br>    <span class="hljs-comment">//在栈上创建对象</span><br>    Student stu;<br>    stu.<span class="hljs-built_in">setname</span>(<span class="hljs-string">&quot;小明&quot;</span>);<br>    stu.<span class="hljs-built_in">setage</span>(<span class="hljs-number">15</span>);<br>    stu.<span class="hljs-built_in">setscore</span>(<span class="hljs-number">92.5f</span>);<br>    stu.<span class="hljs-built_in">show</span>();<br><br>    <span class="hljs-comment">//在堆上创建对象</span><br>    Student *pstu = <span class="hljs-keyword">new</span> Student;<br>    pstu -&gt; <span class="hljs-built_in">setname</span>(<span class="hljs-string">&quot;李华&quot;</span>);<br>    pstu -&gt; <span class="hljs-built_in">setage</span>(<span class="hljs-number">16</span>);<br>    pstu -&gt; <span class="hljs-built_in">setscore</span>(<span class="hljs-number">96</span>);<br>    pstu -&gt; <span class="hljs-built_in">show</span>();<br><br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p><strong>C++的构造函数</strong></p>
+<p>使用构造函数可以简化公有的成员函数对私有的成员变量的赋值工作，在调用构造函数的时候需要同时传递实参，和普通的函数调用相似。在栈上创建对象时候，实参位于对象名后面。在堆上创建对象的时候，实参位于类名后面。</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;iostream&gt;</span></span><br><span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> std;<br><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">Student</span>&#123;<br><span class="hljs-keyword">private</span>:<br>    <span class="hljs-type">char</span> *m_name;<br>    <span class="hljs-type">int</span> m_age;<br>    <span class="hljs-type">float</span> m_score;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-comment">//声明构造函数</span><br>    <span class="hljs-built_in">Student</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age, <span class="hljs-type">float</span> score);<br>    <span class="hljs-comment">//声明普通成员函数</span><br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">show</span><span class="hljs-params">()</span></span>;<br>&#125;;<br><br><span class="hljs-comment">//定义构造函数</span><br>Student::<span class="hljs-built_in">Student</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age, <span class="hljs-type">float</span> score)&#123;<br>    m_name = name;<br>    m_age = age;<br>    m_score = score;<br>&#125;<br><span class="hljs-comment">//定义普通成员函数</span><br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Student::show</span><span class="hljs-params">()</span></span>&#123;<br>    cout&lt;&lt;m_name&lt;&lt;<span class="hljs-string">&quot;的年龄是&quot;</span>&lt;&lt;m_age&lt;&lt;<span class="hljs-string">&quot;，成绩是&quot;</span>&lt;&lt;m_score&lt;&lt;endl;<br>&#125;<br><br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span>&#123;<br>    <span class="hljs-comment">//创建对象时向构造函数传参</span><br>    <span class="hljs-function">Student <span class="hljs-title">stu</span><span class="hljs-params">(<span class="hljs-string">&quot;小明&quot;</span>, <span class="hljs-number">15</span>, <span class="hljs-number">92.5f</span>)</span></span>;<br>    stu.<span class="hljs-built_in">show</span>();<br>    <span class="hljs-comment">//创建对象时向构造函数传参</span><br>    Student *pstu = <span class="hljs-keyword">new</span> <span class="hljs-built_in">Student</span>(<span class="hljs-string">&quot;李华&quot;</span>, <span class="hljs-number">16</span>, <span class="hljs-number">96</span>);<br>    pstu -&gt; <span class="hljs-built_in">show</span>();<br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<figure class="highlight"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs"><br></code></pre></td></tr></table></figure>
+<p>构造函数的目的是对成员变量进行初始化，为了达到这个目的，可以在构造函数的函数体中一一复制，也可以采用初始化列表。使用构造函数初始化列表并没有效率上的优势，仅仅是书写上的方便，尤其是成员变量较多的时候，这种方式简洁明了。</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-comment">//采用初始化列表</span><br>Student::<span class="hljs-built_in">Student</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age, <span class="hljs-type">float</span> score): <span class="hljs-built_in">m_name</span>(name), <span class="hljs-built_in">m_age</span>(age), <span class="hljs-built_in">m_score</span>(score)&#123;<br>    <span class="hljs-comment">//<span class="hljs-doctag">TODO:</span></span><br>&#125;<br></code></pre></td></tr></table></figure>
+<p><strong>C++的继承和派生</strong></p>
+<p>继承（inheritance）和派生（derive）是一个概念，只是站的角度不同。继承是儿子接受父亲的产业，而派生是父亲把产业传给儿子。被继承的类称为父类或基类，继承的类称为子类或派生类。基类成员在派生类中的访问权限不得高于继承方式制定的权限。比如public继承方式就基本不受影响，而private继承方式下的访问权限都变为不可见了。实际开发中我们一般使用public。</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&lt;iostream&gt;</span></span><br><span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> std;<br><br><span class="hljs-comment">//基类 Pelple</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">People</span>&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">setname</span><span class="hljs-params">(<span class="hljs-type">char</span> *name)</span></span>;<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">setage</span><span class="hljs-params">(<span class="hljs-type">int</span> age)</span></span>;<br>    <span class="hljs-function"><span class="hljs-type">char</span> *<span class="hljs-title">getname</span><span class="hljs-params">()</span></span>;<br>    <span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">getage</span><span class="hljs-params">()</span></span>;<br><span class="hljs-keyword">private</span>:<br>    <span class="hljs-type">char</span> *m_name;<br>    <span class="hljs-type">int</span> m_age;<br>&#125;;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">People::setname</span><span class="hljs-params">(<span class="hljs-type">char</span> *name)</span></span>&#123; m_name = name; &#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">People::setage</span><span class="hljs-params">(<span class="hljs-type">int</span> age)</span></span>&#123; m_age = age; &#125;<br><span class="hljs-function"><span class="hljs-type">char</span>* <span class="hljs-title">People::getname</span><span class="hljs-params">()</span></span>&#123; <span class="hljs-keyword">return</span> m_name; &#125;<br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">People::getage</span><span class="hljs-params">()</span></span>&#123; <span class="hljs-keyword">return</span> m_age;&#125;<br><br><span class="hljs-comment">//派生类 Student</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">Student</span>: <span class="hljs-keyword">public</span> People&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">setscore</span><span class="hljs-params">(<span class="hljs-type">float</span> score)</span></span>;<br>    <span class="hljs-function"><span class="hljs-type">float</span> <span class="hljs-title">getscore</span><span class="hljs-params">()</span></span>;<br><span class="hljs-keyword">private</span>:<br>    <span class="hljs-type">float</span> m_score;<br>&#125;;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Student::setscore</span><span class="hljs-params">(<span class="hljs-type">float</span> score)</span></span>&#123; m_score = score; &#125;<br><span class="hljs-function"><span class="hljs-type">float</span> <span class="hljs-title">Student::getscore</span><span class="hljs-params">()</span></span>&#123; <span class="hljs-keyword">return</span> m_score; &#125;<br><br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span>&#123;<br>    Student stu;<br>    stu.<span class="hljs-built_in">setname</span>(<span class="hljs-string">&quot;小明&quot;</span>);<br>    stu.<span class="hljs-built_in">setage</span>(<span class="hljs-number">16</span>);<br>    stu.<span class="hljs-built_in">setscore</span>(<span class="hljs-number">95.5f</span>);<br>    cout&lt;&lt;stu.<span class="hljs-built_in">getname</span>()&lt;&lt;<span class="hljs-string">&quot;的年龄是 &quot;</span>&lt;&lt;stu.<span class="hljs-built_in">getage</span>()&lt;&lt;<span class="hljs-string">&quot;，成绩是 &quot;</span>&lt;&lt;stu.<span class="hljs-built_in">getscore</span>()&lt;&lt;endl;<br><br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<figure class="highlight"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs"><br></code></pre></td></tr></table></figure>
+<p>多继承即一个派生类可以有两个或多个基类，多继承容易让代码逻辑复杂，思路混乱，一直备受争议，中小型项目中较少使用。面对菱形继承，我们可以采用虚继承的方式，加上关键字virtual。</p>
+<p><img src="/img/posts/2022-2-22-C-学习以及文件夹过滤/image.webp" alt=""></p>
+<p><strong>C++的多态</strong></p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;iostream&gt;</span></span><br><span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> std;<br><br><span class="hljs-comment">//基类People</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">People</span>&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-built_in">People</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age);<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">display</span><span class="hljs-params">()</span></span>;<br><span class="hljs-keyword">protected</span>:<br>    <span class="hljs-type">char</span> *m_name;<br>    <span class="hljs-type">int</span> m_age;<br>&#125;;<br>People::<span class="hljs-built_in">People</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age): <span class="hljs-built_in">m_name</span>(name), <span class="hljs-built_in">m_age</span>(age)&#123;&#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">People::display</span><span class="hljs-params">()</span></span>&#123;<br>    cout&lt;&lt;m_name&lt;&lt;<span class="hljs-string">&quot;今年&quot;</span>&lt;&lt;m_age&lt;&lt;<span class="hljs-string">&quot;岁了，是个无业游民。&quot;</span>&lt;&lt;endl;<br>&#125;<br><br><span class="hljs-comment">//派生类Teacher</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">Teacher</span>: <span class="hljs-keyword">public</span> People&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-built_in">Teacher</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age, <span class="hljs-type">int</span> salary);<br>    <span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">display</span><span class="hljs-params">()</span></span>;<br><span class="hljs-keyword">private</span>:<br>    <span class="hljs-type">int</span> m_salary;<br>&#125;;<br>Teacher::<span class="hljs-built_in">Teacher</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age, <span class="hljs-type">int</span> salary): <span class="hljs-built_in">People</span>(name, age), <span class="hljs-built_in">m_salary</span>(salary)&#123;&#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Teacher::display</span><span class="hljs-params">()</span></span>&#123;<br>    cout&lt;&lt;m_name&lt;&lt;<span class="hljs-string">&quot;今年&quot;</span>&lt;&lt;m_age&lt;&lt;<span class="hljs-string">&quot;岁了，是一名教师，每月有&quot;</span>&lt;&lt;m_salary&lt;&lt;<span class="hljs-string">&quot;元的收入。&quot;</span>&lt;&lt;endl;<br>&#125;<br><br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span>&#123;<br>    People *p = <span class="hljs-keyword">new</span> <span class="hljs-built_in">People</span>(<span class="hljs-string">&quot;王志刚&quot;</span>, <span class="hljs-number">23</span>);<br>    p -&gt; <span class="hljs-built_in">display</span>();<br><br>    p = <span class="hljs-keyword">new</span> <span class="hljs-built_in">Teacher</span>(<span class="hljs-string">&quot;赵宏佳&quot;</span>, <span class="hljs-number">45</span>, <span class="hljs-number">8200</span>);<br>    p -&gt; <span class="hljs-built_in">display</span>();<br><br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>运行结果：</p>
+<p>王志刚今年23岁了，是个无业游民。</p>
+<p>赵宏佳今年45岁了，是个无业游民。</p>
+<p>我们直观上认为，如果指针指向了派生类对象，那么久应该使用派生类的成员变量和成员函数，这符合人们的思维习惯。但是本例告诉我们，当基类指针p指向派生类Teacher的对象时，虽然使用了Teacher的成员变量，但是却没有使用它的成员函数，导致输出的结果不伦不类，不符合我们的预期。为了消除这种尴尬，让基类指针能够访问派生类的成员变量，C++增加了虚函数，只需要在函数声明前增加virtual关键字。换句话说，基类指针可以按照基类的方式来做事，也可以按照派生类的方式来做事，它有多种形态，或者说有多种表现方式，我们称这种现象为多态（polymorphism）。</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;iostream&gt;</span></span><br><span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> std;<br><br><span class="hljs-comment">//基类People</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">People</span>&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-built_in">People</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age);<br>    <span class="hljs-function"><span class="hljs-keyword">virtual</span> <span class="hljs-type">void</span> <span class="hljs-title">display</span><span class="hljs-params">()</span></span>;  <span class="hljs-comment">//声明为虚函数</span><br><span class="hljs-keyword">protected</span>:<br>    <span class="hljs-type">char</span> *m_name;<br>    <span class="hljs-type">int</span> m_age;<br>&#125;;<br>People::<span class="hljs-built_in">People</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age): <span class="hljs-built_in">m_name</span>(name), <span class="hljs-built_in">m_age</span>(age)&#123;&#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">People::display</span><span class="hljs-params">()</span></span>&#123;<br>    cout&lt;&lt;m_name&lt;&lt;<span class="hljs-string">&quot;今年&quot;</span>&lt;&lt;m_age&lt;&lt;<span class="hljs-string">&quot;岁了，是个无业游民。&quot;</span>&lt;&lt;endl;<br>&#125;<br><br><span class="hljs-comment">//派生类Teacher</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">Teacher</span>: <span class="hljs-keyword">public</span> People&#123;<br><span class="hljs-keyword">public</span>:<br>    <span class="hljs-built_in">Teacher</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age, <span class="hljs-type">int</span> salary);<br>    <span class="hljs-function"><span class="hljs-keyword">virtual</span> <span class="hljs-type">void</span> <span class="hljs-title">display</span><span class="hljs-params">()</span></span>;  <span class="hljs-comment">//声明为虚函数</span><br><span class="hljs-keyword">private</span>:<br>    <span class="hljs-type">int</span> m_salary;<br>&#125;;<br>Teacher::<span class="hljs-built_in">Teacher</span>(<span class="hljs-type">char</span> *name, <span class="hljs-type">int</span> age, <span class="hljs-type">int</span> salary): <span class="hljs-built_in">People</span>(name, age), <span class="hljs-built_in">m_salary</span>(salary)&#123;&#125;<br><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">Teacher::display</span><span class="hljs-params">()</span></span>&#123;<br>    cout&lt;&lt;m_name&lt;&lt;<span class="hljs-string">&quot;今年&quot;</span>&lt;&lt;m_age&lt;&lt;<span class="hljs-string">&quot;岁了，是一名教师，每月有&quot;</span>&lt;&lt;m_salary&lt;&lt;<span class="hljs-string">&quot;元的收入。&quot;</span>&lt;&lt;endl;<br>&#125;<br><br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span>&#123;<br>    People *p = <span class="hljs-keyword">new</span> <span class="hljs-built_in">People</span>(<span class="hljs-string">&quot;王志刚&quot;</span>, <span class="hljs-number">23</span>);<br>    p -&gt; <span class="hljs-built_in">display</span>();<br><br>    p = <span class="hljs-keyword">new</span> <span class="hljs-built_in">Teacher</span>(<span class="hljs-string">&quot;赵宏佳&quot;</span>, <span class="hljs-number">45</span>, <span class="hljs-number">8200</span>);<br>    p -&gt; <span class="hljs-built_in">display</span>();<br><br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>运行结果：<br>王志刚今年23岁了，是个无业游民。<br>赵宏佳今年45岁了，是一名教师，每月有8200元的收入。</p>
+<p><strong>文件夹过滤</strong></p>
+<p>使用beyond compare 过滤除.c 和.h的文件，百度没找到，我自己摸索的。</p>
+<p>步骤1 打开beyond compare 选择sync BaseFolders</p>
+<p><img src="/img/posts/2022-2-22-C-学习以及文件夹过滤/image-1.webp" alt=""></p>
+<p>步骤2 选择源文件夹和目标文件夹</p>
+<p><img src="/img/posts/2022-2-22-C-学习以及文件夹过滤/image-2.webp" alt=""></p>
+<p>步骤3 选择过滤方案只保留.c和.h文件</p>
+<p><img src="/img/posts/2022-2-22-C-学习以及文件夹过滤/image-3.webp" alt=""></p>
+<p>步骤4 开始同步</p>
+<p><img src="/img/posts/2022-2-22-C-学习以及文件夹过滤/image-4.webp" alt=""></p>
+<p>步骤5 查看源文件夹和目标文件夹属性，可以看到子文件夹数目相同，文件数大大减少</p>
+<p><img src="/img/posts/2022-2-22-C-学习以及文件夹过滤/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2022-2-22-C-学习以及文件夹过滤/image-6.webp" alt=""></p>
+<p>这里记录一个Excel的问题，格式刷是一个好东西。</p>
+<p>有一个单元格在有输入数据的时候，背景是白色的，删除单元格中的数据后背景变成了橙色。修改单元格填充颜色也没有用。这个时候，我唯一能想到的办法是格式刷。用空白单元格的格式覆盖这个有问题的单元格的格式。</p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/2022-2-21-%E5%85%AB%E8%82%A1%E6%96%87%E4%B8%AD%E7%9A%84%E5%A5%87%E6%96%87.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">八股文中的奇文</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/2022-2-25-%E8%AE%BA%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%88%E8%BF%9B%E6%80%A7.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">论社会主义先进性</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

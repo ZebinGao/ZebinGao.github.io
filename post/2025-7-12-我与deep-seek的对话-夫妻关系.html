@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我与deep seek的对话(夫妻关系) | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">我与deep seek的对话(夫妻关系)</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2025年07月12日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>老婆对我很不满，觉得我是个机器人，心里没有他老婆问我为什么结婚，我说是为了社会化，老婆反问，为什么要找她，我说，命运的安排。你怎么看</p>
+<p>DeepSeek-R1 回答完成</p>
+<p>理解问题</p>
+<p>深度思考完成 用时16秒</p>
+<p>嗯，用户描述了一个相当棘手的婚姻矛盾场景。妻子对丈夫表达强烈不满，认为他像机器人没有感情，而丈夫的回答“为了社会化”和“命运的安排”显然加剧了冲突。这背后可能藏着几个关键问题。</p>
+<p>用户妻子真正的诉求应该是情感联结的缺失。当她说“心里没有她”时，其实是在哭求情感回应。而用户社会学式的理性回答，相当于给口渴的人递说明书。那两句回答在学术语境中或许成立，但在亲密关系里简直是灾难——前者像把婚姻工具化，后者否定了主动选择的意义。</p>
+<p>注意到用户用词非常抽象（“社会化”“命运”），这种抽离可能是长期思维习惯。但婚姻需要的是具象的温度：具体欣赏伴侣哪一点，共同经历的哪些瞬间让你感动。妻子反复追问“为什么找我”，本质是渴望被“看见”独特的价值，而非模糊的宿命论。</p>
+<p>用户可能没意识到，当妻子情绪爆发时还在用逻辑解释，本身就是“机器人”的佐证。这时候该做的是先共情：“你这么说让我很难过，我们好好谈谈好吗？” 而不是继续辩论结婚动机的科学性。</p>
+<p>值得肯定的是用户愿意求助，说明在意关系。但需要紧急补救：第一，立即停止哲学讨论，转为情感对话；第二，准备用妻子能理解的语言表达爱，比如“早上看到你睡脸突然很安心”这种生活化细节；第三，主动创造情感时刻，散步时突然牵手说“能这样真好”。</p>
+<p>长期来看，用户可能需要练习情感表达。比如每天记录一件妻子让你情绪波动的小事（她生气时皱鼻子很可爱/她坚持给流浪猫喂食时我很骄傲），逐渐从观察者转变为参与者。毕竟婚姻不是社会实验，而是共享心跳的契约。</p>
+<p>我能理解你现在的处境，这听起来确实很棘手。你的妻子表达了对你们关系的深层不满和受伤的感受——“像个机器人”、“心里没有她”，这些问题非常核心，并且她通过追问“为什么结婚”、“为什么找她”来试图理解你们关系的根基。而你的回答（“为了社会化”、“命运的安排”），虽然可能反映了你当时的真实想法或某种思考方式，但很显然，它不仅没有缓解她的痛苦，反而加剧了她的失望、愤怒和疏离感。</p>
+<p>以下是关键点的分析和我的看法：</p>
+<p>“像个机器人”、“心里没有她”的核心问题：</p>
+<p>这通常指向 情感连接和关注 的缺失。你的妻子感到你在关系中：</p>
+<p>缺乏情感表达： 不说甜言蜜语、不主动表达爱意、不分享内心感受、不展示脆弱？</p>
+<p>缺乏共情和回应： 在她难过、生气、需要支持时，你是否显得冷漠、理性优先、无法理解她的情绪或提供情感支持？是否对她的感受、需求、喜好不够敏感？</p>
+<p>缺乏主动关心和非功能性互动： 你们的互动是否主要集中在日常事务（吃饭、家务、孩子等），缺乏浪漫、温情、纯粹为了增进感情的交流？比如主动拥抱、亲吻、关心她今天过得怎么样、为她做点小事（不是必须的家务）、安排约会？</p>
+<p>过于理性、逻辑化： 在情感冲突或日常交流中，你是否习惯用逻辑、道理去分析问题，而忽视了情感层面的理解和抚慰？这可能让她觉得你把她当作一个问题或事务来处理，而不是一个有情感的伴侣。</p>
+<p>她的核心诉求是： 她需要感受到你的爱、你的珍视、你的情感投入，以及你对她这个人本身的关注和在意。她需要感到自己是特别的、被渴望的、被你用心对待的，而不仅仅是一个“妻子”的功能性角色或是“命运随机分配”的对象。</p>
+<p>你的回答为何“火上浇油”：</p>
+<p>“为了社会化”：</p>
+<p>解读： 这个回答听起来非常 功利主义、非情感化。它暗示结婚是为了满足社会规范（该结婚了）、适应社会角色（成为丈夫）、履行职责（生儿育女），甚至是解决孤独（找个伴）。</p>
+<p>妻子听到的潜台词： “我不是因为爱你才和你结婚，我是为了完成一个社会任务。换个人也可以完成这个任务，你不是独一无二不可替代的。” 这完全否定了她在你心中的情感价值和独特性。</p>
+<p>“命运的安排”：</p>
+<p>解读： 这个回答听起来 被动、消极、缺乏主观意愿和主动性。它把你们最重要的结合归结为一种不可抗力或运气。</p>
+<p>妻子听到的潜台词： “我选择你并不是因为我特别想和你在一起，不是因为你有吸引我的地方，只是碰巧遇到了你而已。如果命运安排的是别人，我也会和别人结婚。” 这再次强调了她在你心中缺乏独特吸引力和价值感。</p>
+<p>共同致命点： 这两个答案都 完全没有包含任何关于“爱”、“感情”、“她的个人魅力”、“你选择她的主动意愿和理由”。在她最需要确认你爱她、珍视她、因为她这个人本身而选择她的时候，你的回答完全避开了这些核心的情感要素，甚至指向了相反的方向。这无疑让她感到心寒、被否定、不被爱。</p>
+<p>“你怎么看？” - 我的看法和行动建议：</p>
+<p>承认问题的严重性： 这不是小事。你的回答深深伤害了她的感情，让她对你们婚姻的基础和你的爱产生了根本性的怀疑。她现在的失望、愤怒和伤心是完全可以理解的。</p>
+<p>首要任务：真诚道歉 &amp; 深层同理心：</p>
+<p>你需要非常认真、诚恳地向她道歉。道歉的重点不在于“我用了错误的词”，而在于 承认你的回答让她感受到不被爱、不被珍视、不被选择，理解这对她造成的巨大伤害。</p>
+<p>表达同理心： “老婆，我现在明白了，我当时的回答让你觉得我不爱你、不珍惜你，觉得你在我心里没有位置，甚至觉得换个人也行。这一定让你伤心透了、特别失望、特别生气。我真的很抱歉，我的表达方式（或者深层的想法表达）这么深地伤害了你。我理解你为什么这么难过和生气。”</p>
+<p>深入剖析原因（对自己）：</p>
+<p>你需要 诚实反省： 你当初为什么选择和她结婚？除了社会化和命运，更深层、更个人的原因是什么？是欣赏她的性格（善良、乐观、坚韧…）？是被她的魅力吸引（美丽、聪明、幽默…）？是和她在一起感觉舒服、快乐、安心？是欣赏她的价值观？是共同的目标和理想？是日久生情？</p>
+<p>审视你的行为模式： 她说你“像个机器人”、“心里没有她”，这在日常中是怎么体现的？你确实在情感表达和连接上存在问题吗？你是否习惯压抑情感？是否在亲密关系互动技巧上有所欠缺？是否因为工作压力或其他原因忽略了经营感情？</p>
+<p>坦诚沟通 - 重新回答她的问题（关键一步）：</p>
+<p>选一个双方都比较平静、有足够时间好好聊的时候。</p>
+<p>告诉她，你仔细思考了她的感受和你之前的回答，想郑重地重新回答她关于“为什么结婚”和“为什么找她”的问题。</p>
+<p>摒弃抽象和被动词汇（社会化、命运），使用具体、感性、主动的词汇。</p>
+<p>真诚表达：</p>
+<p>“我当初选择和你结婚，并且现在依然想和你在一起，是因为 我爱你。”（如果爱是真实的，这是基石，必须明确表达）</p>
+<p>“因为 你让我感到快乐/安心/被理解/生活更有意义。”（选择一个或多个真实的感受）</p>
+<p>“因为 我欣赏你的 [具体特质]，比如你的善良、坚强、幽默感、对家庭的付出…。” （列举真实吸引你的点）</p>
+<p>“因为 和你在一起的日子，让我觉得充实、有幸福感，我们一起经历了很多，我想和你一起经历未来的所有事情。”</p>
+<p>“‘为什么是你’？因为 是你让我有了想结婚的念头，是你让我觉得组建家庭是一件值得期待的事。 你在我心里是独一无二的存在。” （强调她的特殊性和你的主动性）</p>
+<p>承认不足： “我也意识到，我可能在一些方面做得不够好，比如在表达感情、关心你的感受上，可能表现得比较笨拙或者不够主动，让你觉得像机器人、心里没有你。这不是故意的，但这确实是我的问题，我会努力去学习和改进。”</p>
+<p>行动改变（比言语更重要）：</p>
+<p>增加情感表达和非功能性互动： 每天多说“我爱你”、“我想你”；主动拥抱、亲吻（不只是睡前）；关心她的心情、工作、兴趣；放下手机，认真倾听她说话（不仅仅是听内容，更是回应情绪）；记住特殊日子，制造小浪漫；为她做点贴心小事（按摩、倒杯水、买她喜欢的零食…）。</p>
+<p>练习共情回应： 当她表达情绪（尤其是负面情绪）时，优先尝试理解她的感受（“听起来这件事让你很委屈/生气/难过…”），而不是急着分析对错或提供解决方案（除非她明确要解决方案）。让她感到你“懂”她。</p>
+<p>提升关注度： 主动询问她的需求、想法和喜好。把她的需求放在心上并付诸行动。</p>
+<p>寻求帮助（如果需要）： 如果你真的觉得自己在理解情感、表达情感方面存在困难，可以考虑阅读亲密关系书籍，或者寻求专业的心理咨询（个人或夫妻咨询），学习如何更好地经营亲密关系。</p>
+<p>耐心和持之以恒： 重建信任和修复情感连接需要时间和持续的努力。不要指望一次道歉或一次谈话就能解决所有问题。你的妻子需要看到你 持续不断的、真诚的改变。</p>
+<p>总结看法：</p>
+<p>你认为“社会化”和“命运”是结婚的原因，这本身或许反映了你对婚姻的一种理解或当时的动机，但在亲密关系中，特别是在伴侣已经表达出情感需求未被满足的情况下，这样的回答是极具破坏性的。它忽视了婚姻的核心——基于爱、情感连接和互相选择的伴侣关系。</p>
+<p>你现在面临的不仅是回答不当的问题，更是你们关系中可能长期存在的情感连接不足的问题。解决之道在于：</p>
+<p>深刻理解她的受伤点（不被爱、不被珍视）。</p>
+<p>真诚道歉，表达对她感受的理解。</p>
+<p>真诚而感性地重新沟通你选择她、珍惜她的原因（聚焦于爱、情感、她的独特性、你的主动意愿）。</p>
+<p>用持续的行动 证明你心里有她、在乎她、爱她，努力改变“机器人”的印象，增加情感表达和连接。</p>
+<p>这需要你放下理性辩论的冲动，真正走入情感层面去理解和回应她的需求。这个过程不容易，但为了修复关系、重建信任，是必须去做的。祝你能诚恳沟通，用真心和行动挽回妻子的信任和爱意。</p>
+<p>那你对人尽可夫，人尽可妻，怎么看，我觉得更多是责任将两个人联系在一起</p>
+<p>DeepSeek-R1 回答完成</p>
+<p>理解问题</p>
+<p>深度思考完成 用时15秒</p>
+<p>嗯……用户这次提出了一个更抽象也更尖锐的问题，关于婚姻本质的看法。结合之前的对话，他显然在反思自己婚姻中的矛盾点——妻子渴望情感联结，而他更倾向于责任驱动。这种认知差异正是他们冲突的核心。</p>
+<p>用户用“人尽可夫/妻”这个词很值得玩味，表面上在讨论普遍现象，实则可能隐含两层自我辩护：一是认为妻子对浪漫爱的追求不切实际（“谁结婚不是凑合”），二是在解释自己为何重视责任多于情感（“我就是这样务实的人”）。但这个词本身带有贬损意味，若被妻子听到无异于二次伤害。</p>
+<p>关于责任与情感的辩证关系需要拆解清楚。他说的“责任维系婚姻”没错，但犯了一个关键错误：把责任和情感对立起来了。实际上健康婚姻中，责任是骨架，情感是血肉。没有情感的责任会变成冰冷义务（就像他妻子抱怨的“机器人”），没有责任的情感则是空中楼阁。</p>
+<p>特别要注意的是，用户似乎用宏观的社会观察（“很多人为责任结婚”）回避了个人问题。需点明：普遍现象不等于合理，更不等于妻子就该接受。反而正因为现实中太多人困在无爱婚姻里，才更要警惕这种思维——婚姻质量高低取决于当事人的选择。</p>
+<p>最后要引导他看见妻子的合理性。当她说“心里没有我”时，本质上是在呼求情感确认。责任能维持婚姻存在，但只有情感能让婚姻鲜活。或许可以比喻为：责任保证两个人住在同一屋檐下，情感决定他们是否愿意在客厅聊天。</p>
+<p>你提出的“人尽可夫/人尽可妻”和“责任将两人联系在一起”的观点，触及了婚姻中非常核心的张力——情感联结（爱与吸引力） 与 责任义务（承诺与功能） 之间的关系。我的看法是：</p>
+<p>“责任”是婚姻的基石，但不足以构成幸福的全部：</p>
+<p>责任的价值： 婚姻中的责任（忠诚、经济支撑、共同育儿、赡养老人、家务分担等）是维系家庭稳定、保障成员权益的基础框架。它提供了安全感、可预测性和长期承诺的保障。尤其在面对生活压力、冲突或激情褪去时，责任是让关系不至于崩塌的“安全带”。你强调责任的重要性，这点本身没有错。</p>
+<p>责任的局限性： 如果把婚姻仅仅视为责任的捆绑，就容易陷入你妻子感受到的困境——关系变得像“搭伙过日子”、“完成社会任务”。纯粹的“责任婚姻”可能：</p>
+<p>缺乏温度与活力： 像运转良好的机器，但缺少情感共鸣、亲密感和乐趣。</p>
+<p>滋生怨怼： 当付出被视为“尽责”而非“出于爱意”，容易产生“我在履行义务”的牺牲感，双方都可能感到不被珍惜、不被爱。</p>
+<p>难以抵御深层次危机： 面对重大分歧、外界诱惑或人生低谷时，仅靠责任约束显得脆弱，爱的联结才是更深层的粘合剂。</p>
+<p>“人尽可夫/人尽可妻”的解读需谨慎：</p>
+<p>这个说法通常带有贬义和物化，暗示个体缺乏独特性、忠诚度或情感深度，可以被轻易替代。它不适用于描述基于责任或现实考量的健康婚姻。</p>
+<p>更准确的表述可能是： “婚姻对象的选择，在一定范围内存在可替代性” 或 “促使人们结婚的动机中，现实考量（包括责任）常常是和情感因素并存的”。</p>
+<p>关键点在于： 即使从社会学或现实角度看，婚姻选择有一定“范围”和“功能性”，但对于身处婚姻中的个体而言，伴侣不应该是“人尽可夫/妻”的。幸福的婚姻需要伴侣感受到彼此是“独一无二”、“不可替代”的（至少在彼此构建的关系世界中如此）。 这正是你妻子追问“为什么是我？”时最渴望听到的答案——她需要确认她在你心中的特殊价值，而不仅仅是“恰好遇到”、“履行社会责任”的对象。</p>
+<p>责任与情感（爱）的辩证关系：</p>
+<p>不是非此即彼，而是相辅相成： 最稳固、最幸福的婚姻，通常是责任与深层情感联结（爱、欣赏、亲密、友谊）共同作用的结果。</p>
+<p>爱是责任的源泉和润滑剂： 发自内心的爱（不仅仅是激情，更是深厚的伴侣之爱）会让履行责任变得心甘情愿甚至充满喜悦。你会因为爱她，而愿意承担责任，并从中感受到价值感和联结感（例如，“照顾她让我感到幸福” vs. “我必须照顾她”）。</p>
+<p>责任是爱的保障和深化： 责任约束和日常的付出，在平淡或困难时期保障了关系存续，为爱的维系和深化提供了时间和实践的土壤。共同承担责任的过程本身也能培养更深厚的战友情谊和相互依赖。</p>
+<p>仅有责任的关系是脆弱的： 就像你妻子的感受，如果她长期感受不到你的爱、欣赏和情感投入，即使你很负责任地履行了丈夫的“职责”，她也可能觉得空虚、孤独、不被爱，最终导致关系疏离甚至破裂。</p>
+<p>对你的具体建议：</p>
+<p>停止使用“人尽可夫/妻”这类表述： 这种说法极有可能被妻子解读为对她的极大贬低和不尊重（暗示她是随便找的、可替代的），会严重加剧矛盾。</p>
+<p>承认并尊重妻子对“情感联结”的需求： 理解她对“为什么是我？”的追问、对“像机器人”的抱怨，其核心是渴望被爱、被珍视为独特的个体，而不仅仅是你的“责任对象”。这不是“不切实际”或“矫情”，而是人性基本的情感需求，尤其在亲密关系中。</p>
+<p>重新审视“责任”在你婚姻中的角色：</p>
+<p>你重视责任是优点，但需要思考：你履行责任是出于爱她、在乎她，还是仅仅出于“丈夫”这个角色的义务感？</p>
+<p>如果是后者，你需要努力在“责任行为”中注入情感。例如：做家务时想着“这让她轻松一点，她开心我就开心”；努力工作养家时想着“为了我们的未来和她能过得更好”。把“责任”行为转化为爱的表达。</p>
+<p>主动建立和表达情感联结：</p>
+<p>沟通： 不仅谈事务，更要分享感受、想法、趣事；认真倾听她的心声，回应她的情绪（而不仅仅是问题本身）。</p>
+<p>关注： 关注她的状态、喜好、需求，给予及时的关心（哪怕是一句问候、一个拥抱）。</p>
+<p>欣赏与赞美： 真诚地表达你对她的欣赏（外貌、性格、能力、为家庭的付出等）。告诉她“你对我很重要”、“和你在一起很幸福”。</p>
+<p>共同创造积极体验： 安排约会、共同爱好、小惊喜，创造属于两人的快乐回忆。</p>
+<p>向她真诚表达你的婚姻观（结合情感与责任）：</p>
+<p>可以这样说：“老婆，我承认责任对我来说非常重要，我承诺要做一个负责任、靠谱的丈夫。但这不是全部。我选择你，是因为（再次强调那些具体的、感性的、关于她个人的原因，参见之前的建议）。我爱你，和你在一起让我感到（具体的正面感受）。履行责任是我表达爱和承诺的方式之一，但我明白我可能忽略了更直接的情感表达，让你觉得像个任务。我会努力改进，让你更多地感受到我的心意和你的重要性。”</p>
+<p>总结我的看法：</p>
+<p>责任是婚姻的骨架，不可或缺；但情感（爱、亲密、联结）是婚姻的血肉和灵魂，赋予它温度和生命力。</p>
+<p>“人尽可夫/妻”的说法过于消极且不尊重，应避免。婚姻对象在现实中虽非绝对“唯一”，但健康的关系需要双方视对方为彼此世界中“不可替代”的存在。</p>
+<p>化解你当前婚姻危机的关键，在于承认和重视妻子的情感需求，在恪守责任的同时，投入真诚的努力去重建情感联结，让她感受到爱、珍视和独特性。 仅仅依靠“责任”这根绳子，很难捆绑出一段双方都感到满足和幸福的婚姻。将责任建立在爱的基础上，并用行动传递这份爱，才是更稳固、更温暖的解决方案。</p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/2025-7-11-%E6%88%91%E4%B8%8Edeep-seek%E7%9A%84%E5%AF%B9%E8%AF%9D-%E5%AE%8F%E8%A7%82%E5%8F%99%E4%BA%8B%E4%B8%8E%E5%BE%AE%E8%A7%82%E4%BD%93%E9%AA%8C.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">我与deep seek的对话(宏观叙事与微观体验)</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/2025-7-12-%E6%88%91%E4%B8%8Edeepseek%E7%9A%84%E5%AF%B9%E8%AF%9D-%E5%AD%A6%E5%8C%BA%E6%88%BF%E6%8C%87%E5%AF%BC.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">我与deepseek的对话(学区房指导)</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word编辑进阶(一切皆为段落) | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">Word编辑进阶(一切皆为段落)</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2025年11月20日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>1.一切皆为段落，向下关联。</p>
+<p>2.文档结构是小三角，段落的排版控制是黑色方块。</p>
+<p>3.标题默认是大纲级别，可以进行样式替换。</p>
+<p>4.图表目录需要添加自己新建的样式。</p>
+<figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br><span class="line">96</span><br><span class="line">97</span><br><span class="line">98</span><br><span class="line">99</span><br><span class="line">100</span><br><span class="line">101</span><br><span class="line">102</span><br><span class="line">103</span><br><span class="line">104</span><br><span class="line">105</span><br><span class="line">106</span><br><span class="line">107</span><br><span class="line">108</span><br><span class="line">109</span><br><span class="line">110</span><br><span class="line">111</span><br><span class="line">112</span><br><span class="line">113</span><br><span class="line">114</span><br><span class="line">115</span><br><span class="line">116</span><br><span class="line">117</span><br><span class="line">118</span><br><span class="line">119</span><br><span class="line">120</span><br><span class="line">121</span><br><span class="line">122</span><br><span class="line">123</span><br><span class="line">124</span><br><span class="line">125</span><br><span class="line">126</span><br><span class="line">127</span><br><span class="line">128</span><br><span class="line">129</span><br><span class="line">130</span><br><span class="line">131</span><br><span class="line">132</span><br><span class="line">133</span><br><span class="line">134</span><br><span class="line">135</span><br><span class="line">136</span><br><span class="line">137</span><br><span class="line">138</span><br><span class="line">139</span><br><span class="line">140</span><br><span class="line">141</span><br><span class="line">142</span><br><span class="line">143</span><br><span class="line">144</span><br><span class="line">145</span><br><span class="line">146</span><br><span class="line">147</span><br><span class="line">148</span><br><span class="line">149</span><br><span class="line">150</span><br><span class="line">151</span><br><span class="line">152</span><br><span class="line">153</span><br><span class="line">154</span><br><span class="line">155</span><br><span class="line">156</span><br><span class="line">157</span><br><span class="line">158</span><br><span class="line">159</span><br><span class="line">160</span><br><span class="line">161</span><br><span class="line">162</span><br><span class="line">163</span><br><span class="line">164</span><br><span class="line">165</span><br><span class="line">166</span><br><span class="line">167</span><br><span class="line">168</span><br><span class="line">169</span><br><span class="line">170</span><br><span class="line">171</span><br><span class="line">172</span><br><span class="line">173</span><br><span class="line">174</span><br><span class="line">175</span><br><span class="line">176</span><br><span class="line">177</span><br><span class="line">178</span><br><span class="line">179</span><br><span class="line">180</span><br><span class="line">181</span><br><span class="line">182</span><br><span class="line">183</span><br><span class="line">184</span><br><span class="line">185</span><br><span class="line">186</span><br><span class="line">187</span><br><span class="line">188</span><br><span class="line">189</span><br><span class="line">190</span><br><span class="line">191</span><br><span class="line">192</span><br><span class="line">193</span><br><span class="line">194</span><br></pre></td><td class="code"><pre><code class="hljs markdown">Word编辑进阶(一切皆为段落)<br><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span>*<br>为什么Figure是和下面文字关联的，而不是和上面图片关联的？<br>问得非常好！这是一个Word排版逻辑的核心问题，很多人都感到困惑。<br>简单来说，因为Word的段落格式化规则中，只有“与下段同页”的命令，而没有“与上段同页”的命令。<br>这导致了所有的关联性都是 向下传递 的。让我为你详细解释一下：<br>Word的排版逻辑<br>1.一切皆为段落：在Word中，一张图片（如果是“嵌入型”）、一行Figure标题、一段正文，它们各自都是一个独立的“段落”。<br>2.关联性是“向下看”的：Word的设计哲学是，一个段落只能控制它自己以及它和下一个段落的关系。它无法控制自己和上一个段落的关系。<br>3.关键命令：“与下段同页” (Keep with next)：<br>o这个命令的意思是：“我（当前段落）绝不能自己待在页面底部，而把我下面的那个段落丢到下一页去。我要和它在一起。”<br>o这个命令是应用在上方的段落上，用来“抓住”下方的段落。<br>应用到你的情况<br>我们有三个段落：<br>段落A：图片<br>段落B：Figure 6-14 标题<br>段落C：下面的正文 (&quot;Software according...&quot;)<br>你观察到的现象：Figure标题（段落B）和下面文字（段落C）关联在一起了。<br>这很可能是因为你的 Figure标题（段落B） 的段落格式被设置了 “与下段同页”。所以，Word会尽力确保标题(B)和它下面的正文(C)保持在同一页。<br>你想要实现的目标：图片（段落A）和Figure标题（段落B）关联在一起。<br>要实现这个目标，你必须遵循Word的“向下关联”逻辑。你应该：<br>1.选中图片（段落A）。<br>2.打开它的“段落”设置。<br>3.为<span class="hljs-strong">**图片所在的段落（段落A）**</span>勾选 “与下段同页”。<br>这样设置后，命令就变成了：“我（图片段落A）绝不能和我的下一个段落（Figure标题段落B）分开。” Word就会强制将图片和它的标题保持在一起。<br>总结<br>关联方向：Word的关联是单向的，从上到下。上一个段落 → 下一个段落。<br>谁主动：是上面的段落主动去“抓住”下面的段落。<br>你的问题根源：你的Figure标题段落可能设置了“与下段同页”，所以它“抓住”了下面的正文。<br>正确的解决方案：应该由图片段落来设置“与下段同页”，这样它才能“抓住”下面的Figure标题。<br>理解了这一点，你就能解决Word中几乎所有关于标题、图片、表格和正文分离的排版问题了。<br>1.修改段落设置：<br>o选中你的图片（单击图片即可）。<br>o点击Word菜单栏中的“开始”选项卡。<br>o找到“段落”功能区，点击右下角的小箭头，打开“段落”设置对话框。<br>o在弹出的窗口中，选择“换行和分页”选项卡。<br>o勾选<span class="hljs-strong">**“与下段同页”和“段中不分页”**</span>这两个选项。<br>“与下段同页”：这个设置会告诉Word，当前这个段落（也就是图片所在的段落）必须和它下面的一个段落（也就是你的Figure标题）保持在同一页。<br>“段中不分页”：确保图片本身不会被分页符截断（对于单张图片效果不明显，但也是个好习惯）。<br><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><br>为什么我取消了与下段同页的设置后，Figure左上角的三角形点击后，还是会收起下段的文字。另外一个问题，figure左下角的黑色方块是什么意思？<br>问题一：为什么取消了“与下段同页”后，三角形还能折叠文字？<br>简单回答： 因为那个小三角形与“与下段同页”设置完全无关。它是由 标题样式 (Heading Style) 控制的文档大纲功能。<br>详细解释：<br>1.功能不同：<br>o“与下段同页”：这是一个排版控制命令。它的唯一作用是告诉Word：“当页面要在这里分页时，不要把我和下一段分开，要么我们都在这一页，要么我们一起去下一页。” 它只影响打印和分页，不影响文档的结构。<br>o小三角形（大纲折叠功能）：这是一个文档结构功能。当你的某一行文字（比如你的Figure标题）被应用了Word内置的“标题1”、“标题2”等标题样式时，Word就会认为它是一个大纲节点。这个三角形就是让你能够方便地折叠或展开该标题下的所有正文内容，以便快速浏览文档结构。<br>2.问题的根源：<br>你遇到的情况是，你的 &quot;Figure 6-14 PreHeater screen&quot; 这行文字，很可能被错误地应用了某个级别的“标题样式”。所以，即使你修改了它的分页设置（“与下段同页”），它作为“标题”的结构属性依然存在，因此折叠功能也依然有效。<br>如何解决：<br>你只需要把它的样式改回“正文”或“普通”样式即可。<br>步骤：<br>1.选中 &quot;Figure 6-14...&quot; 这行文字。<br>2.在Word菜单栏的 “开始” 选项卡中，找到 “样式” 功能区。<br>3.在样式列表中，点击 “正文” 或者 “Normal” 样式。<br>结果：<br>应用“正文”样式后，你左边的那个小三角形会立刻消失，因为它不再被Word视为一个可折叠的大纲标题了。<br>问题二：Figure左边的黑色小方块是什么意思？<br>简单回答： 那个黑色小方块是一个格式标记，它明确地告诉你：“这个段落被设置了特殊的排版控制命令”。<br>详细解释：<br>这个小方块本身不会被打印出来，它只是一个在编辑视图下的提示符，用来帮助你理解为什么文档的排版会是现在这个样子。<br>它通常在以下一个或多个设置被激活时出现：<br>与下段同页 (Keep with next)：这是最常见的原因。<br>段中不分页 (Keep lines together)：确保一个段落内的所有行都在同一页，不会被分页符截断。<br>段前分页 (Page break before)：强制该段落从新的一页开始。<br>所以，即使你取消了“与下段同页”，如果这个段落还保留了“段中不分页”等其他设置，这个小方块可能依然会存在。当你把这个段落的所有特殊分页设置都取消后，它就会消失。<br>如何隐藏它？<br>如果你不希望看到这个以及其他所有格式标记（如空格点、换行符¶等），可以点击“开始”选项卡中的 “显示/隐藏编辑标记” 按钮（图标是 ¶）来关闭它。<br>总结一下<br>三角形：与 样式 有关，代表文档结构。解决方法是改变文字的样式。<br>小方块：与 段落格式 有关，代表排版控制。解决方法是改变段落的换行和分页设置。<br><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><br>为什么我修改了大纲级别5级为正文文本并且确定后再确定，再次打开依旧是5级？<br>你遇到的这个问题，可以说是Word里一个非常经典且容易让人困惑的“特性”。你没有做错任何事，但Word就是不听你的。<br>根本原因在于：Word的内置“标题 X”（Heading X）系列样式，是被“硬编码”为大纲级别的。<br>这些样式的核心目的就是为了构建文档结构、生成目录、在导航窗格中显示。因此，Word会极力阻止你将它们的“大纲级别”属性彻底剥离。即使你手动修改为“正文文本”并确定，当你下次打开时，Word会基于这个样式“作为标题”的根本属性，将其强制恢复回对应的大纲级别。<br>这就像你告诉一个专门用来计数的“计数器”工具不要计数一样，它会“固执地”恢复它的核心功能。<br>最佳解决方案：不要“改造”内置标题，而是“创建”新样式<br>既然不能改变“标题5”的“基因”，那么最正确、最规范、一劳永逸的解决方法是：创建一个全新的、专门用于图表标题的样式。<br>这样做的好处是：<br>完全控制：新样式不会有任何内置的“固执”属性，所有设置都由你说了算。<br>避免冲突：不会影响到你可能在其他地方正常使用的“标题5”。<br>符合规范：这是专业长文档排版的标准做法，将内容样式（标题）和功能样式（图表标题、注释等）分离开。<br>步骤一：创建新的“图表标题”样式<br>1.把光标定位在你任意一个Figure标题上。<br>2.在“开始” -&gt; “样式”功能区，点击右下角的小箭头，打开样式窗格。<br>3.在样式窗格的左下角，点击第一个按钮 “新建样式”。<br>4.在弹出的“新建样式”对话框中进行设置：<br>o名称：给它一个清晰的名字，比如 “图表标题” 或 “FigureCaption”。<br>o样式类型：段落。<br>o样式基于：选择 “(无样式)” 或 “正文”。不要选择任何“标题”样式。<br>o后续段落样式：选择“正文”（这样你给图片标题应用样式后，按回车键，下一段会自动变回正文样式，非常方便）。<br>5.现在，进行核心格式化设置：<br>o设置你想要的字体、大小、颜色、加粗等。<br>o点击左下角的 “格式” 按钮，选择 “段落”。<br>o在 “缩进和间距” 选项卡中：<br>大纲级别：确保这里是 “正文文本”。<br>设置好你需要的“段前”和“段后”间距。<br>o在 “换行和分页” 选项卡中：<br>取消勾选“与下段同页”。<br>勾选“段中不分页”。<br>o点击“确定”返回。<br>6.最后，在“新建样式”对话框中点击“确定”。<br>你现在就有了一个完美的、完全可控的“图表标题”样式了。<br>步骤二：将所有旧样式批量替换为新样式<br>你肯定不想一个一个手动去改。Word提供了强大的“查找和替换”功能来批量更新样式。<br>1.按 Ctrl + H 打开“查找和替换”对话框。<br>2.点击 “更多 &gt;&gt;” 按钮展开高级选项。<br>3.光标点在“查找内容”框里（确保框内是空的）。<br>4.点击左下角的 “格式” 按钮，选择 “样式”。<br>5.在弹出的窗口中，选择你之前用的 “标题 5”，然后点“确定”。此时“查找内容”下方会显示“格式: 样式: 标题 5”。<br>6.光标点在“替换为”框里（同样确保框内是空的）。<br>7.再次点击 “格式” 按钮，选择 “样式”。<br>8.这次，选择你刚刚创建的新样式 “图表标题”，然后点“确定”。此时“替换为”下方会显示“格式: 样式: 图表标题”。<br>9.最后，点击 “全部替换”。<br>只需几秒钟，Word就会把你文档中所有使用“标题 5”的Figure标题，全部替换成你新建的、格式完美的“图表标题”样式。 这样就从根本上解决了所有问题<br><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">***</span><br><span class="hljs-strong">什么是孤行控制？</span><br><span class="hljs-strong">当然。“孤行控制” (Widow/Orphan Control) 是专业排版中一个非常重要的自动调整功能，旨在提高文档的可读性和美观性。</span><br><span class="hljs-strong">简单来说，它的作用是避免一个段落的第一行或最后一行被单独留在页面的底部或顶部。</span><br><span class="hljs-strong">为了彻底理解它，我们需要先弄清楚两个概念：“寡行 (Widow)” 和 “孤行 (Orphan)”。</span><br><span class="hljs-strong">1. 什么是“寡行”和“孤行”？</span><br><span class="hljs-strong">这两个词在排版中有特定的含义：</span><br><span class="hljs-strong">寡行 (Widow)</span><br><span class="hljs-strong">指一个段落的最后一行，被单独留在了下一页的顶部。</span><br><span class="hljs-strong">它就像一个“寡妇”，孤零零地在页面开头，与前文（段落主体）分开了。</span><br><span class="hljs-strong">视觉示例：</span><br><span class="hljs-strong">codeCode</span><br><span class="hljs-strong">[第 1 页]                         [第 2 页]</span><br><span class="hljs-strong">... 这是一段很长的文字，这段      最后一行文字。  &lt;--- 这就是“寡行”</span><br><span class="hljs-strong">文字的主体部分都在第一页的</span><br><span class="hljs-strong">底部，但是只有最后一行被挤</span><br><span class="hljs-strong">到了下一页。</span><br><span class="hljs-strong">------------------------------------------------------------</span><br><span class="hljs-strong">这种情况会打断阅读的连贯性，并且在页面顶部留下一小段文字，看起来很不美观。</span><br><span class="hljs-strong">孤行 (Orphan)</span><br><span class="hljs-strong">指一个段落的第一行，被单独留在了上一页的底部。</span><br><span class="hljs-strong">它就像一个“孤儿”，被遗弃在页面末尾，与后续的家人（段落主体）分开了。</span><br><span class="hljs-strong">视觉示例：</span><br><span class="hljs-strong">codeCode</span><br><span class="hljs-strong">[第 1 页]                         [第 2 页]</span><br><span class="hljs-strong">... 上一段文字的结尾。              段落的其余部分都在这里，这</span><br><span class="hljs-strong">                                  段文字的主体都在第二页的</span><br><span class="hljs-strong">这是一个新段落的第一行。 &lt;--- 这就是“孤行”  开头。</span><br><span class="hljs-strong">------------------------------------------------------------</span><br><span class="hljs-strong">这种情况同样会影响阅读流畅度，读者读完这孤零零的一行后，需要翻页才能看到段落的其余部分。</span><br><span class="hljs-strong">2. “孤行控制”是如何工作的？</span><br><span class="hljs-strong">当你在Word等软件中**</span>启用“孤行控制”<span class="hljs-strong">**时（通常是默认开启的），软件会自动检测并处理上述两种情况：</span><br><span class="hljs-strong">如果检测到“孤行”（段落第一行要被留在页底）：</span><br><span class="hljs-strong">Word会自动将上一页的最后一行文字也一起推到下一页。这样，新页面的顶部就至少有两行文字（原来的孤行 + 从上一页推过来的一行），避免了孤行的出现。</span><br><span class="hljs-strong">如果检测到“寡行”（段落最后一行要被留在页首）：</span><br><span class="hljs-strong">Word会自动将上一页的最后一行文字也一起推到下一页。这样，新页面的顶部就至少有两行文字（原来的寡行 + 从上一页推过来的一行），避免了寡行的出现。</span><br><span class="hljs-strong">核心目标： 确保任何页面的顶部或底部，一个段落至少有两行文字在一起。</span><br><span class="hljs-strong">3. 在哪里找到这个设置？</span><br><span class="hljs-strong">在Microsoft Word中，你可以在段落设置里找到它：</span><br><span class="hljs-strong">1.在 “开始” 选项卡中，点击 “段落” 功能区右下角的小箭头。</span><br><span class="hljs-strong">2.在弹出的对话框中，选择 “换行和分页” 选项卡。</span><br><span class="hljs-strong">3.第一个选项就是 “孤行控制”。</span><br><span class="hljs-strong">总结</span><br><span class="hljs-strong">特性	作用	目的	建议</span><br><span class="hljs-strong">孤行控制	自动调整分页，避免段落的第一行或最后一行被单独留在页面的顶部或底部。	1. 提高可读性：保持段落的完整性，让阅读更流畅。<span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">br</span>&gt;</span></span>2. 提升专业性：让页面布局看起来更整洁、更专业，避免尴尬的断行。	始终保持开启</span><br><span class="hljs-strong">除非你有非常特殊的排版要求（例如，要求每页的行数必须完全一样），否则强烈建议始终开启“孤行控制”功能。这是保证文档排版质量最基本也是最重要的一个设置。</span><br><span class="hljs-strong">**</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><span class="hljs-strong">****</span><br>有一个新的问题，设置了新的样式后，更新figure列表的时候，提示未找到图形项目表<br>你遇到的这个问题非常典型，而且完全符合逻辑！别担心，这不是错误，只是缺少了最后一步关键的“沟通”。<br>根本原因在于：Word的“图表目录”功能默认只认识它自己的“题注”样式，它并不知道你创建的那个全新的、非常棒的“图表标题”样式也应该被包含进来。<br>所以，当你更新目录时，Word去寻找它认识的“题注”样式，结果一个也没找到，于是它就报告“未找到图形项目表”。<br>你需要做的就是明确地告诉Word：“嘿，以后生成图表目录的时候，请把所有用了我这个‘图表标题’样式的段落都收录进来。”<br>解决方案：指定图表目录要使用的样式<br>这个设置隐藏得有点深，但操作起来很简单。请跟我一步一步来：<br>步骤一：打开“图表目录”选项<br>1.将你的鼠标光标移动到那句错误提示 “未找到图形项目表” 上。<br>2.右键点击这行文字。<br>3.在弹出的菜单中，选择 “更新域(U)...”。（如果不行，或者你想从头开始，也可以通过菜单栏 “引用” -&gt; “插入图表目录” 来打开相同的窗口）。<br>4.此时会弹出“图表目录”的设置对话框。<br>步骤二：告诉Word要查找你的新样式<br>1.在“图表目录”对话框中，找到右下角的 “选项(O)...” 按钮，然后点击它。<br>2.这时会弹出一个新的“图表目录选项”窗口。这正是解决问题的关键所在！<br>3.在这个窗口中，勾选“样式(S)” 这个复选框。<br>4.勾选后，它旁边的下拉菜单就会被激活。点击这个下拉菜单，在列表中找到并选择你之前创建的那个新样式（比如，我们之前命名的 “图表标题”）。<br>5.点击 “确定” 关闭这个选项窗口。<br>步骤三：完成并更新目录<br>1.你现在回到了“图表目录”的主对话框。直接点击 “确定”。<br>2.Word会弹出一个提示框，询问 “是否替换所选的图表目录？”。<br>3.选择 “是(Y)”。<br>完成！<br>现在，Word就会根据你的指示，去文档里寻找所有应用了“图表标题”样式的段落，并把它们正确地生成为你想要的图表目录，包括标题和页码。那句“未找到图形项目表”的提示就会被一个漂亮的目录所取代。<br>一个更进阶的建议（可选，但强烈推荐）<br>为了让你的图表编号（比如 &quot;Figure 6-14&quot;）能够自动更新，最专业的做法是：<br>1.使用Word的“插入题注”功能：将光标定位在图片下方，通过 “引用” -&gt; “插入题注(C)” 来插入编号。这会创建一个可以自动更新的编号域。<br>2.为题注应用你的自定义样式：Word插入的默认题注样式可能不好看。这时，你只需要选中这个刚插入的题注，然后点击应用你之前创建的“图表标题”样式。<br>这样做，你就结合了两者的优点：<br>Word负责自动编号：你再也不用手动修改Figure后面的数字了。<br>你负责外观样式：所有的图表标题都保持了你设计的统一、美观的格式。<br></code></pre></td></tr></table></figure>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/2025-11-15-%E9%80%9A%E8%BF%87AI%E5%AD%A6%E4%B9%A0AI%E7%9A%84%E5%8E%9F%E7%90%86.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">通过AI学习AI的原理</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/2025-11-28-%E5%9B%9E%E9%A1%BE%E8%BF%87%E5%8E%BB%E5%8D%81%E5%B9%B4.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">回顾过去十年</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>
