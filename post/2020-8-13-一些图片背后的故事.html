@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一些图片背后的故事 | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">一些图片背后的故事</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2020年08月13日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p><img src="/img/posts/2020-8-13-一些图片背后的故事/image.webp" alt=""></p>
+<p>作者是汉斯·巴尔登·格里恩，他是16世纪初丢勒工作室的重要成员。他的作品明显受到了丢勒的影响，但是和丢勒作品里面理想的身材比例不同，他的作品表现了男女的心理活动。美丽性感的夏娃意识到自己潜在的魅力，向亚当投去自信的一瞥。而亚当正在和一头人面的蛇对视。亚当绷紧的肌肉，展现了他和蛇的对抗和对女性魅力的屈服。他的以及丢勒的，还有诸多两性裸体画都暗示着爱的力量，维纳斯和丘比特，朱迪斯和霍洛芬的头颅。这些作品有个契合的主题，德语叫做 Weibermacht， 英语叫做  the power of women，女性的力量，这在那个时代很受欢迎。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-1.webp" alt=""></p>
+<p>作品名字叫做莎乐美和圣约翰的头颅，故事同样来自圣经。以下是抄袭，isil valar 的公众号 半日时差。</p>
+<p>莎乐美的故事取自《圣经·马太福音》。以色列国王希律因娶了哥哥的妻子希罗底，而被人民尊为先知的约翰表示反对，国王希律便将约翰关在牢房中。希律王生日，希罗底安排自己与前夫的女儿莎乐美献舞，希律王对貌美如花的莎乐美存有爱欲，再加之莎乐美的舞蹈本就特别的诱人，希律王很开心，许诺莎乐美一个愿望。因约翰的反对而心存不满的希罗底唆使女儿莎乐美，于是，莎乐美说：“请把施洗者圣约翰的头放在盘子里，拿来给我。”希律王便派人将约翰斩首，并将头放在盘子里端给来莎乐美，莎乐美拿去给她的母亲。好了，圣约翰不畏强权，勇于指出希律王的“罪”，圣经讲述的是这份伟大。圣约翰的死与听母亲话的傻白甜美少女并没有什么关系。（想来画家Luini也是如此理解。那是另外一幅画）</p>
+<p>同样是莎乐美的故事，王尔德的戏剧可不能这么简单。没有一波三折的故事不是好的戏剧。于是故事被改编成，希律王的继女莎乐美公主爱上了先知约翰，向约翰表达心意并祈求一个吻，约翰拒绝了公主。公主母亲希罗底对圣约翰直言反对她的婚姻心存记恨，挑拨公主并利用希律王对公主爱，用公主美丽的舞蹈换取一个誓言。垂涎美色的希律王怎会不答应。于是一曲舞毕，圣约翰的头颅便在了莎乐美的手中。少女热烈的吻着冰冷的头颅，终于达成了心愿。总归就是希律王爱少女，少女爱先知，先知爱上帝。希律王肉欲的爱，少女偏执的爱，先知对宗教的大爱，不同的爱交织在戏剧中。有一种普遍的解释。说，希律王代表着权势，希罗底代表着市侩，约翰是真理的象征，少女莎乐美则是权势者没有头脑的宠儿。真理谴责了权势者和市侩的勾结，遭到了市侩的仇恨，而权势者全因真理有着崇高的威信，虽然监禁他，但不敢杀害他。而浅薄的莎乐美占有真理不成，又受到了市侩的挑拨，依靠权势把真理杀害并且占有了真理。这的确是一种有趣的解释，似乎王尔德试图借助《莎乐美》为人们图解“真理、权势、市侩和傻瓜”之间的角斗。嗯，好戏，好戏。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-2.webp" alt=""></p>
+<p>地毯上零落的鲜花，黑豹，奇异的装饰图腾，熏香，加之画中希伯来式的宫殿，透露着神秘与危险的气息。</p>
+<p>仿佛，曾经马太福音中描述的，对人有巨大吸引力的莎乐美之舞，不仅仅是因为少女的美和舞蹈的魅，而是一种控制人心神的魔法。</p>
+<p>莫罗还画过另外两幅都叫《幽灵》的莎乐美，一幅油画，一幅水彩。这幅油画《幽灵》现存于波士顿，哈佛大学艺术馆里。画中，莎乐美公主大胆奔放，近乎裸体，只着珠宝。她抬手直指被光环笼罩的圣约翰的头颅。不知道画中妖艳公主的舞蹈是否结束，不知这显灵的圣约翰的头颅是她邪恶的愿望，还是达成愿望后对死去的圣约翰依依惜别。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-3.webp" alt=""></p>
+<p>莎乐美的表情有点像宫斗剧里死去的妃子突然显灵，向下毒手的妃子的索命时，下毒手妃子的表情，带点惊恐带点愤怒带点决绝，就是没有悔恨，这是个华妃娘娘般的狠辣女子。</p>
+<p>哈哈哈哈哈，从傻白甜少女演变成白雪公主她后妈，作者用词真犀利。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-4.webp" alt=""></p>
+<p>刚刚还说维纳斯和丘比特，这就是了，意大利画家布隆奇诺的作品。这副刻意但是性感的作品，表现了爱的胜利这一寓言故事。画中是美丽与爱情的女神维纳斯和爱神丘比特。主角右边的两个小孩表现了相互之间的爱，一个小孩将花圈放在脚踩面具的一个小孩头上，面具象征着欺骗。在背景里面，名为嫉妒的人脸怪兽正在逃离着田园般美好的地方。</p>
+<p>紧凑的绘画空间布满了雕塑般的人物形象，这些人物轻轻转动身体传递出一种典雅高贵。这副充满细节的作品可以说是佛罗伦萨礼仪的典范，也是布隆奇诺的佳作了。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-6.webp" alt=""></p>
+<p>莎士比亚写过戏剧 the rape of Lucretia，这位美丽女子被罗马王子强暴后自杀，她的父兄兵变推翻了罗马的暴政。精彩，精彩，跟商纣王，隋炀帝有的一比。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-7.webp" alt=""></p>
+<p>这幅画也是出自圣经，创世纪第39章，大家自己细品。</p>
+<p>1 约瑟在波提乏的家</p>
+<p>2 耶和华与约瑟同在，约瑟就事事顺利，住在他主人埃及人的家里。</p>
+<p>3 他的主人见耶和华与他同在，又见耶和华使他手里所作的尽都顺利，</p>
+<p>4 约瑟就得主人的欢心，服事他的主人。他主人指派他管理他的家，把自己所有的一切都交在他手里。</p>
+<p>5 自从主人指派约瑟管理他的家，和他所有的一切，耶和华就因约瑟的缘故，赐福给那埃及人的家。他家里和田间所有的一切，都蒙耶和华赐福。</p>
+<p>6 波提乏把自己所有的一切，都交在约瑟的手里。除了自己所吃的饭以外，其他的事他一概不管。约瑟生来体格壮健，容貌俊美。</p>
+<p>7 约瑟被主母引诱陷害这些事以后，约瑟主人的妻子以目传情给约瑟，说：“与我同睡吧。”</p>
+<p>8 约瑟不肯，对他主人的妻子说：“你看，家中的事我主人一概不管；他把他所有的一切，都交在我的手里。</p>
+<p>9 在这家里没有比我大的。除你以外，我主人没有留下一样不交给我，因为你是他的妻子。我怎可以作这极恶的事，得罪神呢？”</p>
+<p>10 她虽然天天对约瑟这样说，约瑟却不听从她，不肯与她同睡，也不与她在一起。</p>
+<p>11 有一天，约瑟到屋里办事，家里的人没有一个在屋里。</p>
+<p>12 妇人就抓住约瑟的衣服，说：“与我同睡吧。”约瑟把自己的衣服留在妇人的手里，跑到外面去了。</p>
+<p>13 妇人见约瑟把衣服留在她手里，跑到外面去，</p>
+<p>14 就把家里的人都叫了来，对他们说：“你们看，我丈夫带回家来的希伯来人想调戏我。他进到我这里来，要与我同睡，我就大声呼叫。</p>
+<p>15 他一听见我高声呼叫，就把衣服留在我身边，跑到外面去了。”</p>
+<p>16 妇人把约瑟的衣服放在她身边，等她的主人回家。</p>
+<p>17 她又用同样的话对他说：“你带回家来的希伯来人，竟进到这里来，要调戏我。</p>
+<p>18 我高声呼叫，他就把衣服留在我身边，跑到外面去了。”</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-8.webp" alt=""></p>
+<p>懒得写了，抄袭别人的吧，知乎某用户，极客有车，在纷扰的世界里保留一点多愁善感的柔情。</p>
+<p>喜欢水的女人既柔弱，又深不可测，可载物，但也足以淹没一切。记得希腊神话中有位戴安娜（Diana）女神，就是一位水的象征。据奥维德（Ovid）记载，爱克提庸（Actaeon）偷看戴安娜沐浴，虽是无心却引来杀身之祸。有趣的是，在这段故事里，戴安娜找不到武器藏身，因此，她随手抓起一把水丢向爱克提庸。诗人说：“水滴蕴藏着报复”。戴氏以她手中的水化爱克提庸为鹿，让追逐者（猎人、窥视者、征服者）变形为被追逐的对象，使得爱克提庸无法向世人诉说看见戴安娜裸浴。戴安娜将男性色欲、知识、语言等能力整个摧毁，这无情的处罚，已令男人不寒而栗。</p>
+<p>说出这段古老的故事，我似乎感觉到你那潜在的伟大。爱一个喜欢水的女人需要多少时间、精力、才不至于被变成“鹿”？不管怎样，你的话在我心中唤起一种新的感觉，它的性质也许会使别人害怕，却使我喜欢，因为这是我听你说出来的最富刺激性的话。有一种爱情，因为对真理与博爱感到关切，反而把个人放在一边，不断地暂缓实现个人的期望，这样的爱我觉得它有一种伟大的庄严。</p>
+<p>可是，我不能不对你说，从你那里回来，我的心似乎柔顺、安静了许多。我流了眼泪，但没有哭。我的痛苦是和缓的，可一想到你悲伤便消失了。我的思念便集中在你一个人身上：我的爱情只倾注在你一个人身上，何等奇妙的感觉啊？你的声音、你的话语大概是上帝发明出来安慰不幸的人。亲爱的，一个人对于无法避免的痛苦，除了找镇痛药剂之外，别无办法，而全世界的东西能作为我的心灵的镇痛剂、最有灵验的是你。你可以减去我的痛苦、可以使我心醉，使我忘记过去而妄想未来。啊，我真难以度日了，我差不多在哀求你，用慷慨和怜悯的心怀，请把这种药剂递给我。我的最后的安宁都要由你来赐予，请你这样做吧！请你以高尚的胸怀这样做，我不怕变成“鹿”，也不怕被人追逐、为猎人噬食。你就不断地将水滴泼向我吧！我的戴安娜！</p>
+<p>歌德的诗中，有爱神从天堂而降临。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-9.webp" alt=""></p>
+<p>受意大利文艺复兴影响，带有道德含义的神话故事在16世纪的低地国家中广为传播。大多数来自奥维德的神话故事，为画家们提供了大量的专门的可以自然描绘裸体的素材。这些裸体的肖像画不光在统治阶级，在新兴资产阶级赞助商中间也是很受欢迎。</p>
+<p>这里我不是太懂，这里介绍了两个主要流派， Haarlem Mannerists  和 Flemish Romanists。留到有机会问专业人士吧。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-10.webp" alt=""></p>
+<p>以下是摘抄，苏珊娜是一名犹太富商的妻子，长得非常美丽且品性贞洁，一次，她在家中花园沐浴时遭到两名长老偷窥。淫邪之人欲玷污她，遭到苏珊娜严词拒绝。此后，两名长老污蔑其与人私会，且利用个人权利判处苏珊娜死刑，幸而此事为先知「但以理」知晓，苏珊娜的冤情得到申张，两名士师长老则被判处死刑，而苏珊娜也自此成为希伯来民间故事中的贞女象征。</p>
+<p>忠贞与虔诚战胜罪恶，这是一个很有正义感的圣经故事，但在绘画中就变味了…这个故事其实有很多场景可画，要说正义感，应该是先知丹尼尔在最后庭审中和两个长老斗智斗勇的那部分最正义感爆棚，但在大部分的人都选择了画苏珊娜洗澡被偷窥…如今在全世界的博物馆中，关于苏珊娜与长老的油画起码有上百幅，全部都是沐浴的场景！</p>
+<p>苏珊娜的故事本身有多重含义，但在绘画中仅仅表现沐浴的一幕其实就是淡化了它的道德寓意，突出了色情的部分；然而圣经故事的这个身份又为这样的虚伪提供了安全的外衣。它们表现的既不是忠贞也不是虔诚，而是欲望。选择了一个本意要弘扬正义的故事来叙述这样一个香艳的场景，其实是在把偷窥合法化。</p>
+<p>有人会说，为什么不能单纯地把这些裸体当作艺术来欣赏？又或者，人类为了欣赏自己的身体而画出裸体，有什么不可以的呢？确实，西方绘画中的裸像（无论男女）代表一种理想的主题，被认为是欧洲人文精神的一种表现，正如古希腊人对肉体的追崇就是一种完美的理想。然而，为什么只有在画裸女的时候才会有这么强烈的色情意味、相反在画裸男的时候都是强调力量和荣誉？很显然以前的委托者和收藏家大多数是男的，所以，这种所谓人文精神的理想其实终归是男性的人文精神理想，和女性无关。</p>
+<p>事实上，无论是希腊神话中的维纳斯还是刚刚说的那几个圣经故事，以这些题材来画裸女的画作都不是特别公开的，至少不会挂在客厅里。在19世纪之前，这些画作几乎都是私人约稿，因此委托人从一开始就没有打算把它们当艺术品来欣赏，它们多数被放在男士的书房里供私人专享，偶尔请几个朋友（=猥琐大叔）来参观一下。因此，如果现在我们以欣赏艺术品的目光去欣赏这些裸像画，无疑是脱离了它们原本的语境；它的创造者从一开始就没打算把它当成高尚的艺术品，说白了它只不过是贵族和有钱人才能玩得起的玩具：类似现在的毛片或小黄图。食色性也。</p>
+<p>个人有个人说法吧，这个作者相比之前一个说莎乐美变成了白雪公主她后妈的作者，就无趣多了，肯定是个工科男，纯粹个人看法。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-11.webp" alt=""></p>
+<p>Mary Magdalene，抹大拉的玛丽亚。很久以来这个女人一直以一个被耶稣拯救的妓女形象出现在基督教的传说里：她用忏悔的眼泪为耶稣洗脚，用密软的黑发来把它们擦干；在耶稣被钉上十字架行刑的日日夜夜里哀哭祈祷喂他喝水；耶稣死后她进入停尸的墓穴预备亲自为其用油脂净身，却意外发现耶稣死而复活。这副画中的玛丽亚，融合了女人的性感和沉思的虔诚。埃尔格列柯早期的作品，明亮的色彩，背景里面的湖水，以及威尼斯人的玻璃器皿，表明画家还在意大利，还没有去西班牙。这是个肖像画的形式，有些人认为她可能是画家年轻时候的未婚妻。</p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-12.webp" alt=""></p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-13.webp" alt=""></p>
+<p><img src="/img/posts/2020-8-13-一些图片背后的故事/image-14.webp" alt=""></p>
+<p>最后几张是神圣罗马皇帝委托从意大利回来的画师创作的作品，可以看出这个皇帝不是一般的喜欢色情。最后一张是个战争时期的作品，半空中的神灵，寓意着神迹的出现。然而，真的会有神迹出现吗，抑或是神圣罗马帝国最后的黄昏呢。</p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/8-11-%E5%9C%A8%E6%85%95%E5%B0%BC%E9%BB%91%E7%9A%84%E5%A5%B3%E7%BD%91%E5%8F%8B.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">在慕尼黑的女网友</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/8-13-%E5%B8%83%E8%BE%BE%E4%BD%A9%E6%96%AF-2.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">布达佩斯-2</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

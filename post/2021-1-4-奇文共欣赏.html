@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>奇文共欣赏 | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">奇文共欣赏</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2021年01月04日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>这里摘录顾城的小说 英儿 节选</p>
+<p><strong>礁石</strong></p>
+<p>我清晰地看见那一个个白天、夜晚，我和你度过的无数次欣喜的时刻，我的爱一次次升起，或者轻柔，或者粗砺，或者随着你的起伏波动，把你紧紧地围绕，直到每次给予的完成。</p>
+<p>我知道我爱你，但不知道怎样奉献，我使你在那样的悸动中和我的身体紧紧磨擦。那么美丽的身体！无数清冷波动的线条，柔动着我们的火焰。你黑色的头发披散着，并不高高隆起的乳房，唤起我最初的渴望。我触摸你的皮肤，倾听你内心深处的愿望。你表达着自己，告诉我你简单的身体后面无法掩藏的秘密，你独自起伏像冲击海岸的春天的潮水。是这样的时刻，我放任自己，在爱情和欲望里吸吮着你。</p>
+<p>我度过那么多你的白天和夜晚，我无法忘记你的身体。我到处都看见你，在树下，在墙影里，在没有打开的窗子里，到处都看见你。在梦里你擦地，我看着你，清清楚楚是你的身体，那么熟悉，这是你的身体，回过身就看见窗子是干净的。我站着看东西，就觉得你在我身后，你要走那边的门，我就把门推开。</p>
+<p>在你把这一切丢开以后，我的记忆，我所有的欲望依旧围绕着你，所有的记忆留在我身上，像岛上那些被潮水拥护、砍杀、耕犁过的礁石。</p>
+<p><strong>在灌木丛</strong></p>
+<p>我的欲望像满山的小树，无穷无尽伸着，渴望着，那么强。一枝一叶都含着果实的甜，含着到达以后那无穷无尽的生长。春天的蓝天啊，那么甜美，春天最新鲜的树叶都唤起那愿望；鸟在天上的鸣叫，啾啾啁啁都唤起那愿望；大地整个在生长，在生命中间唤醒它的愿望；那么甜美，又那么绝决。那些云，银色的在海上一阵阵飘过去，真让人动心。我把石头一块块放好，在土地上，但愿望并没有停止。像树林里的河水一样流动，渴望和盲目的四季使我走向一个地方。我就是这样开始，像大地和春天，总有暗影。</p>
+<p>你离开过两天，那是不可思议的日子。你到城里，那愿望忽然茂盛的疯长起来，空气里都是肆无忌惮的春天繁盛的气氛。鸟儿早上在树枝上哗哗作响，在屋顶上，春天的鸟鸣叫着，我们就这样开始了。</p>
+<p>我们一起走到山顶上。静静的走，英儿在树林里，慢慢看不见她了，她飘荡的身体，一直走到山顶上去了。小屋那停了停，看了风景。穿过那小树和石子，那条落满松针和柏木，倒着腐朽树木的小路，看那种白色的蘑菇和褐色的，一切都暗示地充满愿望。在山顶上，风在那吹着，在蓝天上吹着，山顶豁然开朗，看见一片片海和林木，一些海上银色的小船，大云朵。突然，我的愿望醒来，像包围一棵小树一样，包围着她。我们静静坐在草上，后来就昏眩了。忽然知道她要什么，我把她一下抱到树丛里。她轻柔地挣扎着，但是更加轻柔的渴望，才知道她多么敏感。谁也不知道，一点声音也没有，四下整个大山都静静的，只有她的身体一个扣子一个扣子地摘开，显示出来。</p>
+<p>后来她说，就好像你在路上碰到的一个姑娘，也会这样吗。</p>
+<p>她淡褐色的小身体在阳光下又陌生又让人惊疑，同时又那么亲切波动着，一点不教人恐怖。我想拿一点东西给她铺在身子底下，她轻柔地躺落在树丛里，在我离开的时候，一动不动。她喜欢我把她抱起来。丢在那；我把她肆无忌惮地剥开。</p>
+<p>头一次在阳光下这样看一个女孩子，在阳光可以透过的灌木丛里。惊讶使我的渴望几乎停止了一刻。这时我好像不认识她了，不认识她，东方女孩子式的小身体。淡浅褐色小巧的敏感的乳尖，微微茂盛起来的下体。她的衣服褪在一边，我为她褪去衣服的时候，她顺从地抽出肢体。白色的内衣，小身体丰润细致，到处都充满女孩子的情趣。我等待的时候，她的引诱柔软的起伏着，渐渐的接近了，荷花一样的开放。她渴望着我微微的暴力，这使她激动。在野外在没有人的大山上，在树丛中，在阳光下，她也肯定没有过这样的时间和渴望。一个久已回避的恐惧暴发出来，变成强烈的欲。我新奇地走进自己的欲动，充满了狂野的激奋。轻轻触及了之后，就旺盛起来，胀得旺盛起来，像所有树木一样，那时我的心那么静默，我看着她起伏，如同海水。我静静地看着天空，看着草后摇弋的树木，那些小小的草交错在蓝天之上；把我埋着。</p>
+<p>夏天的草都枯萎了，黄色的草都结了种子，而我的生命整个在一个沸腾的海洋上，那么清楚的念头。渴望着那么甘美的身体。吸吮着，一点不能退却呀，只是轻轻地看着一切，心中甚至哼着一支歌；那一切轻轻过去的时候，我又旺盛起来、她不能承受的轻微的叫喊，一次又一次升起。我知道她渴望什么，她渴望我比她强，击中她。她难以承受的焦灼地瓜着我，甚至要把指甲陷进肉里。我还是那么强旺，终于怜惜了，轻轻的退开了。我置身在无法相信的幸福之中。看她甘美赤裸的身体，我还是不认识她，“这是她”，我告诉自己，但还是不认识。</p>
+<p>山野里，风一阵阵吹着，怕她着凉给她盖了。她好像不愿意醒来，在阳光下，在那无人的树丛里，周围都是茶叶树（Teatree），微微的含着松脂的气味，一种油的味道。没有人的地方，总会生出一种渴望；没有人的地方会有什么事情，但是真的没有人，四下静悄悄。终于，坐起来，开始穿衣服。然后站在山顶上，我站起来的时候，她忽然抱住我，摇摇晃晃昏眩了一下，我握住她的时候，几乎可以垂挂下来，像被阳光和愿望抽去了实体的水草。</p>
+<p>我们偎依着走下山去，沿着那条小路，就这样走下去，拉着她的手，温和的衣服里光滑的身体。那树林都露出光洁的树枝。我想起锯了的木柴在阴影里，树心洁白。</p>
+<p>她并不真跟我走下山去，我们一起走进山顶小屋，在那打开窗子看海。她一言不发、神色遥远，沉浸在自己的情意里。我不愿意破坏它。</p>
+<p>她身体又渐渐依过来，我抱住她，小屋四下依然很静。她要我，喜欢我突然的要她，这使她充满愿望。一下一下，那么理所当然又那么急促。我好像已经很熟悉、她开始迎着我起伏，充满愿望放浪的起伏。她像小姑娘一样攥着手，抓住我，或者顺从地把手臂扬起来，给我腋下淡淡的绒毛。闭着眼睛，我知道这是从小最深处的愿望。在没人的地方，在没人的地方，呆滞地喃喃地说：在没人的地方。</p>
+<p>树根深入土地的甜美，树枝在风中摇弋的甜美，我不能再说别的了，站起来的时候，满树鲜花都落在地上。依旧是我拉着她走下山去，她把手放在我的肩膀上，我觉得这一切就像梦幻一样，一点不真实，但是我知道那么强，像树林一样强。我的愿望无穷无尽，一直一直生长起来，而她明快地包围、承受着我，走在路上的时候我都在想起她，微微升起，感到最初的激动。</p>
+<p>进屋的时候，她没有回到她的房间。她累了，就在我的房子里休息，我不知道她为什么喜欢我们这张并不太好的床。可我知道她潜在的愿望，她喜欢在这要我。</p>
+<p>一切都成为窗外的风景。一个窗子是阳光，一个窗子是树。我在杯子里倒水，这愿望继续着，继续着，她愿意在不同地方被我捉住。</p>
+<p>一切并不重要，她说晚上要自己睡着。但是说上她又答应在我身边了，愿望几乎是彻夜的醒着，她在半醒半睡中渴望的起伏。再也没有比这更放肆的愿望了，因为黑夜使一切变得专一和隐晦。只有这强大甜美，永无止境地重复，一阵阵悸动。在黑夜里什么都没有。白天阳光和树木的感觉，远处海浪的感觉，站起来看银色的小帆和云的紫色影子的感觉，都没有了。说实在的有的是让人疲倦和乏味，可另外一种炫耀却继续着。</p>
+<p>从山下到山巅，每走一步，愿望都生长着，变化着，像树林一样。从生硬的大树，到机巧敏锐的小树，到那些柔的缠绕在一起的草蔓，这一天就这样过去了，也许是两天。</p>
+<p><strong>第一个月</strong></p>
+<p>我还没有醒来，她那隐秘之处就呈现在我面前，那么细致饱满，像博物馆菊石的图案，又像无花果逐渐变得甘美柔和，把一切细小的籽粒蕴涵在其中。</p>
+<p>那是一些很黑的夜晚，在接近黎明的时候，月亮才出现，悬浮在树冠之上，我总是这个时候警醒，为那梦，为那不能实现的热望，轻轻的在过厅中走动。白天的一切，都被弃置在隐约透明的薄暗之中，杓、盘子，翻了一半的书，只有我醒着为那热望叹息，为那白天留下的隐约的心情，我知道英儿就在那边，那个房间里，长长的垂帘后边，我多少年的梦想和期待。</p>
+<p>我那么小心的走着，还是能听见脚步的声音，还是碰响了凳子，这使我心惊，好像打破了我万物所有的寂静，我游魂一样的梦寐就会结束，就像鱼缸破碎了一样，但声音消失，它只响在我的耳朵里，四下依旧无声，我走进了英儿的房间，我已经好多次到这里来，可是每次来的时候。依旧恍惚，我看不见。她和无声的世界溶为一体，在我触及她之前”一切是乌有的。</p>
+<p>我总是背过身。看窗外的月色，照亮的树丛，时间在一刻一刻过去，我靠在玻璃上，脚也有些冷了。这时忽然听见英儿微微翻动的声音。我为我长久的迟疑感到窘迫，我不能退走，也没法继续那种在梦中开始的热望，我的矗立已经衰弱下去了，一直到那细碎的翻动响起，我才好像从这种梦寐中解脱出来。</p>
+<p>她依旧在沉静地呼吸，我便轻轻的揭开她的被盖，掠过她的肢体，我的手停在她唯一被内衣遮掩的地方。一个又一个夜晚，我已经知道她敏感的秘密，我不愿惊醒她，我只想用若有若无的触摸，使她从一个梦，缓缓落进另一个梦，我知道她的愿望，这微微一点就足够了。</p>
+<p>在最初的时刻，我是那么小心和怯懦，因为她无声无息，她肢体轻柔的气味，都使我有一种犯罪的感觉，那么轻那么轻，过了好久，我才透过那薄薄的丝绸，感到她身体的温热。这是最危险的一刻，我来临了，她毫无所觉，我一点又一点微微的尝试着，好像深夜轻轻转动保险柜的号码。我聚精凝神想唤起我心中的热望，好像那起动的一刻，无限遥远。我尝试着，在我没有察觉的刹那，一个微弱的柔动，已经越过了那个时间。一个又一个波纹从遥远的地方返回，好像这不是她，只是一个渐渐涌起的水花。而我把开关拨转，在那呼吸声急促起来的时候，我心里才掠过一阵惊慌，为我的无动于衷感到恐惧，久已期待的热望，好像沉涌在冰层之下，好像在另一个时间里，而跟随我的只是黑暗中惊讶的凝视。</p>
+<p>我不能想象这是她，我想提醒自己，这是我所要的女孩，我的梦，我无数次矗立的渴望，我好像在另一个房间，燃起大火，要烧穿壁板，我褪下她唯一的那件内衣，她顺从地抬起身，整个身体掠过一阵恐惧的激动，那一刹那我真想做最粗野的事，但身体依旧寂静地停在床边，我的心跳了一下，因为我想起了不认识的女孩，少年时代绝望的想象，我开始抚摸她光洁的大腿和小腹，那一丛绒毛使我激动，猛然间那狂野的念头，贯穿全身，我热烈又细致地抚摸，刺激她，好像要把少年时代的绝望，都交给这一刻，交给她。</p>
+<p>她无法平息的呼吸声在黑暗里飘荡。那么脆弱又有力的翻动，如期到来，我把她拉到床边，我几乎看见她睡衣被撩起，遮住半个脸，而她的脸偏向一边。她无法避免那狂热燃起的欲望。这是危险的日子，我提醒自己。但还是忍不住用矗立的尖端抚爱着，透过轻微的叫喊，那甘美直达心底。</p>
+<p>“这是我的。”她在另一个时间里说，“不是你的。你的真可怕极了。”</p>
+<p><strong>我爱你了</strong></p>
+<p>直到有一天我醒来，她站在床前，不可思议地站在床前，温柔的脸红红的看着我。我还没怎么睡醒，她就轻轻把手伸过来，就像我抚摸女孩子那样，抚摸了我，抚摸我的胸，感到甜，我第一次被这样的抚摸，惊讶极了，心跳。她轻轻的对我说：你想要吗，挺好的。然后她令我惊讶的把手往下移，又收回来，那么怜惜的，自己一个扣子，一个扣子，大方的解开，露出她里头没穿任何内衣的身体。我已经知道她很多了。但是从来没有见过她这样的神态，她把衣服轻轻解了，脱尽了站在床边，亲我。我被温和的女孩子的嘴唇亲吻着，她还没亲过我呢。</p>
+<p>她亲我，在我的耳边说了一句：我爱你了。我心跳着，真的吗，怎么会呢，真的。她说：我爱你了，爱极了。真的爱你称了，真的脸红红的。我最渴望的事情就是这个。但是怎么会是这样的，她把手伸下去，我被触动了。她像女孩子那样亲我，又温柔、又害羞、又大胆，嘴唇单薄而甜美，把舌尖绕着我的舌尖，比要她一千次都甜，可是我心里的惊讶并不消散。为什么呢？她说：不为什么，我爱你了，我喜欢你，你想要我吗，你喜欢我的身体吗？我悄悄说，喜欢。我知道她想让我说：爱她。可是我心里的惊讶没法消散，我怜惜的抚摸她，像她抚摸着我一样。她在床边坐着，说：我愿意。我不认识她了，但是我在心里说：这是我的妻子。</p>
+<p>这是最好的日子，可以开花，她在那两天写，一棵大树上开许多鲜花。</p>
+<p>她写一个十五岁的小女孩，一个开满鲜花的小树。小女孩害羞地捂住脸，周围都是看花的人。</p>
+<p>真的是这样，实际上她比我想得更害羞更大胆。脸那么红红的，她让我看她，可是我不看她，拿布把她裹起来，她再看我，真的是这样，我还没好好看过你呢，真的是这样。她轻轻笑着看。我说：你喜欢吗？她说：喜欢。这么强你也喜欢吗？她说：喜欢，就得这么强。她附在我耳边，你要好多女孩吧？我那么感激地矗立着被她要了，她轻轻地看着，就像抚摸在我的心上。她说：我是你的了，你也是我的，这个，也是我的。我教她这样摸着：“这样舒服。”“是吗？”</p>
+<p>那愿望升起来的时候，真奇异极了，可没想到世界上还有别的什么，还有别的这种事，我知道这是唯一的，也是不可思议的。</p>
+<p>空气里有女孩子的声音，她从楼那边跑来，一边回答着，一边爬到丁香树上，她小小的裙子也是花束，我看着她，也能看见围墙那边的院落。下午的阳光晒得我温热起来，影子一动不动，她忽然不安的看了我一下，拿着花跑远了。</p>
+<p>她被想象的爱情纵容着，我一次又一次醒来，她都站在床边轻轻抚摸我，把衣服脱尽，我弄不清那是多久。在晨光里，明亮的下午，她都站在床边。解开衣服，我知道屋里没人，我知道没人的时候，她都会走来说：爱你。</p>
+<p>我抚摸她淡色的小乳尖，她的身体就感激地飘动起来，低头伏状上身来，我充满感激地一动不动。她忽然开始笑了，她说：你折磨我，我也得折磨你。她很陌生地要我。她在上边轻轻飘动，头发垂下来，小小的乳房微微颤抖。我被她那样要着，充满渴望。我想起她跳舞的样子，那是我唯一对她反感的时候，她穿着牛仔裤在别人家，像子了那样撞动，那时候我那么厌倦她。但现在不是，我的感激没法消失，一点凶恶的样子、仇恨的样子、炫耀都没有了，只有尽心尽意地让她高兴。</p>
+<p>我们都不说话，我把手伸到她的头发中间，沿着她光洁的颈子流动下去，抚摸着她的肩膀，她支撑着自己的身体，伏在我身上微微晃动，很快她觉得疲倦了，她在飘动中间有一点意外，有一点陌生，她轻轻叫一声，好像有一点遗憾的样子，虽然我知道有这种事，但我这样看一个女孩子的身体，还但不可思议。我的手沿着她的肩膀移下去，感到她臀部柔软小心的波动起伏。她降下来，我又从上边抚爱她，我们交叠在一起，我喜欢她连自己都不熟悉的那种揉动。最后，我又覆盖了她。</p>
+<p>我眼前像风车一样显出了一个个走廊、课桌，木凳边垂下的衣裙，一个冬天的微笑，火车越走越远在铁轨上磨擦消失的声音。在她最后的叫喊中，我好像撞到一扇明亮的窗子，无人的楼上，风吹着它的光亮急掠过草地，掠过丁香树下小女孩淡色的衣襟，在一级级颤动暴裂，一片片狭长地跌落下来，刺痛我……那个遥远的下午，她并没有走开。</p>
+<p>我满眼泪水的在黑暗中醒来，已经是夜了，我打开灯在灯下毫不害羞的哭着，嘴唇上粘满泪水。她伸出手，她不知道为什么，她还是擦去我的泪水。</p>
+<p>那真是令人昏眩的日子，我被这种爱情弄得惊讶而疲倦，被感激弄得不知所措，我想好好待她，珍惜这盆宝贵的鲜花。她镜子里的脸红红的，她完全沉浸在她桃花盛开的丛林一样的所谓爱情中去了。</p>
+<p>我最感激的还是她亲了我。</p>
+<p><strong>在玻格家</strong></p>
+<p>下午的阳光，照在她干净的耳轮上，我好像嗅到她身上的气息，甚至她颈后的发丝还有一点潮湿。她刚洗浴过，皮肤清柔而新鲜。她的小乳房简单极了，似乎还没有束胸衣的必要。</p>
+<p>“从来没有，不用。”她说，好像很神气。她轻轻抚摸着我游动的手臂，忽然用气声说：“不会有人来，半天也不会有人来。”她最大的痞在臀边和我一模一样。她像做梦一样静静地一动不动，在下午的阳光里，在被阳光晒得温热的暖色床单上。</p>
+<p>我抚爱她。影子困倦地一波波晃动（我游过岸边的时候，总微微潜下身去，她们在岸边叫喊），但是心里却没有一丝占有的欲望。我细细掠过她锁骨下淡色的乳房，松开的手臂下现出滑石的白色，稀疏而不太真实的腋毛（没有下过水的女孩子，游泳衣干干的，有的湿了一半）。她带着温和气息的腹部单薄地起浮着，在接近阜丘的地方，丰美起来，露出那微陷的女性的缝隙，像梨果一样。（她绕过他们，抓住水泥的河岸上去）。她的腿出乎意外的饱满，像地下没有见过阳光的根茎（她高高地站着），她四肢修长，皮肤细美。（上岸的时候，周围的声音都小了，晒热的水坝里的柳树叶的酸味。她走在干燥的水泥地上，留下水印。她和两个硕大的人影擦肩而过，她们低低的嘿嘿笑着，小女孩一下跑过去，像水螳螂一样用脚尖跑路。她在岸上休息的时候，我就在水里，游着游着就站住了）。我站起来的时候，真觉得是站在一个梦里。一扇扇推开房门，有的房间是空的，大而寂静；有的房间有琴声，因为是在梦里，我变得焦急起来，注意到门上涂满油漆的钉子。那是廉价而含混的琴声，当我推开门的时候，她惊恐地向我看着，她好像知道我在梦里，不受保护，也不受约束。（没关好的水龙头在更衣室里咝咝响着）。窗外大银蕨晃动着的影子，映在她的身上，和她阴部的暗色交叠在一起，那些散开的头发却一动不动。这是一个甜美的果子，一个女孩儿，我这样提醒自己。但是还是没有办法，从那幻觉般沉寐的状态清醒过来（她们走出去的时候衣袋湿重，把头发微微甩向一边，进来的女孩却都轻松快速地跑着）。我一直在看她。（空了的游泳场里，没关好的水龙头咝咝响着），看她皮肤上最细小的起浮和光影，看她毛发上虹彩的粉尘。有时我就像在深水里漫步一样，试图走进欲望，让一阵阵波澜把我惊起。可是我的树枝，只搅起最小的旋涡，她起浮着，而她却在遥远的地方安睡。她的叫声并不能砍伐这大榕树一样下午的梦寐，我的手离开她的时候，一切又归于寂寂。我温和的抱起她，希望她醒来，希望她的手臂缠绕我，不要离我这么遥远，希望她对我说话，我亲她的手，把她的鞋子拿给她，扶着她慢慢走出房间，好像要到上边去，我看见幽暗的门廊里，挂着一个毛利怪神，它有婴儿一样圆圆的脑袋，鲍鱼的眼睛和吐出的舌头。它爪子一样小小的手，抓着它身上的鳞片，像是它的武器，它的眼睛忽然变绿了，那是门在移动下午的光亮，我听到一声发自内心的叹息，那是英儿的，也是我的。我的身体忽然激奋起来，把她举起来，高高地投入另一个房间。当我们回到客厅的时候，一切还在慢慢旋动，她淡红的脸还是那么模糊。我不知不觉地总要靠近门栏，感到这还是在梦里。她疲倦的手依着我，整个身体都靠在我的肩上，不管世界是否在此刻沉没，她把一切都决计交给我了。我说：“走吧。我们到山顶上去。”海湾里的海浪一排排走着，在风中，我们看不见的风，吹过我们的头顶，它们靠近海角和森林的地方消失，像我潜在的远远构想好了的愿望，它们一排排移动，山也移动起来，在下午几乎熔化的时光中航行。一个小巧的水手钟，悬挂在钟棚下边，风轻轻扶过的时候，钟锤就动了，这没有响起的声音，在我们心里晃动着。这是一个古老的水手钟，铸有上个世纪的字样。我们看着下边的屋顶，看着那些接雨水的管道，看着屋顶下的房间，那些悬挂的钥匙和散落着照片的房间，我们在那里相爱，一会儿我们还要回到那里去。然后，英儿就要打开炉火，把豌豆和鲜红的火腿放在桌子上边。</p>
+<p><strong>下篇: 英子手上有一个苹果</strong></p>
+<p>海水又蓝得像一块宝石一样，中间突兀着礁屿，我在一张丹麦报纸上看见过这个礁屿。G（顾城）戴着自制的帽子，身后是棵倾斜盘弘的生命树和这个孤立的礁屿。。。</p>
+<p><strong>按摩</strong></p>
+<p>刮了一夜风，天就凉了，四下里都是瓦棱板和树枝的响动，不知怎么让人挺安心的。我想起今天是星期六，是英儿睡懒觉的日子，我就不去扰她。</p>
+<p>轻轻地站起身来，迈过她到床边上去拿我的衣服。她正蒙脸睡着，露出一只手紧紧抓住被子，她总是这样摸着拳头睡觉，好像世界已经结了冰。我怕她这样会做恶梦，就过去把她脸上的被子拉开一点。她睡得正香，眉毛黑黑的，面容显得单薄而沉寂，鼻子略有点勾。有一次我说她像北魏雕像，就惹得她不待见。她知道我不是卖弄的人，但话说傻了还是会拉下脸来。睡着的时候，我才发现她的嘴唇很薄。</p>
+<p>又一阵大风吹过，我哈哈气，几乎有了白色的水汽。冬天快来了，天花板呼啦一声，顶棚上的气窗盖被掀开了。一阵凉凉的气流穿过整个屋子，书架边的幢幔也飘起来。英儿好像醒了一点，微微翻转一下，腿猛烈地抖动起来。我扣上衣服，隔着被子，在英儿的膝盖上轻轻捶着。英儿有个腿麻的习惯，腿一麻就浑身”弱力”，据说是关节炎，上床前一个小时就把电褥子开好。当然最有效的还是让我捶腿。夜里她腿抖动起来的时候，我就坐起来半醒半睡的给她捶。她的腿滑润而沉重，放在我身上，有时捶着捶着天就亮了。</p>
+<p>这样轻轻一捶，英儿就安宁下来，好像回到了家里。</p>
+<p>“我妈妈就给我这样捶。”她说过。</p>
+<p>“我还没这样给我妈妈捶过呢。”我说。</p>
+<p>她听出了话音，就说”那算了吧，算了吧。”一副不稀罕的样子。可是快睡着的时候她还是让我捶捶腿，她说”省得你没事干。”</p>
+<p>英儿的呼吸又均匀下来，她眼毛垂着。睡着的时候，我总好像不认识她。没有醒着时候那种活灵活现或者爱搭不理的神气。我的手慢慢的慢下来，在红绸被上拍打的声音越来越轻。我知道这是最须小心的时候，如果结束得太快能够感觉到，她的腿就会不耐烦地重新抖动起来，从头捶起码又要二十分钟。我忽快忽慢地捶了一会，然后悄悄走开。</p>
+<p>今天真的冷了。打开门，满山大树都在如醉如痴地摇晃。我不知道在椰树顶上的野鸽子是怎么睡觉的，刮风的早上它们好像起得也很晚，不像平时那样吱吱喳喳叫成一片。山对面的海屿上云层疾飞，无声无息却又惊心动魄。</p>
+<p><strong>帷幕</strong></p>
+<p>我知道英儿一直在猜度你。可我说不出来，这是她感觉到的。我可以对她说一切，但就是没法说这个。她有时候抱怨我说：你只敢欺负我。又试探地问：要是雷会怎么样？我学着你的手势指一指隔壁，她就笑了。后来好几次我在她那。她就像你那样也指一指隔壁。</p>
+<p>我想她真正要知道的也不是这些。</p>
+<p>她对别的女孩子的好看有一种痴迷，引起她的自悲也引起她的骄傲。有一次她开玩笑说：要是你们成立美人党，雷就可当主席。她甚至还说要写篇论文，专门论述谁谁谁不如雷好看，因为她在北京的时候，人家老说她像个谁谁谁，这件事总使她记挂在心。</p>
+<p>从她第一次来找我开始，他就想知道你了。她一直在不露痕迹地猜测你，甚至不愿意对自己承认。</p>
+<p>在岛上的时候，你们总是一起出门。你教她开车，介绍岛上的朋友，去参加山顶洞人的戏剧晚会。你们漫不经心地走来走去，说自己也说别人的事。慢慢的，你让她了解了你那条无形的边界。你一开始就知道但又浑然无觉，好像这是别人的事，或者只是家里的另一件事，这使她无法诠释；她会和我一起打水漂，沉浸在闪耀不定的爱情中，却不知道观注者，为什么那么当然地看着。她好像第一次失了自信，也激起她的好奇，总想知道你倒底为了什么。</p>
+<p>我们彼此探寻。</p>
+<p>我只能从她敏感的欲望上、从她隐隐透出来的故事中了解她。我想知道她最深的好奇、期待中隐含着什么，是不是仅仅在开玩笑。</p>
+<p>“我这个人很俗气，我的丈夫必须是男的。”她好像知道我，用说刻薄的小笑话打击我。她敏锐地感到了我内心另一种无法言说的愿望。</p>
+<p>“老是姑娘家，姑娘家，烦死了，有什么稀奇的。”说这话的时候，她总是流露出极不耐烦的神情。有时候照镜子，见自己神色美满，就又那么兴致的给我讲女孩子的事。”</p>
+<p>“唇不涂自红。”她舔舔嘴唇。有的时候、她真像海棠似的，”我上学的时候，老师老说我思想不好，后来我才知道，她是以为我涂了口红。我也没办法。”她总是这么贴近镜子看自己。含混地说，”雷那么好看，嫁了个大傻子。”</p>
+<p>她悄悄地向我打听外国女孩子什么样。</p>
+<p>“她白吗？”她赤身伏在床上让我按摩时，老提这样的问</p>
+<p>“你是想问这吧。”，我抚摸她的下部，觉得她的好奇心总是战胜她的羞怯。她说是。她想知道她们是不是也像这样长着体毛。</p>
+<p>“也有毛吗？”她那么捷直地问我，神色单纯而天真，简直就像小女孩一样，要到一片树林里去。我不能说清楚这个事情最隐秘的部分，只是忽然想起来。她告诉过我。在北京的时候看过外国的色情录像。也许有的时候仅仅是说给我听的。</p>
+<p>“她们都是半推半就的么？”她会很随便地套问”。</p>
+<p>“你还不知道？”</p>
+<p>“我怎么能知道。我又不是男人。你不告诉我，我以后也不告诉你。”</p>
+<p>多少次，我们总是一起醒来，坐在床边，看着镜子里的自己。</p>
+<p>早晨英儿常常精神很好，脸红红的，样子也好看。她喜欢自己这样。她用手臂缠绕着我说话，再看看镜子里的样子，好像看一个电视，神色暗淡。有的时候她就说：”看什么呀看，都敷囊了。”</p>
+<p>“敷囊”是北京话，让</p>
+<p>人听起来好像有被泡肿了的意思。</p>
+<p>英儿总是这样忽明忽暗，我也习惯了。可是我记住的却永远是她眼睛黑黑亮亮，大起来的样子。</p>
+<p>我们就这么看着镜子里的自己，和那些地方。</p>
+<p>她穿红睡衣，睡得暖暖的，从被子里出来也不怕冷，就把我拉到床边。忽然自己撩起衣服说：”大傻子，</p>
+<p>专门会脱人家姑娘家的衣服。”</p>
+<p>我忍不住抱住她，她的身子真温热极了，她推开我指着镜子里的自己说：”看那边的多好看，你娶她吧。”一边说一边把我往镜子里推。</p>
+<p>我挣扎一下像是怕掉到水里去似的，”没想到城跟的丫头就么疯。”</p>
+<p>“那你再娶一个村里的吧。她把衣服放下来，坐在我身边，像坐马车一样，把嘴抿得小小的说：”村长从中作介绍，比人绝对错不了。人挑谁？”她忽然一转调，抱紧我看那镜子，”都挺好看的，让她也过来吧？”</p>
+<p>“谁？”</p>
+<p>“镜中人哪。快看！”她又把衣服撩开。</p>
+<p>“哎，别咬人哪。”</p>
+<p>我喜欢她，可不喜欢她这个习惯，也许是因为她在家的时候惯的。</p>
+<p>“我爹就让我咬。”她声音低低小小又那么理所当然。</p>
+<p>有时候一个人醒了，也这么看。</p>
+<p>好了，就搬运这么多文字，顾城真的写了好多啊。总结一下，他把英儿的私处比作菊石，把自己的勃起形容为矗立，以及矗立的尖端，把自己的欲望比作满山的小树，把活塞运动比作涨潮和落潮。顾城对于内心感受的形容也是细微的，他把高潮的一瞬间形容为，要把少年时代的绝望，都交给这一刻，交给她。在害羞的英儿面前，顾城玩弄他的矗立，透过轻微的叫喊，那甘美直达心底。</p>
+<p>哈哈哈，我不行了，我真的笑死了。希望你们喜欢我的配图，好像是韩国18禁的女主角。这表情，和顾城的文字一样，专业!</p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/2021-1-3-%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C%E4%B8%8B%E9%9B%AA%E4%BA%86.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">我的世界下雪了</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/%E4%BA%BA%E6%B4%BB%E7%9D%80%E7%9A%84%E6%84%8F%E4%B9%89.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">人活着的意义</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBC, CNN 以及ZDF新闻 | 人须在事上磨</title>
+    <meta name="keywords" content="Zebin, Blog, 编程, 生活, 技术">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+<link rel="stylesheet" href="/css/pet-chat.css">
+
+    
+    
+<link rel="stylesheet" href="/css/gitalk.css">
+
+    
+    
+    
+    
+    <link rel="alternate" type="application/atom+xml" href="/atom.xml" title="人须在事上磨">
+    
+    <!-- Google Fonts: 字体切换功能所需 -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Long+Cang&family=Ma+Shan+Zheng&family=Klee+One&family=Noto+Serif+SC:wght@400;700&family=LXGW+WenKai&display=swap">
+    <!-- 条目翻译字典：内容层维护（source/_data/i18n_cat.json），i18n.js 只负责查找机制 -->
+    
+    <script>window.I18N_CAT = {"en":{"归档":"Archives","分类":"Categories","标签":"Tags","总结":"Summary","功劳簿":"Merit Book","索引":"Index","更早的文章":"Older posts »","工具":"Tools","值得收藏的软件工具清单与热点新闻":"A curated list of software worth keeping, plus news feeds","效率自动化":"Automation","电子阅读":"E-reading","系统工具":"System Tools","远程控制":"Remote Access","自动化测试":"Automated Testing","兴趣爱好":"Hobbies","足迹、古诗词、羽毛球、文化生活与书架":"Footprints, classical poetry, badminton, cultural life, and a bookshelf","AI 公式":"AI Formulas","深度学习中的数学公式推导与解析":"Math formula derivations in deep learning","电影":"Movies","看过的电影与观影感想":"Movies I've watched and my thoughts","书籍":"Books","读过的书与读书笔记":"Books I've read and my notes","音乐":"Music","喜欢的音乐与背后故事":"Favorite music and stories behind them","展览":"Exhibitions","看过的展览与观展笔记":"Exhibitions I've visited and my notes","社会事件":"Social Incidents","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Prodigy tragedies, lives cut short, family cases, corruption brought to justice, and public safety disasters","伯乐治马":"Bole Breaks the Horse","戒网瘾黑机构、高考造假与学术不端":"Rogue boot camps, college-entrance fraud, and academic misconduct","方生方死":"Born and Dying at Once","英年早逝的名人与众生反思":"Luminaries gone too soon, and reflections on their lives","涸辙之鲋":"The Fish in the Drying Rut","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"'A cupful of water, please, to keep me alive.' — mass tragedies born of systemic negligence and accident","百年之木":"The Hundred-Year Tree","破为牺尊，其断在沟中——文化现象点评和反思":"Carved into a ritual vessel, or broken in the ditch — reflections on cultural phenomena","毛嫱丽姬":"Mao Qiang and Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fish dive deep and birds soar high at the sight — from abuse cases to women's lives told by others","爱有所亡":"Love Comes to Ruin","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"'The intention reaches its utmost, yet love perishes' — tragic cases in intimate relationships and families","混沌之死":"The Death of Hundun","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Each bored a single hole, and Hundun died — ordinary people destroyed by many hands","窃钩者诛":"Steal a Hook, Lose Your Head","伏法的贪官与反腐大案":"Convicted officials and landmark anti-corruption cases","膏火自煎":"The Fuel Burns Itself","被天赋与期望裹挟的人生":"Lives engulfed by talent and expectations","青春的故事":"Stories of Youth","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"A long scroll of youthful memories, chūnibyō skits, and notes on the Berlin U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Chapter-by-chapter readings of the Zhuangzi, with notes on its fables","育儿笔记":"Parenting Notes","育儿理念与方法的要点笔记":"Key notes on parenting ideas and methods","半导体设备":"Semiconductor Equipment","真空、等离子体、RF、CVD 课程笔记与产业动态":"Course notes on vacuum, plasma, RF, and CVD, plus industry news","弹性计算":"Elastic Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Course notes on parallel computing and MPI, such as parallel programming in Python","Appium 等自动化测试工具的学习笔记":"Study notes on automated testing tools such as Appium","视频连接":"Video Links","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Video collection, including the GTAC 2013 Appium talk and the official VS Code documentary","设计模式":"Design Patterns","GoF 23 个经典设计模式的 C# 速览与链接":"Quick C# reference to the 23 classic GoF design patterns with links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"The legendary MIT programming course: abstraction, recursion, higher-order functions, and interpreter building","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeley's take on SICP: rebuilt in Python, three languages, and an interpreter capstone","CS 自学指南（csdiy.wiki）":"CS Self-study Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"A catalog of 100+ courses from dozens of top universities — the shared source of this site's software course cards","学习资料":"Learning Materials","半导体设备、AI 公式、Python 并行编程与育儿要点":"Semiconductor equipment, AI formulas, parallel programming in Python, and parenting notes","生活随笔":"Life Notes","情感与心理":"Emotions & Psychology","社会观察":"Social Observations","技术笔记":"Tech Notes","读书与思考":"Reading & Reflection","转载":"Reposts","文化生活":"Cultural Life","旅行":"Travel","公众号旧文":"WeChat Archive","反思":"Reflection","成长":"Growth","中央集权":"Centralization","互联网":"Internet","人际关系":"Interpersonal Relations","写作":"Writing","前端开发":"Frontend Development","历史":"History","哲学":"Philosophy","伦理":"Ethics","宗教":"Religion","家庭":"Family","婚姻":"Marriage","心理学":"Psychology","权力":"Power","自我":"Self","生死":"Life and Death","留学":"Study Abroad","北欧":"Nordic","东欧":"Eastern Europe","战争":"War","教育":"Education","职场":"Career","文学":"Literature","艺术":"Art","语言学":"Linguistics","年度回顾":"Annual Review","徐泽伟案":"The Xu Zewei Case","育儿":"Parenting","调试排障":"Debugging","性能优化":"Performance Tuning","网络自由":"Internet Freedom","跨女":"Trans Women","博客":"Blogging","AI":"AI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"General","独立博客":"Personal Blogs","技术服务":"Tech Services","社区论坛":"Community Forums","效率工具":"Productivity Tools","高校出身":"University Ties","WPF专家":"WPF Experts","中国人":"Chinese Bloggers","海外华人":"Overseas Chinese","技术狂人":"Tech Mavericks","已离世":"In Memoriam","归零的博客":"Defunct Blogs"},"de":{"归档":"Archiv","分类":"Kategorien","标签":"Tags","总结":"Zusammenfassung","功劳簿":"Lobbuch","索引":"Inhalt","更早的文章":"Ältere Beiträge »","工具":"Werkzeuge","值得收藏的软件工具清单与热点新闻":"Eine kuratierte Liste empfehlenswerter Software, dazu aktuelle Nachrichten","效率自动化":"Automatisierung","电子阅读":"E-Books","系统工具":"Systemwerkzeuge","远程控制":"Fernzugriff","自动化测试":"Automatisierte Tests","兴趣爱好":"Hobbys","足迹、古诗词、羽毛球、文化生活与书架":"Fußspuren, klassische Gedichte, Badminton, kulturelles Leben und ein Bücherregal","AI 公式":"KI-Formeln","深度学习中的数学公式推导与解析":"Mathematische Formelableitungen im Deep Learning","电影":"Filme","看过的电影与观影感想":"Filme die ich gesehen habe und meine Gedanken","书籍":"Bücher","读过的书与读书笔记":"Gelesene Bücher und meine Notizen","音乐":"Musik","喜欢的音乐与背后故事":"Lieblingsmusik und die Geschichten dahinter","展览":"Ausstellungen","看过的展览与观展笔记":"Ausstellungen, die ich besucht habe, und meine Notizen","社会事件":"Zeitgeschehen","神童悲剧、英年早逝、家庭案件、贪腐大案与安全事故":"Wunderkind-Tragödien, vorzeitig verstorbene Persönlichkeiten, Familiendramen, bestrafte Korruption und öffentliche Sicherheitskatastrophen","伯乐治马":"Bole zähmt die Pferde","戒网瘾黑机构、高考造假与学术不端":"Kriminelle Bootcamps, Gaokao-Betrug und wissenschaftliches Fehlverhalten","方生方死":"Zugleich Entstehen und Vergehen","英年早逝的名人与众生反思":"Zu früh verstorbene Persönlichkeiten und Reflexionen über ihr Leben","涸辙之鲋":"Der Fisch in der trockenen Radspur","岂有斗升之水而活我哉——系统性失职与意外酿成的群体悲剧":"»Hättest du eine Schöpfkelle Wasser für mich?« — Massentragödien durch systemisches Versagen und Unglück","百年之木":"Der hundertjährige Baum","破为牺尊，其断在沟中——文化现象点评和反思":"Zum Opfergefäß geschnitzt oder im Graben liegend — Betrachtungen zu Kulturphänomenen","毛嫱丽姬":"Mao Qiang und Li Ji","鱼见深入，鸟见高飞——从侵害案件到被讲述的人生":"Fische tauchen tief, Vögel fliegen hoch bei ihrem Anblick — von Missbrauchsfällen bis zu Frauenleben, die andere erzählen","爱有所亡":"Die Liebe geht zugrunde","意有所至而爱有所亡——亲密关系与家庭中的悲剧案件":"»Die Absicht erreicht ihr Äußerstes, und die Liebe geht verloren« — tragische Fälle in engen Beziehungen und Familien","混沌之死":"Hunduns Tod","每人只凿一窍，混沌就这样死了——被合力毁掉的普通人":"Jeder schlug nur ein einziges Loch, und Hundun starb — gewöhnliche Menschen, vernichtet von vielen Händen","窃钩者诛":"Wer einen Haken stiehlt, wird getötet","伏法的贪官与反腐大案":"Verurteilte Beamte und wegweisende Korruptionsfälle","膏火自煎":"Das Öl verbrennt sich selbst","被天赋与期望裹挟的人生":"Leben im Griff von Talent und Erwartungen","青春的故事":"Geschichten der Jugend","青春回忆长卷、中二病段子小剧场与柏林地铁笔记":"Ein langes Panorama der Jugenderinnerungen, Chūnibyō-Sketche und Notizen zur Berliner U-Bahn","庄子":"Zhuangzi","《庄子》逐篇读译与寓言笔记":"Kapitelweise Lektüre des Zhuangzi mit Notizen zu den Parabeln","育儿笔记":"Erziehungsnotizen","育儿理念与方法的要点笔记":"Wichtige Notizen zu Erziehungsideen und -methoden","半导体设备":"Halbleiteranlagen","真空、等离子体、RF、CVD 课程笔记与产业动态":"Vorlesungsnotizen zu Vakuum, Plasma, HF und CVD, dazu Branchennews","弹性计算":"Elastisches Computing","并行计算与 MPI 课程笔记，如 Python 并行编程":"Vorlesungsnotizen zu parallelem Rechnen und MPI, etwa parallele Programmierung mit Python","Appium 等自动化测试工具的学习笔记":"Lernnotizen zu Tools für automatisierte Tests wie Appium","视频连接":"Videolinks","视频收藏，含 GTAC 2013 Appium 演讲与 VS Code 官方纪录片":"Videosammlung, u. a. mit dem GTAC-2013-Appium-Vortrag und der offiziellen VS-Code-Dokumentation","设计模式":"Entwurfsmuster","GoF 23 个经典设计模式的 C# 速览与链接":"Kurze C#-Referenz der 23 klassischen GoF-Entwurfsmuster mit Links","SICP（MIT 6.001）":"SICP (MIT 6.001)","MIT 传奇编程课：抽象、递归、高阶函数与解释器构造":"Der legendäre MIT-Programmierkurs: Abstraktion, Rekursion, Funktionen höherer Ordnung und Interpreterbau","CS61A（UC Berkeley）":"CS61A (UC Berkeley)","伯克利的 SICP：Python 重制，三种语言与解释器大作业":"Berkeleys SICP: in Python neu aufgebaut, drei Sprachen und ein Interpreter-Abschlussprojekt","CS 自学指南（csdiy.wiki）":"CS-Selbstlern-Guide (csdiy.wiki)","覆盖数十所名校百余门课的 CS 自学目录，本站软件课程卡的公共出处":"Ein Katalog mit über 100 Kursen von Dutzenden Top-Universitäten — die gemeinsame Quelle der Software-Kurskarten dieser Seite","学习资料":"Lernmaterialien","半导体设备、AI 公式、Python 并行编程与育儿要点":"Halbleiteranlagen, KI-Formeln, parallele Programmierung mit Python und Erziehungsnotizen","生活随笔":"Lebensnotizen","情感与心理":"Gefühle & Psychologie","社会观察":"Gesellschaftsbeobachtungen","技术笔记":"Techniknotizen","读书与思考":"Lesen & Nachdenken","转载":"Reposts","文化生活":"Kulturleben","旅行":"Reisen","公众号旧文":"WeChat-Archiv","反思":"Reflexion","成长":"Wachstum","中央集权":"Zentralismus","互联网":"Internet","人际关系":"Zwischenmenschliches","写作":"Schreiben","前端开发":"Frontend-Entwicklung","历史":"Geschichte","哲学":"Philosophie","伦理":"Ethik","宗教":"Religion","家庭":"Familie","婚姻":"Ehe","心理学":"Psychologie","权力":"Macht","自我":"Selbst","生死":"Leben und Tod","留学":"Auslandsstudium","北欧":"Nordeuropa","东欧":"Osteuropa","战争":"Krieg","教育":"Bildung","职场":"Arbeitsleben","文学":"Literatur","艺术":"Kunst","语言学":"Sprachwissenschaft","年度回顾":"Jahresrückblick","徐泽伟案":"Der Fall Xu Zewei","育儿":"Kindererziehung","调试排障":"Fehlersuche","性能优化":"Performance-Optimierung","网络自由":"Netzfreiheit","跨女":"Transfrauen","博客":"Bloggen","AI":"KI","C#":"C#","前端":"Frontend","后端":"Backend","综合":"Allgemein","独立博客":"Persönliche Blogs","技术服务":"Tech-Dienste","社区论坛":"Community-Foren","效率工具":"Produktivitätstools","高校出身":"Hochschulkontakte","WPF专家":"WPF-Experten","中国人":"Chinesische Blogger","海外华人":"Überseechinesen","技术狂人":"Tech-Mavericks","已离世":"In Memoriam","归零的博客":"Eingestellte Blogs"}};</script>
+    
+<meta name="generator" content="Hexo 7.3.0"></head>
+<body>
+    <!-- 移动端顶栏（桌面端隐藏） -->
+<div class="mobile-header">
+    <button class="mobile-hamburger" id="mobile-hamburger">☰</button>
+    <span class="mobile-title">人须在事上磨</span>
+    <button class="mobile-widgets-btn" id="mobile-widgets-btn" title="小工具" aria-label="打开小工具栏">🧩</button>
+    <button class="mobile-search-btn" id="mobile-search-btn">🔍</button>
+    <a class="mobile-theme-toggle" id="mobile-theme-toggle" title="切换主题" style="cursor:pointer;">
+        <span id="mobile-theme-icon">🌙</span>
+    </a>
+</div>
+<div class="mobile-search-bar" id="mobile-search-bar">
+    <input type="text" id="mobile-search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+    <div class="mobile-search-results" id="mobile-search-results"></div>
+</div>
+<div class="mobile-overlay" id="mobile-overlay"></div>
+    <div class="main-container">
+        <aside class="sidebar-left">
+    <div class="avatar-box">
+        <div class="avatar-wrap" id="avatar-wrap" title="点击换一张">
+            <div class="avatar-letter">G</div>
+            <img class="avatar" id="avatar-img" alt="随机头像">
+        </div>
+        <h2 class="author-name">Nathan Gao</h2>
+        <div class="hitokoto-line" id="hitokoto-line">
+            <div class="hitokoto-text" id="hitokoto-text"></div>
+            <div class="hitokoto-from" id="hitokoto-from"></div>
+        </div>
+    </div>
+
+    <nav class="site-nav">
+        
+            <a href="/poem-daily">
+                <span></span>
+                朝华章
+            </a>
+        
+            <a href="/directory">
+                <span></span>
+                文章
+            </a>
+        
+            <a href="/moments">
+                <span></span>
+                此刻
+            </a>
+        
+            <a href="/recipe">
+                <span></span>
+                食谱
+            </a>
+        
+            <a href="/about">
+                <span></span>
+                关于
+            </a>
+        
+            <a href="/links">
+                <span></span>
+                友链
+            </a>
+        
+            <a href="/wiki">
+                <span></span>
+                Wiki
+            </a>
+        
+            <a href="/settings">
+                <span></span>
+                设置
+            </a>
+        
+    </nav>
+</aside>
+        <main class="content-mid">
+            <article class="post-detail">
+    <header class="post-header">
+        <h1 class="post-title">BBC, CNN 以及ZDF新闻</h1>
+        <div class="post-meta">
+            <span>📅 <span data-i18n="published_on">发布于：</span>2021年02月02日</span>
+            
+                <span>📂 <a class="category-link" href="/categories/wechat-archive/">公众号旧文</a></span>
+            
+            
+        </div>
+    </header>
+
+    <div class="content markdown">
+        
+            <p>BBC</p>
+<p>Music festival and covid: could some events still go ahead this year?</p>
+<p>音乐节和冠状病毒， 今年的活动还会正常进行吗</p>
+<p>There is nothing else quite like a festival</p>
+<p>没有什么比节日更重要的了</p>
+<p>UK festivals, particularly the big ones, are part of what makes you want to do music in the first place.</p>
+<p>英国的音乐节，尤其是大型的，是使你想做音乐的最重要的的原因。</p>
+<p>It doesn’t matter if you don’t know the person next to you, and the person next to you, and the person in front of you.</p>
+<p>你是否认识身边周围的人并不重</p>
+<p>You konw that day, that time, at that festival.</p>
+<p>你知道那天，那个时候，那个节日。</p>
+<p>Coronavirus has devastated the UK’s live events industry.</p>
+<p>冠状病毒摧毁了英国的现场音乐活动。</p>
+<p>In 2020 festival revenues fell by 90%.</p>
+<p>2020年音乐节的收入下降了90％。</p>
+<p>Very early in March it was just all dropping away. And everyone had stopped booking anything.</p>
+<p>在三月初，一切都消失了。每个人都停止预订任何东西。</p>
+<p>No deposits were coming through so there wae no cash.</p>
+<p>没有存款，所以没有现金。</p>
+<p>The cash flow stopped. My business is on hold. You know, there is no income, I’ve had no income. It’s completely on hold, it’s not happening. It’s not happening last year, it’s at the moment, not happening this year.</p>
+<p>现金流停止了。我的生意暂停了。你知道，没有收入，我没有收入。它完全被搁置，没有发生。去年没有发生，现在没有，今年没有发生。</p>
+<p>To be honest I’m not really focusing on whether we get to do festivals. I just want to make sure that my mum makes it through.</p>
+<p>老实说，我并不是真的在关注我们是否参加节庆活动。我只想确保我的妈妈能度过。</p>
+<p>I’d be delighted to play at the festivals if they do go ahead. But I think until there ‘s a proper vaccination programme up and running and we’re some way towards the herd immunity that we used to hear about, then I remain pessimistic.</p>
+<p>如果节日真的举行的话，我将很高兴参加这些节日。但是我认为，除非有一个适当的疫苗接种程序启动并运行。我们要是朝着以前听说过的群体免疫迈进了一步，那我仍然感到悲观。</p>
+<p>A group of MPs are working on a report on how to support the UK’ music festival industry.</p>
+<p>一群国会议员正在研究支持英国音乐节产业的报告。</p>
+<p>Timing is absolutely imperative for this year. Already we’re in the beginning half of the year and some festivals unfortunately won’t be able to go ahead because it’s already too late in terms of planning and geeting those things up and running.</p>
+<p>时间的安排非常重要。我们已经进入了一年的上半年，不幸的是某些节日将无法进行，因为就计划和实施而言已经太迟了。</p>
+<p>This is such a huge industry and such a huge sector employing around 85,000 jobs in the UK alone.</p>
+<p>这是一个巨大的行业，仅在英国就雇用了约85,000个工作岗位。</p>
+<p>So it’s absolutely vital that we get this right for the future of the sector and for the future of music festivals.</p>
+<p>因此，对于行业和音乐节的未来，正确地处理好至关重要。</p>
+<p>Glastonbury festival has already been cancelled this year. But there are calls for measures to help others go ahead.</p>
+<p>格拉斯顿伯里音乐节今年已经取消。但是，人们呼吁采取措施帮助其它活动进行。</p>
+<p>We need government backed insurance. So, corona cancellation insurance. That is absolutely paramount. That is the difference between festival and events organisers having the confidence to move forward and actually get our industry, our own economy, going again.</p>
+<p>我们需要政府支持的保险。因此，新冠取消保险。那绝对是最重要的。那就是节日组织者和活动组织者之间的区别，他们有信心向前迈进，并切实推动我们的行业，我们的经济重新发展。</p>
+<p>The second thing I’d ask for is more financial support, especially for those that have been excluded. And absolutely some kind of road map with what support we’ll have along the way to a date when we can start again. Even if there needs to be a bit of flexibility in that date which is understandable.</p>
+<p>我要求提供的第二件事是更多的财政支持，尤其是对于那些被排除在外的。绝对有某种计划，可以支持我们直到重新开始的时候。即使在那个时候需要一点灵活性，这也是可以理解的。</p>
+<p>Another year without events could have a lasting impact on the sector. I would say as a bare minimum 50% of operators will be gone. And that’s probably being optimistic. You know, it’s been hard for most people to carry on to here. Another summer, I think it’s game over for a lot of people.</p>
+<p>一年没有任何活动可能会对该行业产生持久影响。我要说的是，至少有50％的运营商将消失。这可能是乐观的。您知道的，对于大多数人来说，很难坚持下去。 在另一个夏天，我认为这对很多人来说就结束了。</p>
+<p>I’ve worked for the Levellers, Morcheeba, Muse for 16 years, take that, to mention a few. I kind of like, ran away and joined the circus when I was 21. And it’s been a fantastic ride but then it just… The  floor opened up and it all just disappeared.</p>
+<p>我已经为Muse，Morcheeba和Levellers工作了16年。我离开家，在21岁加入了马戏团。这真是一场奇妙的旅程，但随后……地面打开了，一切都消失了。</p>
+<p>After losing his job he retrained as a gas engineer.</p>
+<p>失业后，他接受了天然气工程师的培训。</p>
+<p>My major focus was I needed to have something to keep my family above water, to pay the mortgage and put food on the table, which has been a scrape.</p>
+<p>我的主要重点是我需要一些东西来维持家人的生活，偿还抵押贷款并将食物放在桌子上，这真是一种磨练。</p>
+<p>We are in regualr dialogue with public health experts to agree a realistic return date for festivals and othes large events, but right now the NHS is under extreme pressure and we must do everything we can to reduce that. Once we are confident we are in a position to explore possible reopening dates, we will be working with organisers to unlock the barriers they face to restarting - including any challenges getting insurance.</p>
+<p>我们正在与公共卫生专家进行定期对话，以商定节日和其他大型活动的现实返回日期，但是现在，NHS承受着巨大的压力，我们必须尽一切努力减少这种情况。一旦我们确信我们有能力确定开放日期，我们将与组织者一起努力，解除他们面临的重新开始的障碍，包括任何获得保险的困难。</p>
+<p><a target="_blank" rel="noopener" href="https://www.bbc.com/news/av/uk-politics-55873714">https://www.bbc.com/news/av/uk-politics-55873714</a></p>
+<p>CNN</p>
+<p>ISA SOARES: A silent chaos fills this ICU ward on the outskirts of Lisbon in Portugal.</p>
+<p>ISA SOARES：在葡萄牙里斯本郊区的这个ICU病房里，一片寂静。</p>
+<p>Here, as patient after patient battle for breath, for life itself, only their heart monitors echo through these walls.</p>
+<p>在这里，随着病人为呼吸而奋斗，为生命本身而奋斗，只有他们的心脏监护仪的声音在回荡。</p>
+<p>For a country that mastered the first wave of COVID-19, this is an alarming sight. An epidemic so ferocious that ICU wards are overwhelmed and nearing capacity. But what is most in need right now is medical staff.</p>
+<p>对于一个承受了第一波COVID-19的国家来说，这真是令人震惊。这种流行病如此凶猛，以至于ICU病房不堪重负，接近容纳人数。但是目前最需要的是医务人员。</p>
+<p>Interpreter: I would love to always have one nurse for six patients. But most times, I have one tending to eight.</p>
+<p>口译员：我很乐意总是有一名护士照顾六个病人。但是大多数时候，一个护士照顾八个病人。</p>
+<p>ISA SOARES: And they, lead nurse DuGoncalves tells us,  are overworked and beyond exhausted. But there is no respite for them yet, as hosputals feel the immense weight of this latest wave.</p>
+<p>首席护士DuGoncalves告诉我们，他们太劳累了，筋疲力尽。但是，对于他们来说，现在还没有喘息的机会，因为医院的工作人员感到最近一波巨浪的重压。</p>
+<p>Interpreter: The hospitals are all overwhelmed and the Casicais Hospital is no exception. We are nearing our limit, if we ‘re not there already. And what we’re seeing is that the services that exist in Portugal are starting to be overrun by this tsunami.</p>
+<p>口译员：医院不堪重负，卡西卡斯医院也不例外。如果我们还没有达到极限，那么我们已经接近极限。我们所看到的是，葡萄牙的现有服务开始受到海啸的影响。</p>
+<p>Across the country, hospitals are struggling to cope with a rapid surge in new cases. With doctors telling CNN they extimate 25% of all new cases have been caused by the variant discovered in the UK. So it’s all hands on deck here, with large military health units being set up in Lisbon and Parto. Even cafeterias are being turned into wards.</p>
+<p>全国各地的医院都在努力应对新病例的迅速增加。医生告诉CNN，他们估计所有新病例中有25％是由在英国发现的变体引起的。因此，在里斯本和帕托成立了大型军事卫生部门。甚至食堂也被变成病房。</p>
+<p>All in a bid to avoid scenes like this. Patients being triaged in lines of ambulances, waiting outside overcrowded hospitals in Lisbon. But as the admissions grow throughout the country, so do the scars they carry, Dr. Gustavo Carona tells me.</p>
+<p>所有这些都是为了避免出现这样的场景。病人被救护车分流，在里斯本拥挤的医院外面等候。但是随着全国各地的许可增加，他们所带来的危险也随之增加，古斯塔沃·卡罗纳博士告诉我。</p>
+<p>We are dealing with the patients suffering in a way that we have never seen before. And it is a very slow disease. It is not like they arrive in the hospital and then they die. They are there for hours, for days.</p>
+<p>遭受痛苦的患者呈现出没有见过的情况。这是一种非常缓慢的疾病。这不是说他们到达医院后死亡。他们在医院待了好几个小时，好几天。</p>
+<p>ISA SOARES : Doctor Carona has been on the front lines of wars in the Middle East and Africa. Bur this, he tells me, isn’t a war.</p>
+<p>ISA SOARES：Carona医生曾经在中东和非洲战争的前线。他告诉我，这不是一场战争。</p>
+<p>It is quite complex to deal with intensive care patients. So you cannot find specialist in a vending machines. And the problem is that people do not understand that there is a limit to our capacity.</p>
+<p>与重症监护患者打交道非常复杂。因此，你无法根据现有资料找到方案。问题是人们不了解我们的能力是有限的。</p>
+<p>Doctors say the messaging out of Portugal has been clear. But many have criticized the government for relaxing measures at Christmas, including allowing families to gather, and for going ahead with presidential elections just days ago, a debate staff at this hospital simply had no time for.</p>
+<p>医生说从葡萄牙传出的消息很清楚。许多人批评政府在圣诞节期间放宽措施，包括允许家庭聚会，以及几天前举行总统选举，这家医院的人员根本没有时间参与。</p>
+<p>Here , there ‘s only a spirit of mission. But the fear is that this will soon fade away, as exhaustion and anxiety begin to set in.</p>
+<p>在这里，只有一种使命感。但是担心的是，随着疲惫和焦虑开始出现，这种感觉很快就会消失。</p>
+<p><a target="_blank" rel="noopener" href="https://edition.cnn.com/videos/world/2021/01/29/portugal-coronavirus-covid-19-crisis-soares-pkg-intl-hnk-vpx.cnn/video/playlists/coronavirus-intl/">https://edition.cnn.com/videos/world/2021/01/29/portugal-coronavirus-covid-19-crisis-soares-pkg-intl-hnk-vpx.cnn/video/playlists/coronavirus-intl/</a></p>
+<p>ZDF</p>
+<h1 id="Impfstoffe-ohne-Patent-produzieren-lassen"><a href="#Impfstoffe-ohne-Patent-produzieren-lassen" class="headerlink" title="Impfstoffe ohne Patent produzieren lassen?"></a>Impfstoffe ohne Patent produzieren lassen?</h1><p>是否可以生产没有专利的疫苗？</p>
+<p>Politisch umstritten, rechtlich eindeutig: Der Staat könnte die von Biontech, Moderna und Astrazeneca entwickelten Impfstoffe auch von anderen Herstellern produzieren lassen.</p>
+<p>政治上有争议，法律上明确：国家可以生产由Biontech，Moderna和Astrazeneca或者其他制造者开发的疫苗。</p>
+<h2 id="Sollen-Andere-Impfstoff-von-Biontech-amp-Co-herstellen"><a href="#Sollen-Andere-Impfstoff-von-Biontech-amp-Co-herstellen" class="headerlink" title="Sollen Andere Impfstoff von Biontech &amp; Co. herstellen?"></a>Sollen Andere Impfstoff von Biontech &amp; Co. herstellen?</h2><p>其他人应该从Biontech＆Co.生产疫苗吗？</p>
+<p>Das ist rechtlich problematisch, da solche pharmazeutischen Produkte von Patenten geschützt werden. Erforschung und Entwicklung von Impfstoffen sind sehr aufwendig, teuer und mit großen wirtschaftlichen Risiken verbunden.</p>
+<p>这在法律上是有问题的，因为这种药品受专利保护。疫苗的研究和开发非常复杂，昂贵且具有巨大的经济风险。</p>
+<p>Patente sollen einen wirtschaftlichen Anreiz zur Entwicklung bieten, indem sie dem Pharmaunternehmen die spätere wirtschaftliche Nutzung garantieren. So kann das Unternehmen seine millionenschweren Investitionen kompensieren und zusätzlich Gewinne erwirtschaften.</p>
+<p>专利旨在通过保证制药公司随后的经济使用为发展提供经济动力。这样，公司可以抵消其数百万美元的投资并产生额外的利润。</p>
+<p>Deshalb widerspricht der Vorschlag aus der Politik den Grundsätzen des Patentrechts. Rein rechtlich wäre es wegen der besonderen Corona-Lage aber tatsächlich möglich, dass ein Impfstoff auch von anderen Herstellern produziert wird.</p>
+<p>因此，政治提议与专利法原则相矛盾。从纯粹的法律角度来看，由于特殊的新冠情况，实际上有可能由其他制造商生产疫苗。</p>
+<h2 id="Grundlage-ist-das-Infektionsschutzgesetz"><a href="#Grundlage-ist-das-Infektionsschutzgesetz" class="headerlink" title="Grundlage ist das Infektionsschutzgesetz"></a>Grundlage ist das Infektionsschutzgesetz</h2><p>基础是《感染保护法》</p>
+<p>Grundlage dafür ist das Ende 2020 geänderte Infektionsschutzgesetz. Darin heißt es: Das Bundesgesundheitsministerium wird im Rahmen der epidemischen Lage von nationaler Tragweite ermächtigt, nach § 13 Absatz 1 des Patentgesetzes anzuordnen, dass eine Erfindung (…) im Interesse der öffentlichen Wohlfahrt (…) benutzt werden soll.</p>
+<p>其基础是《感染保护法》，该法于2020年底进行了修订：在国家范围内的流行病情况下，根据专利法第13条第（1）款，联邦卫生部有权下令发明 （…）出于公众公益（…）而被使用。</p>
+<p>Während der Corona-Pandemie kann das Bundesgesundheitsministerium anordnen, dass Medikamente und Impfstoffe auch gegen den Willen des Patentinhabers hergestellt werden.Der Staat würde dann sozusagen anstelle des Patentinhabers für einen begrenzten Zeitraum Lizenzen an andere Pharmaunternehmen erteilen.</p>
+<p>在新冠大流行期间，联邦卫生部可以违背专利持有人的意愿制造药物和疫苗。因此，州政府可以将许可证授予其他制药公司一段时间，不必考虑专利持有人。</p>
+<p>Dafür müsste der Staat dann aber auch angemessen bezahlen: Die übliche Lizenzspanne, in der die überwiegende Mehrzahl der pharmazeutischen Produkte bezahlt wird, liege bei fünf bis 15 Prozent des Umsatzes, sagt der Münchner Patentanwalt Wolfgang Weiß.</p>
+<p>慕尼黑的专利律师沃尔夫冈·魏斯（WolfgangWeiß）说，州政府必须为此支付适当的费用：通常的许可保证金（占绝大部分药品的价格）是销售额的5％到15％。</p>
+<h2 id="Impfstoff-Herstellung-notfalls-uber-eine-Zwangslizenz"><a href="#Impfstoff-Herstellung-notfalls-uber-eine-Zwangslizenz" class="headerlink" title="Impfstoff-Herstellung notfalls über eine Zwangslizenz"></a>Impfstoff-Herstellung notfalls über eine Zwangslizenz</h2><p>必要时通过强制许可生产疫苗</p>
+<p>Ein anderer Weg, wie der Staat die Impfstoff-Herstellung juristisch in die Hand nehmen könnte, ist die so genannte Zwangslizenz. Diese kann von einem Patentgericht erteilt werden, wenn ein öffentliches Interesse vorliegt. Außerdem müssen vorher Verhandlungen über die Lizenzierung stattgefunden haben, die zu keinem Ergebnis geführt haben. Erst dann darf das zuständige Bundespatentgericht überhaupt entscheiden.</p>
+<p>国家可以合法地控制疫苗生产的另一种方式是所谓的强制许可。如果有公共利益，可以由专利法院批准。此外，必须事先进行有关许可的谈判，一般来说这不会有任何结果。只有这样之后，主管的联邦专利法院才能做出裁决。</p>
+<p>Dieser Weg ist wesentlich aufwendiger und langwieriger als die Anordnung des Bundesgesundheitsministeriums. 2016 hatte das Bundespatentgericht erstmals eine solche Zwangslizenz angeordnet; damals ging es um die Produktion eines HIV-Medikaments.</p>
+<p>这条道路比联邦卫生部的命令复杂得多，而且漫长。2016年，联邦专利法院首次下令强制许可；那时是关于艾滋病毒药物的生产。</p>
+<h2 id="Jens-Spahn-Das-Vertrauen-in-den-Impfstoff-ist-wichtig"><a href="#Jens-Spahn-Das-Vertrauen-in-den-Impfstoff-ist-wichtig" class="headerlink" title="Jens Spahn: Das Vertrauen in den Impfstoff ist wichtig"></a>Jens Spahn: Das Vertrauen in den Impfstoff ist wichtig</h2><p>Abgesehen von den juristische Fragestellungen müsste sich die Politik auch erst einmal entscheiden, ob die derzeitige Lage es wirklich erfordert, die Patente der Impfstoffentwickler zu übergehen. Bundesgesundheitsminister Spahn hält bislang wenig davon. Im vergangenen Dezember hatte er gesagt:</p>
+<p>Jens Spahn：对疫苗的信任很重要</p>
+<p>除了法律问题之外，政客们还必须首先决定当前的情况是否真的有必要忽略疫苗开发者的专利。到目前为止，联邦卫生部长Spahn对此几乎没有考虑。去年十二月，他说：</p>
+<blockquote>
+<p>Gerade für das Vertrauen in den Impfstoff ist es doch wichtig, dass wir alle Qualitätsanforderungen einhalten.</p>
+</blockquote>
+<p>为了对疫苗充满信心，我们必须遵守所有质量要求，这一点很重要。</p>
+<p>Jens Spahn</p>
+<p><a target="_blank" rel="noopener" href="https://www.zdf.de/nachrichten/politik/corona-staat-impfstoffe-patent-produktion-100.html">https://www.zdf.de/nachrichten/politik/corona-staat-impfstoffe-patent-produktion-100.html</a></p>
+
+        
+    </div>
+</article>
+
+
+
+<nav class="post-nav">
+    
+    <a class="post-nav-item post-nav-prev" href="/post/2021-2-1-%E8%AF%BB%E6%B2%89%E6%B2%A6.html">
+        <span class="post-nav-direction">&larr; 上一篇</span>
+        <span class="post-nav-title">读沉沦</span>
+    </a>
+    
+    
+    <a class="post-nav-item post-nav-next" href="/post/%E5%86%8D%E8%AE%BA%E7%94%9F%E6%AD%BB-4.html">
+        <span class="post-nav-direction">下一篇 &rarr;</span>
+        <span class="post-nav-title">再论生死（四）</span>
+    </a>
+    
+</nav>
+
+
+
+
+<section class="comments-section">
+    <h2 data-i18n="comments">评论</h2>
+    <div id="gitalk-container"></div>
+    
+<script src="/js/gitalk.min.js"></script>
+
+    <script>
+    (function () {
+        var legacy = {"/post/九月过半.html":"/post/2026/9/九月过半.html","/post/年终总结-2025年的年终总结.html":"/post/年终总结/2025年的年终总结.html"};
+        var path = decodeURI(window.location.pathname);
+        var gitalk = new Gitalk({
+            clientID: 'Ov23liUMUoQLKTPswJDK',
+            clientSecret: 'c46b751f5cbe796f506b01288d1c07f0446a45ef',
+            repo: 'blog-comments',
+            owner: 'ZebinGao',
+            admin: ["ZebinGao"],
+            id: legacy[path] || path, // 文章挪过目录时用老 id 匹配老 issue
+            distractionFreeMode: false,
+            proxy: 'https://cors.isomorphic-git.org/https://github.com/login/oauth/access_token'
+        });
+        gitalk.render('gitalk-container');
+    })();
+    </script>
+</section>
+
+        </main>
+        <aside class="sidebar-right">
+
+    <div class="widget search-widget">
+        <h3 data-i18n="search">搜索</h3>
+        <div class="search-box">
+            <input type="text" id="search-input" data-i18n-placeholder="search_placeholder" placeholder="搜索文章..." autocomplete="off">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+
+    
+        <div class="widget toc-widget">
+            <h3><i class="iconfont icon-list"></i> <span data-i18n="toc">文章目录</span></h3>
+            <div class="toc-content">
+                <ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#Impfstoffe-ohne-Patent-produzieren-lassen"><span class="toc-text">Impfstoffe ohne Patent produzieren lassen?</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#Sollen-Andere-Impfstoff-von-Biontech-amp-Co-herstellen"><span class="toc-text">Sollen Andere Impfstoff von Biontech &amp; Co. herstellen?</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Grundlage-ist-das-Infektionsschutzgesetz"><span class="toc-text">Grundlage ist das Infektionsschutzgesetz</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Impfstoff-Herstellung-notfalls-uber-eine-Zwangslizenz"><span class="toc-text">Impfstoff-Herstellung notfalls über eine Zwangslizenz</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#Jens-Spahn-Das-Vertrauen-in-den-Impfstoff-ist-wichtig"><span class="toc-text">Jens Spahn: Das Vertrauen in den Impfstoff ist wichtig</span></a></li></ol></li></ol>
+            </div>
+        </div>
+    
+
+    <div class="widget tags-widget">
+        <h3><i class="iconfont icon-tags"></i> <span data-i18n="hot_tags">热门标签</span></h3>
+        <div class="tags-cloud">
+            <a href="/tags/growth/" style="font-size: 20px;">成长</a> <a href="/tags/self/" style="font-size: 19px;">自我</a> <a href="/tags/reflection/" style="font-size: 19px;">反思</a> <a href="/tags/study-abroad/" style="font-size: 18px;">留学</a> <a href="/tags/marriage/" style="font-size: 17px;">婚姻</a> <a href="/tags/writing/" style="font-size: 16px;">写作</a> <a href="/tags/ethics/" style="font-size: 15px;">伦理</a> <a href="/tags/literature/" style="font-size: 14px;">文学</a> <a href="/tags/philosophy/" style="font-size: 13px;">哲学</a> <a href="/tags/career/" style="font-size: 12px;">职场</a>
+        </div>
+    </div>
+
+    <div class="widget calendar-widget">
+        <h3><i class="iconfont icon-calendar"></i> <span data-i18n="calendar">日历</span></h3>
+        <div class="calendar-container">
+            <div class="calendar-header">
+                <span class="month" id="calendar-month"></span>
+            </div>
+            <div class="calendar-days">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+            </div>
+        </div>
+    </div>
+
+    <div class="widget clock-widget">
+        <h3><span data-i18n="clock">世界时钟</span></h3>
+        <div class="clock-box">
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="berlin">柏林</span>
+                    <span class="clock-time" data-tz="Europe/Berlin">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Europe/Berlin"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="beijing">北京</span>
+                    <span class="clock-time" data-tz="Asia/Shanghai">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="Asia/Shanghai"></div>
+            </div>
+            <div class="clock-city-block">
+                <div class="clock-row">
+                    <span class="clock-city" data-i18n="newyork">纽约</span>
+                    <span class="clock-time" data-tz="America/New_York">--:--</span>
+                </div>
+                <div class="clock-sub" data-tz="America/New_York"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="widget weather-widget">
+        <h3><span data-i18n="weather">天气</span></h3>
+        <div class="weather-box" id="weather-box">
+            <div class="weather-loading">获取中…</div>
+        </div>
+    </div>
+
+    <div class="widget stock-widget">
+        <h3><span data-i18n="stock">行情</span></h3>
+        <div class="stock-box" id="stock-box">
+            <div class="stock-row" data-secid="sh000001">
+                <span class="stock-name" data-i18n="sse">上证指数</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh688836">
+                <span class="stock-name" data-i18n="unitree">宇树科技</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="hk02513">
+                <span class="stock-name" data-i18n="zhipu">智谱</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh600104">
+                <span class="stock-name" data-i18n="saic">上汽集团</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-row" data-secid="sh603259">
+                <span class="stock-name" data-i18n="wuxi">药明康德</span>
+                <span class="stock-price">--</span>
+                <span class="stock-chg">--</span>
+            </div>
+            <div class="stock-foot" id="stock-foot">
+                <span id="stock-time"></span>
+                <button class="stock-refresh" id="stock-refresh" type="button" title="刷新行情">↻</button>
+            </div>
+        </div>
+    </div>
+</aside>
+    </div>
+    <!-- ── 页脚：运行天数 · 总浏览量 · Powered by ──────────────────────
+ * 运行天数：前端用 theme.footer.since 实时算，静态站无需重新构建；
+ * 总浏览量：不蒜子计数（busuanzi.ibruce.info），从挂上脚本那天从 0 起数；
+ *   服务挂了时整段自动隐藏，页脚退化为「运行天数 • Powered by」。
+ * 改建站日期：themes/Zebin-Theme/_config.yml 里的 footer.since
+ -->
+<footer class="site-footer">
+    <span><span data-i18n="footer_run_prefix">网站运行</span> <span id="footer-days">…</span> <span data-i18n="footer_days_unit">天</span></span><span id="busuanzi_container_site_pv" style="display:none">&nbsp;•&nbsp;<span data-i18n="footer_views_prefix">总浏览量</span> <span id="busuanzi_value_site_pv"></span> <span data-i18n="footer_views_unit">次</span></span><span>&nbsp;•&nbsp;Powered by <a href="https://hexo.io" target="_blank" rel="noopener">Hexo</a></span>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+<script>
+(function () {
+    var since = new Date('2025-06-29');
+    var el = document.getElementById('footer-days');
+    if (el && !isNaN(since.getTime())) {
+        el.textContent = Math.max(0, Math.floor((Date.now() - since.getTime()) / 86400000));
+    }
+})();
+</script>
+
+    <script>window.__i18n_default = "de";</script>
+    <script>
+    // 全局字体加载：从 localStorage 读取并立即应用，避免闪烁
+    (function(){
+        var fontMap = {
+            'kai': '"KaiTi", "STKaiti", "Kaiti SC", serif',
+            'huninn': '"Huninn", sans-serif',
+            'longchang': '"Long Cang", cursive',
+            'mashanzheng': '"Ma Shan Zheng", cursive',
+            'klee': '"Klee One", serif',
+            'lxgw': '"LXGW WenKai", serif',
+            'notoserif': '"Noto Serif SC", "PingFang SC", serif'
+        };
+        var f = localStorage.getItem('font');
+        if (f && f !== 'default' && fontMap[f]) {
+            document.documentElement.style.setProperty('--font-main', fontMap[f]);
+        }
+        var fs = localStorage.getItem('fontsize');
+        if (fs && fs !== '16') {
+            document.documentElement.style.setProperty('--font-size', fs + 'px');
+        }
+        // 色调加载
+        var tonePresets = {
+            'rose':   { accent: '#f0849a', rgb: '240, 132, 154',  accentDark: '#d84b6b', rgbDark: '216, 75, 107' },
+            'blue':   { accent: '#60a5fa', rgb: '96, 165, 250',   accentDark: '#3b82f6', rgbDark: '59, 130, 246' },
+            'purple': { accent: '#a78bfa', rgb: '167, 139, 250',  accentDark: '#8b5cf6', rgbDark: '139, 92, 246' },
+            'orange': { accent: '#fbbf24', rgb: '251, 191, 36',   accentDark: '#f59e0b', rgbDark: '245, 158, 11' },
+            'teal':   { accent: '#22d3ee', rgb: '34, 211, 238',   accentDark: '#06b6d4', rgbDark: '6, 182, 212' }
+        };
+        var t = localStorage.getItem('tone');
+        if (t && t !== 'rose' && tonePresets[t]) {
+            var p = tonePresets[t];
+            var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            document.documentElement.style.setProperty('--accent', isDark ? p.accentDark : p.accent);
+            document.documentElement.style.setProperty('--accent-rgb', isDark ? p.rgbDark : p.rgb);
+        }
+    })();
+    </script>
+    
+<script src="/js/theme-toggle.js"></script>
+
+    
+<script src="/js/calendar.js"></script>
+
+    
+<script src="/js/weather.js"></script>
+
+    
+<script src="/js/clock.js"></script>
+
+    
+<script src="/js/stock.js"></script>
+
+    
+<script src="/js/hitokoto.js"></script>
+
+    
+<script src="/js/avatar.js"></script>
+
+    
+<script src="/js/search.js"></script>
+
+    
+<script src="/js/mobile.js"></script>
+
+    
+<script src="/js/widgets.js"></script>
+
+    
+<script src="/js/i18n.js"></script>
+
+    
+<script src="/js/post-tools.js"></script>
+
+    
+<script src="/js/pet-chat.js"></script>
+
+    <script>
+/* kramed 渲染器把 $$..$$ 输出成 <script type="math/tex">（MathJax 风格），
+   KaTeX auto-render 不识别这类标签（默认忽略 script），显示公式会整体不可见。
+   这里在 auto-render 运行前把它们转回 $$..$$ / $..$ 文本节点。 */
+(function () {
+    var nodes = document.querySelectorAll('script[type="math/tex; mode=display"], script[type="math/tex"]');
+    for (var i = 0; i < nodes.length; i++) {
+        var el = nodes[i];
+        var isDisplay = (el.getAttribute('type') || '').indexOf('mode=display') > -1;
+        var wrap = document.createElement(isDisplay ? 'div' : 'span');
+        var d = isDisplay ? '$$' : '$';
+        wrap.textContent = d + el.textContent + d;
+        el.parentNode.replaceChild(wrap, el);
+    }
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true},{left: '$', right: '$', display: false}]});"></script>
+    
+    
+    
+    
+    
+</body>
+</html>

@@ -1,51 +1,51 @@
 {
   "site": "人须在事上磨",
   "url": "https://www.zebin-yue.top",
-  "generatedAt": "2026-12-30T01:38:07.641Z",
-  "posts": 633,
+  "generatedAt": "2026-12-30T04:30:12.768Z",
+  "posts": 1082,
   "encrypted": 26,
-  "totalWords": 1552590,
-  "readingTimeMinutes": 3881,
+  "totalWords": 2019544,
+  "readingTimeMinutes": 5049,
   "byYear": [
     {
       "year": 2026,
-      "posts": 221,
-      "words": 595776
+      "posts": 225,
+      "words": 605701
     },
     {
       "year": 2025,
-      "posts": 55,
-      "words": 146964
+      "posts": 69,
+      "words": 157215
     },
     {
       "year": 2024,
-      "posts": 59,
-      "words": 101773
+      "posts": 69,
+      "words": 110013
     },
     {
       "year": 2023,
-      "posts": 56,
-      "words": 126989
+      "posts": 68,
+      "words": 136141
     },
     {
       "year": 2022,
-      "posts": 49,
-      "words": 122620
+      "posts": 64,
+      "words": 138082
     },
     {
       "year": 2021,
-      "posts": 41,
-      "words": 55012
+      "posts": 150,
+      "words": 229446
     },
     {
       "year": 2020,
-      "posts": 55,
-      "words": 106351
+      "posts": 242,
+      "words": 271741
     },
     {
       "year": 2019,
-      "posts": 22,
-      "words": 52127
+      "posts": 105,
+      "words": 118528
     },
     {
       "year": 2018,
@@ -54,8 +54,8 @@
     },
     {
       "year": 2017,
-      "posts": 11,
-      "words": 48026
+      "posts": 26,
+      "words": 55725
     },
     {
       "year": 2016,
@@ -109,6 +109,11 @@
     }
   ],
   "byCategory": [
+    {
+      "name": "公众号旧文",
+      "posts": 449,
+      "words": 466954
+    },
     {
       "name": "转载",
       "posts": 124,
