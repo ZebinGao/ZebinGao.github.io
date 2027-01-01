@@ -32,16 +32,28 @@
         if (e.key === 'Escape' || e.keyCode === 27) closeLightbox();
     });
 
-    var contentImgs = document.querySelectorAll('.content.markdown img');
-    for (var i = 0; i < contentImgs.length; i++) {
-        (function (img) {
-            if (img.parentElement && img.parentElement.tagName === 'A') return;
-            img.style.cursor = 'zoom-in';
-            img.addEventListener('click', function () {
-                openLightbox(img.currentSrc || img.src, img.alt);
-            });
-        })(contentImgs[i]);
+    // 给正文里的 <img> 绑点击放大。绑过的记一个 data 属性，重复调用不会绑两遍
+    function bindLightbox() {
+        var contentImgs = document.querySelectorAll('.content.markdown img');
+        for (var i = 0; i < contentImgs.length; i++) {
+            (function (img) {
+                if (img.parentElement && img.parentElement.tagName === 'A') return;
+                if (img.hasAttribute('data-lightbox')) return;
+                img.setAttribute('data-lightbox', '');
+                img.style.cursor = 'zoom-in';
+                img.addEventListener('click', function () {
+                    openLightbox(img.currentSrc || img.src, img.alt);
+                });
+            })(contentImgs[i]);
+        }
     }
+    bindLightbox();
+
+    // 加密页（hexo-blog-encrypt）的正文是访客输完密码后才换进页面的，那时上面的脚本已经跑过，
+    // 所以插件解密完成时会往 window 上派发 hexo-blog-decrypt 事件，听到以后再绑一遍
+    window.addEventListener('hexo-blog-decrypt', function () {
+        bindLightbox();
+    });
 
     // ============ 2. 代码块一键复制 ============
     var codeBlocks = document.querySelectorAll('.content.markdown figure.highlight');

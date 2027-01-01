@@ -1842,6 +1842,42 @@ a.movie-item:hover {
 }
 
 /* =========================================================
+   说说配图（wiki/青春的故事/说说/ 各年份页）
+   页面由 to-wiki.mjs 生成：条目下 <span class="ss-pics"> 里一串懒加载的 <img>。
+   三张起（ss-many）每行三格、裁成方格（居中裁切，点开灯箱看全图）；两张的按原比例缩到 240px 高；
+   单张的（ss-one）缩到 360px 高。长边不到 300 的小图（ss-small）不裁切：多图里占同样大的格子、留白显示，
+   一两张的按原尺寸。加载前靠 width/height 属性占位，滚动时不跳动
+========================================================= */
+.ss-pics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 2px;
+}
+.ss-pics img {
+    max-width: 100%;
+    max-height: 240px;
+    width: auto;
+    border-radius: 6px;
+    background: var(--border-color); /* 懒加载占位 */
+}
+.ss-pics.ss-one img {
+    max-height: 360px;
+}
+.ss-pics.ss-many img {
+    width: calc((100% - 12px) / 3);
+    max-height: none;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.ss-pics.ss-many img.ss-small {
+    object-fit: contain; /* 格子一样大，只是不裁 */
+}
+.ss-pics:not(.ss-many) img.ss-small {
+    max-height: 360px;
+}
+
+/* =========================================================
    文章内代码高亮 (Highlight.js) 深度美化
 ========================================================= */
 /* 整体代码外框 */
