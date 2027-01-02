@@ -122,7 +122,7 @@
     <div class="content markdown">
         
             <p>问题如下，子项目拷贝到别的路径下面，就找不到引用文件了。即使重新加载，就在当前目录下也不行。</p>
-<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image.webp" alt="Visual Studio解决方案资源管理器展示单元测试项目引用"></p>
 <p>先说结论，用notepad打开项目文件，拉到最下面可以发现预编译失败导致的。更准确地说，因为之前的路径不存在。</p>
 <p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-1.webp" alt="Visual Studio项目文件中NuGet包缺失的报错提示"></p>
 <p>补充知识：在vs 中禁用nuget包的源代码管理。对于加入源代码管理如TFS的解决方案，当使用nuget获取包时，下载的包并没有自动从源代码管理中排除，导致包（packages文件夹）会一同上传到服务器。若要排除nuget包的源代码管理，须在 解决方案同级目录下建立 .nuget 文件夹，并在其中创建 nuget.config 配置文件，在文件中设置 disableSourceControlIntegration 为 true，形如：</p>

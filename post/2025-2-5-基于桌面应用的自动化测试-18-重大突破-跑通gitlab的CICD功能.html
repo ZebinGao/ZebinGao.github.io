@@ -126,12 +126,12 @@
 <p>具体要解决以下几个问题，首先是极狐lab的实名验证问题，解决办法是使用魔法使用全球版的GitLab。说到这点，刚被deepseek点燃的国产热情，又被垃圾的极狐浇灭了。</p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-1.webp" alt="GitLab流水线因身份验证未通过而运行失败的报错截图"></p>
 <p>无法发送验证码，也无法用信用卡验证</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-2.webp" alt="GitLab安全验证页面要求用户输入手机号接收验证码"></p>
 <p>更让人无语的是，我设置了双重验证，也无济于事。</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-3.webp" alt="极狐GitLab用户设置页面显示双重身份验证已启用"></p>
 <p>没有办法只能重新使用全球版的gitlab，需要做的额外工作就是，在本地的runner上进行注册。注册成功之后，就可以了。</p>
 <p>需要注意的是，新注册的runner，可能会覆盖原先builds下面的所有文件。如果需要分开使用，可能需要修改路径，这也是意外的发现吧。具体的配置写在config.toml文件里。这里的路径需要相对应文件所在的位置。</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-4.webp" alt="GitLab CI配置调用PowerShell脚本及文件目录截图"></p>
 <p>最为关键的是不能忘记使用本地的runner，办法是使用标签，tags。这真是一个令人满意的结果啊！但还是有一点乱码，对比本地运行powershell的结果来看：</p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-5.webp" alt="GitLab CI执行PowerShell脚本显示文件目录和创建文本文件的终端输出截图"></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-6.webp" alt="PowerShell窗口显示GitLab Runner构建目录下的文件列表"></p>
@@ -147,13 +147,13 @@
 <p>这一方法背后的逻辑，还是使用了Windows操作系统的快捷键。Alt+Space是一个常用的快捷键组合，用于打开当前活动窗口的系统菜单。这个菜单通常包含最小化、最大化、恢复、移动、大小调整、关闭等选项。</p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image.webp" alt="展示GitLab Runner执行PowerShell脚本创建文件并成功的日志截图"></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-1.webp" alt="GitLab流水线因身份验证未通过而运行失败的报错截图"></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-2.webp" alt="GitLab安全验证页面要求用户输入手机号接收验证码"></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-3.webp" alt="极狐GitLab用户设置页面显示双重身份验证已启用"></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-4.webp" alt="GitLab CI配置调用PowerShell脚本及文件目录截图"></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-9.webp" alt="GitLab Runner执行PowerShell脚本创建文件并显示目录列表"></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-10.webp" alt="PowerShell终端显示GitLab Runner构建目录下的项目文件列表"></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-11.webp" alt="GitLab Runner配置文件截图展示shell和编码设置"></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-12.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-12.webp" alt="Selenium自动化测试报错截图，显示元素定位失败的异常堆栈信息"></p>
 
         
     </div>

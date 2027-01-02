@@ -125,7 +125,7 @@
 <p>鼠标右键选择，Git GUI Here，弹出对话框，选择 Clone Existing Repository。复制从gitlab网页拷贝的源地址，选择目标文件夹，点击clone就可以了。</p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image.webp" alt="Git GUI界面展示克隆现有仓库的设置选项"></p>
 <p>打开GitExtensions，选择MyProject</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-1.webp" alt="Git Extensions软件主界面显示最近使用的版本库列表"></p>
 <p>打开cs文件进行修改，需要注意的是，bin和obj文件夹内的内容是不需要版本控制的。这里有个非常令人头疼的问题，花了我近乎两个小时才解决，一遍又一遍在控制面板下的Credential Manager里面，把存储的登录的凭证改了又删，删了又重新添加。现在把原因贴在下面：</p>
 <p><strong>HTTP Basic 认证失败：GitLab 已不再支持直接使用账号密码进行 Git 操作（2021 年 8 月起生效），必须使用 Personal Access Token (PAT) 或 SSH 密钥。**</strong>(<strong><strong>deepseek</strong></strong>的回答<strong>**)</strong></p>
 <p>解决办法我是用百度ai一步步摸索出来的。因为我之前已经添加了ssh密钥，问题就是如何使用了。详细步骤如下，gitlabb是远程仓库的名称，我自己起的。使用了两个指令，git remote –v，git remote set-url。</p>
@@ -147,7 +147,7 @@
 <p>处理合并请求，明日继续。</p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-9.webp" alt="GitLab新建合并请求页面，从branch1合并到master"></p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image.webp" alt="Git GUI界面展示克隆现有仓库的设置选项"></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-1.webp" alt="Git Extensions软件主界面显示最近使用的版本库列表"></p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-2.webp" alt="Git命令行界面展示远程仓库地址修改及代码推送过程"></p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-3.webp" alt="IDEA中Git远程仓库配置界面显示GitLab地址"></p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-4.webp" alt="IDEA中Git检出远程分支gitlab/main的弹窗界面"></p>

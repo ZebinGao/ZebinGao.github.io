@@ -123,7 +123,7 @@
         
             <p>主要的 WPF 编程模型是通过托管代码提供的。在 WPF 的早期设计阶段，关于系统的托管组件和非托管组件之间的界限到底该划在哪里，曾有过诸多争论。CLR（公共语言运行时）提供了许多能让开发变得更高效、更健壮的功能（包括内存管理、错误处理、通用类型系统等），但这些功能也是有性能代价的。</p>
 <p>图中的红色部分（PresentationFramework、PresentationCore 和 milcore）是 WPF 的核心代码部分。其中，只有一个是非托管组件——milcore。Milcore 是使用非托管代码编写的，目的是为了实现与 DirectX 的紧密集成。WPF 中的所有显示渲染都是通过 DirectX 引擎完成的，从而实现了高效的硬件和软件渲染。此外，WPF 还需要对内存和执行流程进行极其精细的控制。milcore 中的组合引擎（composition engine）对性能极其敏感，因此必须放弃 CLR 的许多优势来换取极致的性能。</p>
-<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image.webp" alt=""></p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image.webp" alt="Windows系统架构分层示意图，展示从内核到应用框架的层级关系"></p>
 <p>托管代码（Managed Code）<strong>是指在运行期间由</strong>公共语言运行时（CLR，Common Language Runtime）全面接管、监控和执行的代码。在 .NET生态中（比如您经常使用的 C#），您编写的代码几乎全是托管代码。</p>
 <p><strong>线程 System.Threading.DispatcherObject</strong></p>
 <p>WPF 中的大多数对象都派生自 <code>**DispatcherObject**</code>，它为处理并发和多线程提供了基础结构。WPF 基于由调度程序（dispatcher）实现的消息传递系统。这与大家熟悉的 Win32 消息泵（message pump）的工作原理非常相似；事实上，WPF 调度程序正是使用 User32 消息来执行跨线程调用的。</p>
@@ -140,7 +140,7 @@
 <p>该属性系统还提供了属性值的<strong>稀疏存储（sparse storage）</strong>功能。因为对象可能拥有几十个（甚至上百个）属性，而大部分值都处于默认状态（如继承而来、由样式设置等），所以不需要在对象的每个实例上都完整地分配所有属性的内存开销。</p>
 <p>该属性系统的最后一个新特性是<strong>附加属性（attached properties）</strong>的概念。WPF 元素建立在组合和组件重用的原则之上。通常情况下，某些容器元素（比如<code>Grid</code>布局元素）需要子元素提供额外的数据来控制其行为（比如行/列信息）。系统并没有将所有这些属性与每个元素强行关联，而是允许任何对象为其他任何对象提供属性定义。这类似于 JavaScript 中的 “expando”（动态扩展对象）特性。</p>
 <p><strong>渲染 System.Windows.Media.Visual</strong></p>
-<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image-1.webp" alt="左右两侧树状结构通过中间红色箭头进行数据转换或映射"></p>
 <p>定义好底层系统后，下一步就是将像素绘制到屏幕上。<code>**Visual**</code>类提供了构建可视化对象树的功能，树中的每个对象都可以选择性地包含绘制指令，以及说明如何渲染这些指令的元数据（例如裁剪、坐标变换等）。<code>Visual</code>被设计得极其轻量和灵活，因此它的大多数功能都没有暴露为公开的 API，而是严重依赖受保护的（protected）回调函数。</p>
 <p><code>Visual</code>实际上是WPF 组合系统（composition system）的真正入口点。它是托管 API 与非托管的 <code>milcore</code>这两个子系统之间的桥梁。</p>
 <p>WPF 通过遍历由 <code>milcore</code>管理的非托管数据结构来显示数据。这些被称为“组合节点（composition nodes）”的结构，代表了一棵分层的显示树，树的每个节点上都附带有渲染指令。如（原图）右侧所示，这棵底层的树只能通过消息传递协议来访问。</p>
@@ -179,8 +179,8 @@
 <p>WPF 的设计初衷是让您能够创建动态的、数据驱动的展现系统。系统中的每一个部分都旨在通过“属性集（property sets）”来创建对象并驱动其行为。数据绑定是该系统的基石，并且被深度集成到了每一层架构之中。</p>
 <p>传统的应用程序通常是先创建好显示界面，然后再把界面绑定到某些数据上。而在WPF 中，关于控件的一切、界面的每一个显示细节，本质上都是由某种形式的数据绑定生成的。例如，按钮内部显示的文本，实际上是通过在按钮内部动态创建一个组合控件，并将其显示内容绑定到按钮自身的<code>Content</code>属性上来实现的。</p>
 <p>当您刚开始开发基于 WPF 的应用程序时，您应该会感到非常熟悉。您可以像以往在使用 Windows Forms 或 ASP.NET 时那样，以几乎相同的方式去设置属性、使用对象和进行数据绑定。但是，随着对 WPF 架构更深入的探究，您会发现它为您打开了一扇大门，让您能够创建出极其丰富、且在骨子里真正将“数据”作为核心驱动力的现代应用程序。</p>
-<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image.webp" alt=""></p>
-<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image.webp" alt="Windows系统架构分层示意图，展示从内核到应用框架的层级关系"></p>
+<p><img src="/img/posts/2026-2-27-数据驱动的WPF架构/image-1.webp" alt="左右两侧树状结构通过中间红色箭头进行数据转换或映射"></p>
 
         
     </div>
