@@ -258,6 +258,11 @@ body {
     .wiki-articles {
         grid-template-columns: 1fr;
     }
+
+    /* 说说年份页里的月份卡片：一年最多 12 张，卡片小，手机端保持两列 */
+    .wiki-articles.ss-months {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 /* --- 首页文章卡片样式 --- */
@@ -1842,7 +1847,7 @@ a.movie-item:hover {
 }
 
 /* =========================================================
-   说说配图（wiki/青春的故事/说说/ 各年份页）
+   说说配图（wiki/青春的故事/说说/ 各年份页、月份页）
    页面由 to-wiki.mjs 生成：条目下 <span class="ss-pics"> 里一串懒加载的 <img>。
    三张起（ss-many）每行三格、裁成方格（居中裁切，点开灯箱看全图）；两张的按原比例缩到 240px 高；
    单张的（ss-one）缩到 360px 高。长边不到 300 的小图（ss-small）不裁切：多图里占同样大的格子、留白显示，
@@ -1875,6 +1880,22 @@ a.movie-item:hover {
 }
 .ss-pics:not(.ss-many) img.ss-small {
     max-height: 360px;
+}
+
+/* =========================================================
+   说说分了月份的年份页：月份卡片墙（wiki/青春的故事/说说/<年>.md）
+   一年超过 100 条的，年份页里是 12 张月份卡片，每张只有「几月」和条数，排得比一般的子页面卡片密：
+   桌面端一行四五张，两三行排完；手机端两列（见上面的媒体查询）。页面由 to-wiki.mjs 生成
+========================================================= */
+.wiki-articles.ss-months {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 10px;
+}
+.wiki-articles.ss-months .wiki-article-card {
+    padding: 14px 16px;
+}
+.wiki-articles.ss-months .wiki-article-title {
+    margin-bottom: 4px;
 }
 
 /* =========================================================
