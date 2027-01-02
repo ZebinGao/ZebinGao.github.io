@@ -122,43 +122,43 @@
     <div class="content markdown">
         
             <p>创建分支2</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image.webp" alt="Git创建分支界面显示从42d42809修订创建branch2分支"></p>
 <p>当你在本地创建一个新分支时，默认情况下这个分支不会自动与远程分支建立追踪关系。此时，Git会认为这个分支是“无跟踪”的。</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-1.webp" alt="Git推送分支时弹出的确认新分支提示框"></p>
 <p>git branch —set-upstream-to=origin/develop my-branch</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs bash">·git branch：这是 Git 中用于管理分支的命令。<br>·--set-upstream-to：这个选项用于设置分支的上游（即追踪的分支）。<br>·origin/develop：这是你想要追踪的远程分支。origin 是远程仓库的默认名称，而 develop 是远程仓库中的一个分支。<br>·my-branch：这是你想要设置追踪关系的本地分支。<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-2.webp" alt="Git推送弹窗提示分支branch2无跟踪参考是否添加"></p>
 <p>merge</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-3.webp" alt="GitLab合并请求页面显示添加一个命令会产生冲突"></p>
 <p>果真出现了冲突</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-4.webp" alt="GitLab合并请求页面显示存在合并冲突需解决"></p>
 <p>分支图如下：</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-5.webp" alt="Git图形化界面展示分支合并操作与提交历史记录"></p>
 <p>解决方案一，本地解决，重新修改branch1</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-6.webp" alt="GitLab合并请求本地检出的操作步骤截图"></p>
 <p>方案二，网页端直接解决</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-7.webp" alt="Git代码合并冲突界面展示文件冲突详情与解决选项"></p>
 <p>有点意思，还有一项check</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-8.webp" alt="GitLab分支合并请求界面显示流水线运行中且合并被阻塞"></p>
 <p>最终结果是，master合并到branch1，branch1又合并到了master，</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-9.webp" alt="Git图形化工具展示分支合并历史与冲突提示"></p>
 <p>最后看三个概念，</p>
 <p><strong>版本库：</strong>工作区有一个隐藏目录 <strong>.git</strong>，这个不算工作区，而是 Git 的版本库。</p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-10.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-10.webp" alt="Git工作区与版本库间文件操作流程示意图"></p>
 <figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs sql"><br>常用命令：<br>git <span class="hljs-keyword">add</span> filename       # 将单个文件添加到暂存区<br>git <span class="hljs-keyword">add</span> .              # 将工作区中的所有修改添加到暂存区<br>git status             # 查看哪些文件在暂存区中<br>git <span class="hljs-keyword">commit</span> <span class="hljs-operator">-</span>m &quot;Commit message&quot;   # 将暂存区的更改提交到本地版本库<br>git log                          # 查看提交历史<br>git diff                         # 查看工作区和暂存区之间的差异<br>git diff <span class="hljs-comment">--cached                # 查看暂存区和最后一次提交之间的差异</span><br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-13.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-14.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-15.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-16.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-17.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-18.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-19.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-20.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-21.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-22.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-23.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-11.webp" alt="Git工作流示意图展示6个常用命令与三个区域交互关系"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-12.webp" alt="Git创建分支界面显示从42d42809修订创建branch2分支"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-13.webp" alt="Git推送分支时弹出的确认新分支提示框"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-14.webp" alt="Git推送弹窗提示分支branch2无跟踪参考询问是否添加"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-15.webp" alt="GitLab合并请求页面显示添加命令将产生冲突"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-16.webp" alt="GitLab合并请求页面显示因代码冲突导致合并被阻止"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-17.webp" alt="Git图形化工具显示分支合并冲突的提交历史记录"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-18.webp" alt="GitLab合并请求本地检查与解决冲突的操作步骤截图"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-19.webp" alt="Git代码合并冲突界面，展示branch1与master分支的变量命名差异"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-20.webp" alt="GitLab分支合并请求界面显示流水线运行中且合并被阻塞"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-21.webp" alt="Git图形化界面展示分支合并冲突及提交历史记录"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-22.webp" alt="Git工作区、暂存区与版本库间文件操作流程示意图"></p>
+<p><img src="/img/posts/2025-2-8-基桌测-Git深入-merge以及冲突解决/image-23.webp" alt="Git工作流示意图展示6个常用命令与三个区域的关系"></p>
 
         
     </div>

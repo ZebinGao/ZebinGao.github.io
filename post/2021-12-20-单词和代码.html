@@ -176,7 +176,7 @@
 <p>cone 圆锥形物体</p>
 <p>closet 壁橱</p>
 <p>代码</p>
-<p><img src="/img/posts/2021-12-20-单词和代码/image.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-20-单词和代码/image.webp" alt="LeetCode第224题基本计算器题目描述及示例截图"></p>
 <p>在不考虑括号的情况下，思路如下</p>
 <ol>
 <li><p>先去除空格</p>
@@ -230,7 +230,7 @@
                 value-=int(i)
 
     return value
-</code></pre><p><img src="/img/posts/2021-12-20-单词和代码/image-1.webp" alt=""></p>
+</code></pre><p><img src="/img/posts/2021-12-20-单词和代码/image-1.webp" alt="编程题测试用例执行结果截图，显示解答错误及输入输出对比"></p>
 <p>考虑括号的情况，我借鉴了答案，使用栈。不过和答案不一样的是，我用栈标记括号前的加减号。循环结束的条件我也修改了，不再是固定的次数，而是i达到字符串长度。</p>
 <p>遇到左括号则将括号前的符号压入栈，遇到右括号则弹出一个符号。</p>
 <p>每次加减之前，除了考虑是加是减外，还要考虑栈内压入的加减号。</p>
@@ -308,9 +308,9 @@
             isnum =0
 
     return value
-</code></pre><p><img src="/img/posts/2021-12-20-单词和代码/image-2.webp" alt=""></p>
+</code></pre><p><img src="/img/posts/2021-12-20-单词和代码/image-2.webp" alt="Python3代码执行通过，耗时1488ms，内存15.2MB"></p>
 <p>时间有点慢了，不过也不想优化了。。。</p>
-<p><img src="/img/posts/2021-12-20-单词和代码/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-20-单词和代码/image-3.webp" alt="Python3代码执行通过，耗时1488ms，内存15.2MB"></p>
 
         
     </div>

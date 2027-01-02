@@ -122,9 +122,9 @@
     <div class="content markdown">
         
             <p>先放结果，令人美滋滋的结果啊：</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image.webp" alt="展示GitLab Runner执行PowerShell脚本创建文件并成功的日志截图"></p>
 <p>具体要解决以下几个问题，首先是极狐lab的实名验证问题，解决办法是使用魔法使用全球版的GitLab。说到这点，刚被deepseek点燃的国产热情，又被垃圾的极狐浇灭了。</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-1.webp" alt="GitLab流水线因身份验证未通过而运行失败的报错截图"></p>
 <p>无法发送验证码，也无法用信用卡验证</p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-2.webp" alt=""></p>
 <p>更让人无语的是，我设置了双重验证，也无济于事。</p>
@@ -133,26 +133,26 @@
 <p>需要注意的是，新注册的runner，可能会覆盖原先builds下面的所有文件。如果需要分开使用，可能需要修改路径，这也是意外的发现吧。具体的配置写在config.toml文件里。这里的路径需要相对应文件所在的位置。</p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-4.webp" alt=""></p>
 <p>最为关键的是不能忘记使用本地的runner，办法是使用标签，tags。这真是一个令人满意的结果啊！但还是有一点乱码，对比本地运行powershell的结果来看：</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-5.webp" alt="GitLab CI执行PowerShell脚本显示文件目录和创建文本文件的终端输出截图"></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-6.webp" alt="PowerShell窗口显示GitLab Runner构建目录下的文件列表"></p>
 <p>在修改完配置后，需要输入 gitlab-runner.exe restart，配置才能生效。最后展示的效果，就是前文提到的效果。</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-7.webp" alt="GitLab Runner配置文件截图，展示解决中文乱码的脚本设置"></p>
 <p>最后，联系前面的要求，进行自动化测试，脚本如下。</p>
 <figure class="highlight swift"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><code class="hljs swift"># 定义测试<span class="hljs-type">DLL文件的路径</span><br><span class="hljs-variable">$testDllPath</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;D:\Test\bin\Debug\BeanTest.dll&quot;</span><br><br># 定义vstest.console.exe的路径（如果它在系统路径中，则可以直接调用）<br><span class="hljs-variable">$vstestPath</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe&quot;</span><br><br># 定义其他vstest.console.exe的参数<br><span class="hljs-variable">$args</span> <span class="hljs-operator">=</span> @(<span class="hljs-string">&quot;/Tests:Test.Ve.Run_Re&quot;</span>,<span class="hljs-string">&quot;/e:test_project=555&quot;</span>)<br><br># 构建完整的命令,在 <span class="hljs-type">PowerShell</span> 中，你可以使用反引号 ` 来转义双引号，这样你就可以在双引号内部再使用双引号<br><span class="hljs-variable">$command</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;&amp; `&quot;</span><span class="hljs-variable">$vstestPath</span>`<span class="hljs-string">&quot; `&quot;</span><span class="hljs-variable">$testDllPath</span>`<span class="hljs-string">&quot; $args&quot;</span><br><br># 执行命令<br><span class="hljs-type">Invoke</span><span class="hljs-operator">-</span><span class="hljs-type">Expression</span> <span class="hljs-variable">$command</span><br></code></pre></td></tr></table></figure>
 <p>虽然报错，但是已经很让人满意了。</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-8.webp" alt="Selenium自动化测试失败报错截图，提示元素定位异常"></p>
 <p>最后的最后，对于deepseek的赞美还是需要的。</p>
 <p>根据deepseek的回答，使用 session. ExecuteScript( “window. focus();”) 确保窗口在前台。ExecuteScript 是 Selenium 提供的一个方法，用于在浏览器或应用程序中执行 JavaScript 代码。它的作用是通过注入和执行 JavaScript 代码来实现一些 Selenium 本身无法直接完成的操作，或者增强测试脚本的功能。不过，deepseek还是提供了一个更为完美的解决办法。deepseek把这一步称为激活，是个好词。switch或者找到这个元素称为聚焦，下一步激活，挺有创意。</p>
 <figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs javascript">notepadWindow.<span class="hljs-title class_">SendKeys</span>(<span class="hljs-title class_">Keys</span>.<span class="hljs-property">Alt</span> + <span class="hljs-title class_">Keys</span>.<span class="hljs-property">Space</span> + <span class="hljs-string">&quot;x&quot;</span>);<br></code></pre></td></tr></table></figure>
 <p>这一方法背后的逻辑，还是使用了Windows操作系统的快捷键。Alt+Space是一个常用的快捷键组合，用于打开当前活动窗口的系统菜单。这个菜单通常包含最小化、最大化、恢复、移动、大小调整、关闭等选项。</p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image.webp" alt="展示GitLab Runner执行PowerShell脚本创建文件并成功的日志截图"></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-1.webp" alt="GitLab流水线因身份验证未通过而运行失败的报错截图"></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-2.webp" alt=""></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-3.webp" alt=""></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-11.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-9.webp" alt="GitLab Runner执行PowerShell脚本创建文件并显示目录列表"></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-10.webp" alt="PowerShell终端显示GitLab Runner构建目录下的项目文件列表"></p>
+<p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-11.webp" alt="GitLab Runner配置文件截图展示shell和编码设置"></p>
 <p><img src="/img/posts/2025-2-5-基于桌面应用的自动化测试-18-重大突破-跑通gitlab的CICD功能/image-12.webp" alt=""></p>
 
         

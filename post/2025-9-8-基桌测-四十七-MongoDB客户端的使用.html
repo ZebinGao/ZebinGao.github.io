@@ -123,7 +123,7 @@
         
             <p>安装mongoDB的服务，这里就不讲了，之前的文章应该提到过。</p>
 <p>这里讲使用客户端的服务，当然还有一个更为简单的选择，就是使用Mongo Compass，这算是一个GUI的客户端。不过我看现在有更高级的Atlas。</p>
-<p><img src="/img/posts/2025-9-8-基桌测-四十七-MongoDB客户端的使用/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-9-8-基桌测-四十七-MongoDB客户端的使用/image.webp" alt="MongoDB官网产品导航菜单展示Atlas、数据库及搜索等服务"></p>
 <p>总共有三步骤，第一建立连接，第二插入或者删除数据，第三查询。</p>
 <figure class="highlight cs"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><code class="hljs cs"><span class="hljs-keyword">using</span> MongoDB.Bson;<br><span class="hljs-keyword">using</span> MongoDB.Driver;<br><br>MongoClient client;<br>IMongoCollection&lt;BsonDocument&gt; collection;<br><span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">Start</span>()</span><br>&#123;<br>    client = <span class="hljs-keyword">new</span> MongoClient(<span class="hljs-string">&quot;mongodb://localhost:27017&quot;</span>);<br>    <span class="hljs-keyword">var</span> database = client.GetDatabase(<span class="hljs-string">&quot;testDB&quot;</span>);<br>    collection = database.GetCollection&lt;BsonDocument&gt;(<span class="hljs-string">&quot;users&quot;</span>);<br>&#125;<br><br><span class="hljs-comment">// 包含认证的完整连接示例</span><br><span class="hljs-keyword">var</span> connectionString = <span class="hljs-string">&quot;mongodb://username:password@localhost:27017/testDB&quot;</span>;<br><span class="hljs-keyword">var</span> client = <span class="hljs-keyword">new</span> MongoClient(connectionString);<br><br><span class="hljs-comment">//或者关闭认证</span><br><span class="hljs-meta"># mongod.conf 关键配置</span><br>security:<br>  authorization: disabled<br></code></pre></td></tr></table></figure>
 <p>第二步</p>
@@ -147,7 +147,7 @@
 <p>x =&gt; x[“source”] 是一个 Lambda 表达式。x 代表集合中的每个文档，x[“source”] 则是访问该文档中名为 “source” 的字段。这一步的最终结果是一个序列，其中只包含每个文档的 “source” 字段的值。</p>
 <p>.Distinct().这个 LINQ 操作符的作用是获取序列中所有不重复的元素。在这里，它会从上一步得到的 “source” 字段值序列中，去除所有重复的项，最终只留下唯一的日志来源名称。</p>
 <p>collection.AsQueryable().Select(x =&gt; x[“source”]).Distinct() 的完整含义是：将 collection 转换为一个可查询的对象，然后从每个文档中选择 source 字段，最后从这些字段值中返回所有不重复的项。</p>
-<p><img src="/img/posts/2025-9-8-基桌测-四十七-MongoDB客户端的使用/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-9-8-基桌测-四十七-MongoDB客户端的使用/image.webp" alt="MongoDB官网产品导航菜单展示Atlas、数据库及搜索等服务"></p>
 
         
     </div>

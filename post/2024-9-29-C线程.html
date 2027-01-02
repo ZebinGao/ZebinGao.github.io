@@ -123,28 +123,28 @@
         
             <p>当一个应用程序开始运行时，它就成为一个进程，进程包括运行中的程序及其使用的CPU，内存等系统资源。</p>
 <p>每个应用程序都是用一个线程启动的，称为“主线程”，执行程序中以Main()方法开始和结束的代码。Main()直接或间接执行的每一个命令都由主线程执行，当Main()返回时主线程也终止。</p>
-<p><img src="/img/posts/2024-9-29-C线程/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-9-29-C线程/image.webp" alt="Visual Studio中展示WinForms程序入口Main方法的代码编辑器界面"></p>
 <p>点击单线程做菜后，整个GUI界面已不再接受用户新的操作命令，比如无法移动GUI界面。因为在Windows应用程序中，如果主线程正在进行一个长时间的操作，这里是5秒钟，那么鼠标选中的操作就不会被执行，同时应用程序变得不可响应。</p>
-<p><img src="/img/posts/2024-9-29-C线程/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-1.webp" alt="C# WinForms多线程编程示例代码与演示界面截图"></p>
 <p>一般地，一个进程是由多个线程组成的，线程只是程序中的一个执行流，每个线程都有自己的专有寄存器(栈指针，程序计数器)，但代码区是共享的，即不同的线程可以执行同样的方法(函数)。所谓多线程，就是指程序中包含多个执行流，即在一个程序中可以同时运行多个不同的线程来执行不同的任务。浏览器就是一个很好的多线程例子，在浏览器中可以在下载资源的同时滚动页面，在访问新页面时播放网络视频等。</p>
 <p>有两种方法可以转变为多线程，明确地创建并运行附加线程，通过.NET框架的特性来创建线程，比如后台工作线程，线程池和定时器等。</p>
 <p>利用thread创建多线程。</p>
-<p><img src="/img/posts/2024-9-29-C线程/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-2.webp" alt="C#代码截图展示多线程中弹窗显示素菜和荤菜做好提示"></p>
 <p>利用task创建多线程。</p>
-<p><img src="/img/posts/2024-9-29-C线程/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-3.webp" alt="C#代码截图展示使用Task.Run和Thread.Sleep模拟异步任务执行流程"></p>
 <p>task底层使用的也是thread，但是它提供了线程的管理，比如线程池。下面是用task实现同时做多道菜。</p>
-<p><img src="/img/posts/2024-9-29-C线程/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-4.webp" alt="C#代码截图展示使用Task.Run异步执行两个耗时任务并弹出提示框"></p>
 <p>异步方法，等待run方法开启的新的线程完成再做下一个方法。</p>
-<p><img src="/img/posts/2024-9-29-C线程/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-5.webp" alt="C#异步方法中await Task.Run执行多线程弹窗与休眠的代码截图"></p>
 <p>使用泛型List，将素菜和荤菜添加到列表里，使用WenAll方法，等列表里的任务都完成后，再进行下一个任务。</p>
-<p><img src="/img/posts/2024-9-29-C线程/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2024-9-29-C线程/image.webp" alt=""></p>
-<p><img src="/img/posts/2024-9-29-C线程/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2024-9-29-C线程/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2024-9-29-C线程/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2024-9-29-C线程/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2024-9-29-C线程/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2024-9-29-C线程/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-6.webp" alt="C#代码截图展示Task多线程异步执行与WhenAll等待的用法"></p>
+<p><img src="/img/posts/2024-9-29-C线程/image.webp" alt="Visual Studio中展示WinForms程序入口Main方法的代码编辑器界面"></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-1.webp" alt="C# WinForms多线程编程示例代码与演示界面截图"></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-2.webp" alt="C#代码截图展示多线程中弹窗显示素菜和荤菜做好提示"></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-3.webp" alt="C#代码截图展示使用Task.Run和Thread.Sleep模拟异步任务执行流程"></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-4.webp" alt="C#代码截图展示使用Task.Run异步执行两个耗时任务并弹出提示框"></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-5.webp" alt="C#异步方法中await Task.Run执行多线程弹窗与休眠的代码截图"></p>
+<p><img src="/img/posts/2024-9-29-C线程/image-6.webp" alt="C#代码截图展示Task多线程异步执行与WhenAll等待的用法"></p>
 
         
     </div>

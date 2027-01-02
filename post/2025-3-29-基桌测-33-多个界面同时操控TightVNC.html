@@ -132,14 +132,14 @@
 <p>3.<strong>验证服务端运行</strong></p>
 <p>o打开任务管理器，确认 <strong>TightVNC Server</strong> 进程已启动3。</p>
 <p>o通过命令提示符输入 netstat -ano | findstr :5900，检查端口是否监听。</p>
-<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image.webp" alt="TightVNC服务配置界面的访问控制选项卡截图"></p>
 <h3 id="二、客户端连接本地服务端"><a href="#二、客户端连接本地服务端" class="headerlink" title="二、客户端连接本地服务端"></a><strong>二、客户端连接本地服务端</strong></h3><p>1.<strong>安装 TightVNC Viewer</strong></p>
 <p>o下载并安装 TightVNC Viewer（与服务器端可共用同一安装包）。</p>
 <p>2.<strong>建立本地连接</strong></p>
 <p>o打开 TightVNC Viewer，输入服务端 IP 地址（本地设备可输入 127.0.0.1 或 localhost）和端口 5900。</p>
 <p>o输入预设的 VNC 密码，完成连接。</p>
-<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-1.webp" alt="TightVNC新建连接窗口，显示远程主机IP地址输入框和连接按钮"></p>
+<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-2.webp" alt="VNC远程连接认证弹窗，显示目标IP地址和密码输入框"></p>
 <h3 id="三、远程连接（公网访问）"><a href="#三、远程连接（公网访问）" class="headerlink" title="三、远程连接（公网访问）"></a><strong>三、远程连接（公网访问）</strong></h3><p>若需跨网络访问，需通过内网穿透工具（如 <strong>Cpolar</strong> 或 <strong>路由侠</strong>）暴露服务端端口：</p>
 <p>1.<strong>配置内网穿透</strong></p>
 <p>o在服务端安装 Cpolar，创建隧道映射本地 5900 端口至公网。</p>
@@ -147,8 +147,8 @@
 <p>2.<strong>客户端远程连接</strong></p>
 <p>o在 TightVNC Viewer 中输入公网地址和映射端口（如 vnc.cpolar.cn:12345），使用相同密码连接。</p>
 <h3 id="四、连接问题排查"><a href="#四、连接问题排查" class="headerlink" title="四、连接问题排查"></a><strong>四、连接问题排查</strong></h3><h3 id="五、扩展功能"><a href="#五、扩展功能" class="headerlink" title="五、扩展功能"></a><strong>五、扩展功能</strong></h3><p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-4.webp" alt="TightVNC新建连接窗口，显示远程主机IP地址输入框和连接按钮"></p>
+<p><img src="/img/posts/2025-3-29-基桌测-33-多个界面同时操控TightVNC/image-5.webp" alt="VNC远程连接认证弹窗，显示目标IP地址和密码输入框"></p>
 
         
     </div>

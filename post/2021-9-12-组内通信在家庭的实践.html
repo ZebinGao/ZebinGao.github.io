@@ -124,58 +124,58 @@
             <p>技术这个东西有时候和理论不一样，它重在实践，有时候出现的结果并不能完全解释清楚，究其理论牵涉方方面面，非常复杂。有时候理论很好解释，但是结果就是非常不理想，甚至背道而驰，幸运的时候，能够排查出原因，不幸的时候只能换个方案。所以我个人而言，并不想在理论方面纠结太多，重在结果，结果正确了，实践就有了意义。</p>
 <p>硬件设备是这样的，两台路由器，两台笔记本。路由器和路由器是网线连接，其中一台路由器是铜线连接，拨号上网，用的是江苏有线。两台笔记本是无线连接，我的第一个目标是笔记本之间可以相互ping。</p>
 <p>江苏有线的路由器非常神奇，一般路由器是一个WAN接口，四个LAN接口，WAN接口是广域网接口，用来连接互联网的，LAN接口是局域网接口，用来实现组内的有线通信。江苏有线不是这样的，它有两个铜线接口，一个cable是连接墙上的电视线接口，一个TV是连接下面机顶盒子的电视线接口。它的宽带端口是LAN4，互动端口是LAN3。因为信号不够强的缘故，我在江苏有线的宽带端口处又连了一个路由器。然后在这个路由器下面连了我的两台笔记本。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image.webp" alt="桌面上摆放着江苏有线机顶盒和带天线的路由器"></p>
 <p>按照道理讲，同一个局域网下的计算机是可以互相ping的，如果不可以就调整防火墙设置或者入站规则。</p>
 <p>首先打开命令提示符，输入ipconfig查看本机的IP地址。分别是 10.0.0.5和10.0.0.7。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-1.webp" alt="Windows命令行执行ipconfig显示网络适配器IP配置信息"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-2.webp" alt="Windows命令提示符运行ipconfig显示网络配置信息"></p>
 <p>我分别尝试ping了谷歌和百度，证明了两点，一是可以从访问局域网外面的互联网的，二是谷歌真的被防火长城挡在了国境之外。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-3.webp" alt="Windows命令行执行ping百度网站显示网络连通正常的截图"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-4.webp" alt="Windows命令行执行ping谷歌显示请求超时且丢包率100%"></p>
 <p>接着我ping了网关和本机，都没有问题，但是另一台笔记本就不可以了。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-5.webp" alt="Windows命令行执行ping 10.0.0.1显示网络连通测试结果"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-6.webp" alt="Windows命令行执行ping 10.0.0.5显示四次回复结果"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-7.webp" alt="Windows命令行执行ping操作显示目标主机不可达"></p>
 <p>接着我有两个选择，一个修改防火墙的设置，关闭专用网络private networks的防火墙，一个是高级设置里面修改入站规则inbound rules里面的file and printer sharing(Echo…)，将它们打开，但是依旧没有成功。我还试图将修正默认网关，route add 10.0.0.7 10.0.0.1 -p。需要管理员权限，但是依旧ping失败了。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-8.webp" alt="Windows Defender防火墙设置界面显示专用网络已连接且防火墙处于开启状态"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-9.webp" alt="Windows防火墙高级安全界面显示入站规则列表及文件共享相关选项"></p>
 <p>这时候我还发现另一台笔记本里面WiFi网络是公共网络，我还在想是不是和这个有关。于此同时，我登录了网关10.0.0.1，需要输入管理员账号和密码。启用了无线网络广播，因为有时候笔记本会看不见该网络名称。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-10.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-10.webp" alt="网件R7000路由器无线设置界面截图"></p>
 <p>这时候我在因特网设置里面看到了它的域名服务器的地址恰好是江苏有线路由器网关的地址。我尝试ping了一下，成功了。接着神奇的事情出现了，我可以ping另一台笔记本了。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-12.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-11.webp" alt="Windows命令行执行ping 192.168.1.1测试网络连通性的结果截图"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-12.webp" alt="Windows命令行执行ping 10.0.0.7测试网络连通性结果截图"></p>
 <p>接着我尝试disable inbound rules，当然需要在另一台笔记本上操作，有意思的是，反馈的结果不再是找不到目标了，而是请求超时了。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-13.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-13.webp" alt="命令行窗口显示ping 10.0.0.7请求超时，数据包全部丢失"></p>
 <p>我个人对以上结果的猜测是，因为家庭的局域网内部路由器上面还有一个路由器，可能在路由的过程中迷失了方向，觉得路由不可达，我ping了上面上面的路由器网关后，相当于为它指了一个大致的方向。哈哈哈，不知道我的这个道理说的通不通。</p>
 <p>接下来的工作就是对内部资源的访问了。待续。。。</p>
 <p>我选择通过ssh方式，首先在两台笔记本上分别安装SSH服务，Linux系统下的远程服务和管理工具。</p>
 <p>win10的笔记本自带openSSH。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-14.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-15.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-16.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-17.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-18.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-19.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-14.webp" alt="Windows 10开始菜单展开，显示用户账户、文件夹、设置选项及柏林天气信息"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-15.webp" alt="Windows 11设置界面中Apps选项被选中的截图"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-16.webp" alt="Windows设置中应用和功能页面截图"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-17.webp" alt="Windows设置界面显示已安装中文补充字体功能"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-18.webp" alt="Windows系统添加可选功能界面搜索并显示OpenSSH Server"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-19.webp" alt="Windows命令行中输入ssh后显示的用法帮助信息截图"></p>
 <p>我的另一台笔记本是win8，没有powershell(面向对象的，站在使用者的角度进行脚本的编写，cmd的bat脚本我们看作是面向过程的)，微软官方推荐的OpenSSH客户端是Git for windows。之前做项目的时候安装过Git，是好事也是坏事。好事就是不用再安装了，坏事就是很久不用了，一些基本的流程也记不清了。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-20.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-21.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-20.webp" alt="Windows右键菜单中高亮显示Git Bash Here选项"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-21.webp" alt="Windows终端中用户输入ssh命令后显示帮助信息"></p>
 <p>在这个之前还有个小问题，系统语言是中文，存在很多乱码</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-22.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-22.webp" alt="Windows命令行执行ping 10.0.0.5测试网络连通性"></p>
 <p>我想更改显示语言的，又出现了一个小问题</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-23.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-23.webp" alt="Windows系统语言设置界面显示英语(英国)选项"></p>
 <p>查看系统版本</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-24.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-24.webp" alt="Windows 8.1系统信息截图，显示i5处理器和4GB内存"></p>
 <p>我试图升级到专业，想看看在线购买的价格</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-25.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-25.webp" alt="Windows 8.1提示所在地区无法在线购买功能"></p>
 <p>有趣的是度娘给了密钥，而且是可以用的</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-26.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-26.webp" alt="Windows 8.1添加功能界面显示产品密钥输入有效"></p>
 <p>success!!!</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-27.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-28.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-27.webp" alt="Windows 8.1系统信息界面显示i5-4200M处理器与4GB内存配置"></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-28.webp" alt="Windows系统语言设置界面显示英语(英国)的下载选项"></p>
 <p>下载和安装足足花了我一个多小时，期间我打了两盘王者，钻石三升了两颗星。</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-29.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-29.webp" alt="Windows 8.1系统正在下载并安装英文语言包更新"></p>
 <p>可以看到没有乱码了</p>
-<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-30.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-12-组内通信在家庭的实践/image-30.webp" alt="Windows命令行执行ping命令测试网络连通性并显示结果"></p>
 <p>先搞这么多，至于 ssh zebin@10.0.0.5 显示连接超时的问题下回再说。</p>
 <p>主要的问题有，如何查看本机的用户名，是开机登录的账户名，还是计算机名称，还是要自己在SSH服务器上面设置什么。</p>
 

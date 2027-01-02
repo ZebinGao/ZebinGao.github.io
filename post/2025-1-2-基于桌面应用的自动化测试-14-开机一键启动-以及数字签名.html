@@ -122,21 +122,21 @@
     <div class="content markdown">
         
             <p>开机自启动，第一步，安装Ahk2Eke，编译ahk，需要使用魔法。</p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image.webp" alt="AutoHotkey Dash界面与Ahk2Exe脚本转EXE工具窗口"></p>
 <p>第二步，将编译成功的软件放入如下目录</p>
 <figure class="highlight makefile"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs makefile"><span class="hljs-section">C:\Users\admin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup</span><br></code></pre></td></tr></table></figure>
 <p>找启动路径的一个快捷方式</p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-1.webp" alt="Windows运行对话框中输入shell:startup命令"></p>
 <p>第二步，还有一个办法，那就是在注册表添加路径。</p>
 <figure class="highlight powershell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><code class="hljs powershell">按 Win + <span class="hljs-built_in">R</span> 打开运行对话框。<br>输入regedit 并按 Enter 打开注册表编辑器<br>在注册表编辑器中，导航到以下路径：<br>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run<br>或者，如果你希望只对当前用户应用设置，可以导航到：<br>HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\Run<br>创建新的字符串值：<br>o 在右侧的窗格中，右键点击并选择 新建 &gt; 字符串值。<br>o 为新的字符串值命名，这个名称将作为你在启动时看到的程序名称。<br>设置程序路径和参数：<br>o 双击你新创建的字符串值。<br>o 在“数值数据”字段中，输入你想要启动的程序的完整路径。<br>o 如果你需要传递任何命令行参数给程序，也可以在这里添加。<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-2.webp" alt="Windows注册表编辑器显示当前版本运行项配置"></p>
 <p>需要格外注意的是，对于需要使用管理员权限的应用情况就复杂了许多。经过我的多次尝试，添加路径的位置必须是32位的地方：</p>
 <figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs javascript"><span class="hljs-comment">//WOW6432Node</span><br><span class="hljs-title class_">Computer</span>\<span class="hljs-variable constant_">HKEY_LOCAL_MACHINE</span>\<span class="hljs-variable constant_">SOFTWARE</span>\<span class="hljs-title class_">WOW6432Node</span>\<span class="hljs-title class_">Microsoft</span>\<span class="hljs-title class_">Windows</span>\<span class="hljs-title class_">CurrentVersion</span>\<span class="hljs-title class_">Run</span><br></code></pre></td></tr></table></figure>
 <p>而且需要disable“Run Administrators in admin approval mode”。也就是修改UAC（User Account Control）。</p>
 <figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs ruby">参考资料：<br><span class="hljs-symbol">https:</span>/<span class="hljs-regexp">/www.bilibili.com/opus</span><span class="hljs-regexp">/750645917154017312</span><br><span class="hljs-regexp">第一步，按Win＋R，打开运行，输入gpedit.msc</span><br><span class="hljs-regexp">第二步，依次展开目录：计算机配置-Windows 设置-安全设置-本地策略-安全选项</span><br><span class="hljs-regexp">第三步，找到“用户账户控制：以管理员批准模式运行所有管理员”并双击打开</span><br><span class="hljs-regexp">第四步，选择“已禁用”并应用-确定。</span><br><span class="hljs-regexp">第五步，注销或重启，设置即可生效，之前无法开机自启动的启动项就可以正常启动了。</span><br><span class="hljs-regexp">补充内容：</span><br><span class="hljs-regexp">1.“用户帐户控制: 以管理员批准模式运行所有管理员”的这个策略，微软官方也有相关的解释，官方解释：https:/</span><span class="hljs-regexp">/learn.microsoft.com/zh</span>-cn/previous-versions/mt634236(v=vs.<span class="hljs-number">85</span>)<br><span class="hljs-number">2</span>.但有些软件由于这个策略导致无法自启动，原因可能是<span class="hljs-title class_">Win10</span>/<span class="hljs-number">11</span>出于系统安全考虑，加入了<span class="hljs-variable constant_">UAC</span>，对系统管理员权限做了限制。<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-3.webp" alt="Windows本地组策略编辑器中显示安全选项和用户账户控制相关策略设置"></p>
 <p>直接修改UAC，更改成“<strong>从不通知</strong>”，点击“<strong>确认</strong>”，在弹出的界面再次点击“<strong>是</strong>”即可。注意，这个是作用在全部软件上的，也就是你设置一次之后，其他的软件在“以管理员身份运行”时将不会再次弹出通知！！！</p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-4.webp" alt="Windows用户账户控制设置界面，滑块调至从不通知"></p>
 <p>最后，介绍一种数字签名的办法，参考资料如下：</p>
 <p><a target="_blank" rel="noopener" href="https://www.cnblogs.com/Jimmy-X-MyCODE/p/12607756.html">https://www.cnblogs.com/Jimmy-X-MyCODE/p/12607756.html</a></p>
 <p>1.准备工具。</p>
@@ -152,11 +152,11 @@
 <p>在命令提示符中输入命令：</p>
 <p>makecert /sv “私钥名.pvk” /n “CN=授予人名称,E=邮箱,O=组织名”  -r  文件名.cer</p>
 <p>创建好私钥密码后，如果成功了，就会提示Succeeded。</p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-5.webp" alt="命令行界面中执行makecert生成证书并显示成功提示"></p>
 <p>第四步 （也很重要）</p>
 <p>Win+R打开mmc</p>
 <p>然后，按下Ctrl+M，会弹出添加或删除管理单元，找到“证书”</p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-6.webp" alt="Windows管理控制台添加或删除证书管理单元的界面截图"></p>
 <p>再点击“所有任务—导入”，然后第一个直接确定，第二个选择你的证书的路径，</p>
 <p>点击确定，</p>
 <p>成功后会显示导入成功。然后保存更改，关闭mmc，再打开signcode.exe。</p>
@@ -164,7 +164,7 @@
 <p>再选择你要签名的文件，</p>
 <p>选择自定义，</p>
 <p>再选择你的证书，</p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-7.webp" alt="证书导入向导界面显示指定导入文件路径为D:\signature\Zebin.cer"></p>
 <p>然后选择你的私钥文件，输入你的私钥。</p>
 <p>然后添加时间戳。</p>
 <p>有很多人不知道时间戳服务器，我这里放几个：</p>
@@ -176,16 +176,16 @@
 <p>Certum:    <a target="_blank" rel="noopener" href="http://time.certum.pl">http://time.certum.pl</a></p>
 <p>或者直接去下载一个沃通代码签名工具，然后把文件拖进去，只点击一个时间戳就可以了。</p>
 <p>第四步，大功告成。</p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-7.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-8.webp" alt="显示AutoStart.exe数字签名详情，签名者Zebin验证通过"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image.webp" alt="AutoHotkey Dash界面与Ahk2Exe脚本转EXE工具窗口"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-1.webp" alt="Windows运行对话框中输入shell:startup命令"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-2.webp" alt="Windows注册表编辑器显示当前版本运行项配置"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-3.webp" alt="Windows本地组策略编辑器中显示安全选项和用户账户控制相关策略设置"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-4.webp" alt="Windows用户账户控制设置界面，滑块调至从不通知"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-5.webp" alt="命令行界面中执行makecert生成证书并显示成功提示"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-6.webp" alt="Windows管理控制台添加或删除证书管理单元的界面截图"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-7.webp" alt="证书导入向导界面显示指定导入文件路径为D:\signature\Zebin.cer"></p>
+<p><img src="/img/posts/2025-1-2-基于桌面应用的自动化测试-14-开机一键启动-以及数字签名/image-8.webp" alt="显示AutoStart.exe数字签名详情，签名者Zebin验证通过"></p>
 
         
     </div>

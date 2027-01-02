@@ -141,7 +141,7 @@
 <figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs cpp">tUI8 T_a = <span class="hljs-number">0</span>;<br>tUI8 T_b = <span class="hljs-number">0</span>;<br><span class="hljs-meta">#<span class="hljs-keyword">ifdef</span> strat_1_START</span><br>   a = T_b;<br>   b = T_b;<br><span class="hljs-meta">#<span class="hljs-keyword">undef</span> T_strat_1_START</span><br><span class="hljs-meta">#<span class="hljs-keyword">endif</span></span><br><br><span class="hljs-meta">#<span class="hljs-keyword">ifdef</span> T_strat_1_END</span><br><span class="hljs-meta">#<span class="hljs-keyword">undef</span> T_strat_1_END</span><br><span class="hljs-meta">#<span class="hljs-keyword">endif</span></span><br></code></pre></td></tr></table></figure>
 <p>而全局变量和预定义的控制范围更大一些，可以说是贯穿了文件的执行过程，位置基本是一前一后。</p>
 <p>在Excel GUI里面，第一列和第二列是进入该函数的条件，第四行和第五行分别是本次测试给出的两个用例，第一例是（1,0），第二例是（1,1）。</p>
-<p><img src="/img/posts/2022-4-1-Vcar测试/image.webp" alt=""></p>
+<p><img src="/img/posts/2022-4-1-Vcar测试/image.webp" alt="Excel表格截图，展示DTC触发器测试数据及ZT84、Ta等参数"></p>
 <p>大致的流程是</p>
 <p>1. make vcar “xfile=moduleName”</p>
 <p>2. make vacrctc “xfile=moduleName”</p>
@@ -152,11 +152,11 @@
 <li><p>通常情况下，我们可以直接接管变量，复杂一点就是两个变量之间存在依赖关系，我们需要增加测试用例，一个变量有两种可能，那两个互相依赖就可能有三种或者四种可能性。</p>
 </li>
 <li><p>再稍微复杂一点的时候，我们虽然可以控制变量，但是在程序执行的过程中，会调用函数赋予变量新的值。为了确保出现我们期望的情况，需要对函数的返回值进行控制。这个也分两种情况，一个是考虑函数本身的输入值，一个是不考虑函数本身的输入值。考虑到函数是写在.h文件里面的，前者需要将值从.h文件通过预定义插桩传递给待测的.c文件，等到.c文件里面调用函数的时候，再将值传递回.h文件，从而控制返回值。后者直接在.h文件里面的函数里面控制返回值，相对简单一些。有时候由于逻辑复杂，需要将两者结合。比如下面的情况，情况就又复杂了一些，函数入口有两个量，一个是常量，一个是变量。对于常量，我们不可以赋值，没办法将值从.h文件传递到.c文件。一个函数入口的变量，一个.h文件的全局变量，仅有两个量不足以产生七种变化。</p>
-<p><img src="/img/posts/2022-4-1-Vcar测试/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2022-4-1-Vcar测试/image-1.webp" alt="代码编辑器中展示复杂逻辑条件表达式及多种真假值组合"></p>
 <p>解决的办法有时候反而是不用想那么复杂，直接引入常量作为函数返回值的控制者，这个控制量没有必要对外部可见。</p>
 </li>
 </ol>
-<p><img src="/img/posts/2022-4-1-Vcar测试/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2022-4-1-Vcar测试/image-2.webp" alt="一段C语言代码截图，包含if条件判断和return语句"></p>
 <p>3.  有时候需要注意指针，它的值传递不具有封闭性，也就是说它可以绕开函数返回值，将函数内部的值传递出来，容易产生意想不到的事情。题外话，高级语言已经不怎么会用指针了。</p>
 <p>4. 宏定义，有时候.c文件函数里不会解析两层宏定义，也就是宏定义的宏定义。我的做法是在.h里面简化为一层宏定义。</p>
 <ol>

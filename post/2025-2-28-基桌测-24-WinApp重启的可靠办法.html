@@ -135,17 +135,17 @@
 <p>Start-Sleep -Seconds $checkInterval</p>
 <p>}</p>
 <p>在这个示例脚本中，您需要将”YourApplication.exe” 替换为您要监视的应用程序的实际名称，<strong>需要注意的是没有后缀.**</strong>exe<strong>**！！！</strong>，并将 C:\Path\To\Your\Application.exe 替换为应用程序的实际路径。</p>
-<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image.webp" alt="PowerShell执行脚本时因系统策略限制报错提示"></p>
 <p>PowerShell的执行策略（Execution Policy）是微软设计的一个安全机制，用来控制脚本的执行，防止恶意脚本的未经授权运行。默认情况下，很多系统设置的是Restricted策略，这意味着任何脚本文件（.ps1）都无法执行，只能交互式地输入命令。用户显然遇到了这种情况，所以系统拒绝执行他们的MonitorExit.ps1脚本。</p>
 <p><strong># 通过 -ExecutionPolicy Bypass 参数临时解除限制</strong></p>
 <p><strong>powershell.exe -ExecutionPolicy Bypass -File “MonitorExit.ps1”</strong></p>
-<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-1.webp" alt="PowerShell终端执行脚本时出现乱码和报错提示"></p>
 <h4 id="原因"><a href="#原因" class="headerlink" title="原因"></a><strong>原因</strong></h4><p>脚本文件编码格式错误（如保存为 ANSI 而非 UTF-8），导致中文字符解析为乱码。</p>
 <h4 id="解决方案"><a href="#解决方案" class="headerlink" title="解决方案"></a><strong>解决方案</strong></h4><p>1.<strong>强制使用 UTF-8 编码保存脚本</strong></p>
 <p>o用 <strong>VS Code</strong> 或 <strong>Notepad++</strong> 打开 MonitorExit.ps1。</p>
 <p>o点击编辑器右下角编码格式 ➔ 选择 <strong>UTF-8 with BOM</strong> ➔ 保存文件。</p>
 <p>还有一个问题，Processname只有名称，没有后缀.exe。</p>
-<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-2.webp" alt="Windows PowerShell执行get-process命令显示系统进程列表"></p>
 <p><strong>值得一提的是，还有一个脚本用来防止进入空闲状态</strong></p>
 <p>PowerShell 脚本示例，用于监控指定进程，并在其运行时防止系统进入空闲或睡眠状态：</p>
 <p>powershellCopy Code</p>
@@ -176,9 +176,9 @@
 <p>1.<strong>设置要监控的进程</strong>：</p>
 <p>2.<strong>运行脚本</strong>：</p>
 <p><strong>www.cnblogs.com/suv789/p/18427354</strong></p>
-<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-3.webp" alt="PowerShell命令行报错提示脚本执行策略禁止运行"></p>
+<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-4.webp" alt="PowerShell终端执行脚本时显示乱码和语法错误提示"></p>
+<p><img src="/img/posts/2025-2-28-基桌测-24-WinApp重启的可靠办法/image-5.webp" alt="Windows PowerShell终端执行get-process命令显示系统进程列表"></p>
 
         
     </div>

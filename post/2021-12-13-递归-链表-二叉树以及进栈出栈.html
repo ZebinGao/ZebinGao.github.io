@@ -124,30 +124,30 @@
             <p>看着朱元璋的坟头，我深深感慨，死亡是一种解脱。然而人既然活着，有些事不得不去做。明知道转头即空，却留恋不愿放手。明知道前方除了黑暗还有迷茫，却不肯回头。明知道爱的本质是欲望，却不死心。</p>
 <p>这几天复习了一些旧东西，同时学习了新东西。这里感谢就良同学的专栏，他对递归的解释让我豁然开朗。</p>
 <p>递归（recursion）就是子程序（或函数）直接调用自己或通过一系列调用语句间接调用自己。该执行过程要求每一次节点中断调用其他方法，必须记录下该中断节点的环境信息，作用是为了调用结束返回结果之后原程序能够从上次中断位置起继续执行，在计算机中，通过一个<strong>栈</strong>结构来实现该效果(栈:先进后出)：</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image.webp" alt="栈结构示意图展示a、b元素入栈顺序及A、B、C节点指向关系"></p>
 <p>作者：就良同学<br>链接：<a target="_blank" rel="noopener" href="https://www.jianshu.com/p/ccedcfed0062">https://www.jianshu.com/p/ccedcfed0062</a><br>来源：简书<br>著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。</p>
 <p>这里的解释和寄存器（register）的作用很像，一个微型处理系统如何同时调用多个进程，靠的就是寄存器保留了线程被中断时未完成的操作以及现场的数据。当中断响应结束的时候，再从控制寄存器和数据寄存器中取值，对数据继续进行中断的操作。有趣的是，这里的递归一次又一次不厌其烦的中断，一般微型处理系统可吃不消这么折腾，太复杂了。</p>
 <p>下面以斐波拉契数列的递归实现来简要说明:</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-1.webp" alt="展示计算兔子数量的递归函数Python代码截图"></p>
 <p>这里在函数自己调用自己的时候并没有什么数据要保存，只有前两个数相加的操作被记录下来了，需要等待被调用的函数的返回值。对于有数据需要保存的时候，有时候需要借助函数外部数组来记录数据，因为函数调用结束，内部的数据随即消失。只能画成下面的样子了，大家凑合着看，可以看见空间复杂度是很大的，斐波拉契数列的第八个数21，需要有21个1相加，从二叉树的角度看，深度是6。验证了就亮同学说的，方便了程序员，难为了机器。</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-2.webp" alt="网格纸上展示数字分解规律的数学示意图"></p>
 <p>另一个思路就是正向求解，非常简单，1，1，2，3，5，8，13，21…</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-3.webp" alt="Python代码截图展示兔子繁殖问题的循环解法"></p>
 <p>这里的思路来源于数组排序的双指针操作，c由a 和b产生，然后再把b的值给a，c的值给b，循环往复。</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-4.webp" alt="网格背景上两个矩形框内分别排列着abc和a&#39;b&#39;c&#39;字母"></p>
 <p>下面来说链表，这个问题我也是想了很久，因为python里面每个节点定义为类，地址和数据都是类下面的成员，我一时不太明白。</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-5.webp" alt="Python代码示例展示链表节点类定义及三个节点的连接与访问"></p>
 <p>如下图所示，每个成员next指向下一个类的名称，这样就把所有的类串起来了，变成了链表，每个类都是一个node。具体操作的时候，还需要一个临时的可以移动的指针，来实现链表的增减和修改。</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-6.webp" alt="链表结构示意图，包含三个节点，分别存储数值15、8.2和字符串Berlin"></p>
 <p>二叉树深度的求解</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-7.webp" alt="LeetCode第104题二叉树最大深度题目描述及示例图解"></p>
 <p>先解释一下四种遍历方法，</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-8.webp" alt="先序遍历二叉树示意图，蓝色箭头标示A到K各节点的访问路径"></p>
 <p>中序遍历就是从最左边开始，把每个节点垂直投影到同一直线上，然后从左往右读值就可以了</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-9.webp" alt="展示二叉树中序遍历过程，节点按左根右顺序排列"></p>
 <p>后序遍历就像是剪葡萄，我们要把一串葡萄剪成一颗一颗的。</p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-11.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-10.webp" alt="后序遍历二叉树示意图，展示节点访问顺序与递归过程"></p>
+<p><img src="/img/posts/2021-12-13-递归-链表-二叉树以及进栈出栈/image-11.webp" alt="二叉树层次遍历示意图，展示按层访问节点A至K的顺序"></p>
 <p>在这之后，我尝试用非递归的办法求解二叉树的深度，采用先序遍历的方法，使用了两个栈，一个压入根节点右边和左边的子节点，一个压入子节点对应的深度，遍历完之后求出最大的深度。</p>
 <h1 id="Definition-for-a-binary-tree-node"><a href="#Definition-for-a-binary-tree-node" class="headerlink" title="Definition for a binary tree node."></a>Definition for a binary tree node.</h1><h1 id="class-TreeNode"><a href="#class-TreeNode" class="headerlink" title="class TreeNode:"></a>class TreeNode:</h1><h1 id="def-init-self-val-0-left-None-right-None"><a href="#def-init-self-val-0-left-None-right-None" class="headerlink" title="def __init__(self, val=0, left=None, right=None):"></a>def __init__(self, val=0, left=None, right=None):</h1><h1 id="self-val-val"><a href="#self-val-val" class="headerlink" title="self.val = val"></a>self.val = val</h1><h1 id="self-left-left"><a href="#self-left-left" class="headerlink" title="self.left = left"></a>self.left = left</h1><h1 id="self-right-right"><a href="#self-right-right" class="headerlink" title="self.right = right"></a>self.right = right</h1><p>class Solution:</p>
 <pre><code>def maxDepth(self, root: TreeNode) -&amp;gt; int:

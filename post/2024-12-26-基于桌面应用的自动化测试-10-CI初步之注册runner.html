@@ -122,33 +122,33 @@
     <div class="content markdown">
         
             <p>先说个事，上回刚说亚马逊搞了个亚洲服，现在GitLab也搞了个亚洲服，叫什么JihuLab，图文说明如下：</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image.webp" alt="极狐GitLab官网首页展示JihuLab和GitLab.hk注册入口"></p>
 <p>这个亚洲服咋样呢，实不相瞒，不咋地。我在注册runner的过程中，翻阅文档，结果出现了下面的提示：</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-1.webp" alt="显示文档正在更新中，提示用户前往docs.gitlab.com查看相关文档"></p>
 <p>顺便把上次创建SSH密钥对的指令解释一下</p>
 <figure class="highlight perl"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs perl">ssh-keygen 是一个用于生成 SSH 密钥对的工具，其中 -t rsa 指定了要生成的密钥类型（在这里是 RSA），<br>-C <span class="hljs-string">&quot;13sdshlkhj<span class="hljs-variable">@qq</span>.com&quot;</span> 则为密钥添加了一个注释（通常是用户的邮箱地址，但也可以是其他任何字符串）。<br>执行这个命令后，ssh-keygen 会提示你输入一个文件路径来保存密钥对。<br>如果你直接按回车键，它会使用默认的文件路径（通常是 ~<span class="hljs-regexp">/.ssh/id</span>_rsa 用于私钥，~<span class="hljs-regexp">/.ssh/id</span>_rsa.pub 用于公钥）。<br>接下来，ssh-keygen 会要求你输入一个密码短语（passphrase）。<br>这是一个可选步骤，但强烈建议你输入一个密码短语来增加密钥的安全性。<br>如果你不想设置密码短语，可以直接按回车键跳过这一步。<br></code></pre></td></tr></table></figure>
 <p>上一回的代码在编译过程中有些错误，正确如下</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-2.webp" alt="GitLab CI/CD流水线配置文件示例代码截图"></p>
 <p>可以在pipelines中看到详细的步骤</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-3.webp" alt="CI/CD流水线截图显示构建成功、测试运行中、部署待执行"></p>
 <p>下面是runner的注册，参考文档如下</p>
 <p>gitlab-runner实现gitlab上的代码自动打包发布——windows版 - -涂涂- - 博客园</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-4.webp" alt="GitLab Runner命令行安装与启动操作截图"></p>
 <p>这里有个细节问题，我反复试了几十次才意识到，下面第一行的代码要一次性输入，不能一行一行地输入。</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-5.webp" alt="GitLab Runner注册成功并显示配置文件保存路径的命令行截图"></p>
 <p>注册成功后如下：</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-6.webp" alt="GitLab注册Runner成功提示及查看运行器按钮截图"></p>
 <p>最后可以看到：</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-7.webp" alt="GitLab项目运行器管理界面，显示已分配的Runner列表及实例运行器配置选项"></p>
 <p>最后说一点感受，好的技术绝不是高大上，而是让使用者觉得方便实用并且容易学习。那些吹嘘自己技术多么牛逼的，除了牛逼也就只剩牛逼了。</p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-13.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image.webp" alt="极狐GitLab官网首页展示JihuLab和GitLab.hk注册入口"></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-1.webp" alt="显示文档正在更新中，提示用户前往docs.gitlab.com查看相关文档"></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-8.webp" alt="GitLab CI/CD流水线配置文件.gitlab-ci.yml代码截图"></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-9.webp" alt="CI/CD流水线截图显示构建成功、测试运行中、部署待执行"></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-10.webp" alt="Windows命令行中执行GitLab Runner安装和启动命令的截图"></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-11.webp" alt="GitLab Runner注册命令执行成功的终端截图"></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-12.webp" alt="GitLab注册Runner成功提示及运行命令截图"></p>
+<p><img src="/img/posts/2024-12-26-基于桌面应用的自动化测试-10-CI初步之注册runner/image-13.webp" alt="GitLab项目运行器管理界面展示已分配和可用实例"></p>
 
         
     </div>

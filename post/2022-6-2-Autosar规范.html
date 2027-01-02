@@ -141,11 +141,11 @@
 <p>2.非标准模块可以集成到复杂驱动（complex drivers）</p>
 <p>3.不可以添加更多的层了</p>
 <p>抽象到最后autosar架构分为三层，高级功能层，运行时环境，还有运行在微控制器上的底层软件。</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image.webp" alt="汽车软件架构分层示意图，包含应用层、运行环境、基础软件和微控制器"></p>
 <p>底层软件进一步可以分为，服务层，ECU抽象层，微处理器抽象层，以及复杂驱动</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-1.webp" alt="汽车软件架构分层示意图，包含服务层、ECU抽象层和微控制器抽象层"></p>
 <p>底层还可以继续分为不同的功能组，服务层还可以包括系统服务，内存调度服务，通信服务。</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-2.webp" alt="嵌入式系统软件分层架构图，展示从驱动到服务的三层抽象结构"></p>
 <p><strong>微处理器抽象层</strong>是最最最底层，它包含了内部驱动（internal drivers），本质上还是软件模块（software modules），但是可以直接访问微处理器并且调用内部资源。它的作用就是使得上层的软件独立于微处理器。</p>
 <p><strong>ECU抽象层</strong>和微处理器抽象层的驱动程序相交互，它包含了外设的驱动。它提供了访问外设和设备的API接口，而且不需要知道外设和设备的位置以及连接的方式（端口引脚（port pins），接口类型（type of interface））。这样，可以使得更高层的软件运行独立于ECU硬件层了。</p>
 <p><strong>复杂驱动层</strong>的范围从硬件直接到运行时环境。提供集成特殊目的功能的可能性，比如autosar规范没有限定的，非常高的定时限制的，或者用于迁移目的（migration purpose）</p>
@@ -181,25 +181,25 @@
 <p>处理程序（Handler）是一种特殊的接口，它控制者多个客户端对多个驱动的并发（concurrent），多线程（multiple）和异步（asynchronous）访问。执行缓冲（buffering），队列（queuing），仲裁（arbitration），多路复用（multiplexing）。它不改变数据的内容。处理程序通常包含在驱动或者接口中（SPIHandlerDriver，ADC Driver）。</p>
 <p>管理器（manager）为多个客户提供特定服务，他在纯处理程序（handler）不能从多个客户端进行抽象的时候特别重要。在处理程序之外，<strong>管理器可以评估和改变数据的内容</strong>。通常来说，管理器位于服务层（services layer）。比如NVRAM管理器可以处理内部或者外部内存（闪存，EEPROM）的并发访问。他也可以处理分布式的可靠的数据存储，数据检查和提供默认值等。</p>
 <p>库（libraries）是相关目的函数的集合，可以叫做BSW模块（包括RTE），SW-CS，或者集成代码（integration code），没有内部状态，不需要初始化，是同步的（没有等待的点）。Autosar包含了浮点计算，定点计算，浮点计算的插值（interpolation），定点计算的插值，位处理，E2E通信，CRC计算，扩展功能如滤波，加密（crypto）</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-3.webp" alt="AUTOSAR架构分层示意图，包含应用层、RTE、基础软件和ECU硬件"></p>
 <p>具体内容</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-4.webp" alt="AUTOSAR微控制器驱动架构分层示意图"></p>
 <p>SPIHandlerDriver 允许多个客户端对一个或者多个SPI总线的并发访问。在这里，片选信号不再由DIO驱动控制，而是由SPIHandlerDriver处理。</p>
 <p>复杂驱动里面包含了喷射控制装置，电动阀控制，以及增量位置检测。满足复杂传感器和执行器的功能和时序要求。</p>
 <p>输入输出硬件抽象不是从传感器和执行器来的。</p>
 <p>通信硬件抽象从通信控制器的位置以及ECU布局上面上面抽象而来的。</p>
 <p>下面是几种通信服务</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-5.webp" alt="通信服务架构图，展示PDU路由器、总线状态管理器及各类转换模块"></p>
 <p>常规通信堆栈属性（stack），信号网关（gateway）是Autosar COM的一部分，用来路由（route）信号。基于PUD的网关是PDU路由的一部分。</p>
 <p>内存服务包含了NVRAM管理器，用来管理不冲突的数据，从不同的内存驱动里面读和写。</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-6.webp" alt="AUTOSAR RTE分层架构图，展示从应用层到微控制器的软件栈"></p>
 <p>下面具体看看接口</p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-7.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-2-Autosar规范/image-12.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-7.webp" alt="AUTOSAR软件架构分层示意图，展示组件、接口与基础软件关系"></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-8.webp" alt="微控制器控制迷宫中不同颜色箭头的移动方向示意图"></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-9.webp" alt="嵌入式系统软件分层架构图，展示看门狗与存储服务的驱动调用关系"></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-10.webp" alt="分层通信协议数据单元封装与传递过程示意图"></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-11.webp" alt="AUTOSAR RTE通信架构分层示意图，展示各协议栈与驱动交互关系"></p>
+<p><img src="/img/posts/2022-6-2-Autosar规范/image-12.webp" alt="展示SW-C通过RTE层协调Transformer与AUTOSAR COM通信的架构图"></p>
 
         
     </div>

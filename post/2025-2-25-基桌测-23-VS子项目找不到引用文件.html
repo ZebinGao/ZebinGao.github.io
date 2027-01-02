@@ -124,7 +124,7 @@
             <p>问题如下，子项目拷贝到别的路径下面，就找不到引用文件了。即使重新加载，就在当前目录下也不行。</p>
 <p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image.webp" alt=""></p>
 <p>先说结论，用notepad打开项目文件，拉到最下面可以发现预编译失败导致的。更准确地说，因为之前的路径不存在。</p>
-<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-1.webp" alt="Visual Studio项目文件中NuGet包缺失的报错提示"></p>
 <p>补充知识：在vs 中禁用nuget包的源代码管理。对于加入源代码管理如TFS的解决方案，当使用nuget获取包时，下载的包并没有自动从源代码管理中排除，导致包（packages文件夹）会一同上传到服务器。若要排除nuget包的源代码管理，须在 解决方案同级目录下建立 .nuget 文件夹，并在其中创建 nuget.config 配置文件，在文件中设置 disableSourceControlIntegration 为 true，形如：</p>
 <figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs xml"><span class="hljs-meta">&lt;?xml version=<span class="hljs-string">&quot;1.0&quot;</span> encoding=<span class="hljs-string">&quot;utf-8&quot;</span>?&gt;</span><br><span class="hljs-tag">&lt;<span class="hljs-name">configuration</span>&gt;</span><br>  <span class="hljs-tag">&lt;<span class="hljs-name">solution</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">add</span> <span class="hljs-attr">key</span>=<span class="hljs-string">&quot;disableSourceControlIntegration&quot;</span> <span class="hljs-attr">value</span>=<span class="hljs-string">&quot;true&quot;</span> /&gt;</span><br>  <span class="hljs-tag">&lt;/<span class="hljs-name">solution</span>&gt;</span><br><span class="hljs-tag">&lt;/<span class="hljs-name">configuration</span>&gt;</span><br></code></pre></td></tr></table></figure>
 <p>另外，通过资源管理器创建以逗点“.”开始的文件夹是不允许的，会提示 “必须键入文件名”。则 .nuget 文件夹可通过命令行工具创建：</p>
@@ -138,14 +138,14 @@
 <p><strong>兼容性</strong>：需配合 Visual Studio 或 dotnet restore 使用，2025 年仍是主流实践。</p>
 <h3 id="修复-bash-nuget-command-not-found-错误"><a href="#修复-bash-nuget-command-not-found-错误" class="headerlink" title="修复 bash: nuget: command not found 错误"></a><strong>修复</strong> bash: nuget: command not found <strong>错误</strong></h3><p><strong>Windows（WSL 或 Git Bash）</strong>：</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 下载并配置到 PATH</span><br>curl -L -o nuget.exe https://dist.nuget.org/win-x86-commandline/latest/nuget.exe<br><span class="hljs-built_in">mkdir</span> -p <span class="hljs-variable">$HOME</span>/bin<br><span class="hljs-built_in">mv</span> nuget.exe <span class="hljs-variable">$HOME</span>/bin/nuget<br><span class="hljs-built_in">echo</span> <span class="hljs-string">&#x27;export PATH=&quot;$HOME/bin:$PATH&quot;&#x27;</span> &gt;&gt; ~/.bashrc<br><span class="hljs-built_in">source</span> ~/.bashrc<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-2.webp" alt="命令行界面显示执行nuget sources list列出NuGet源"></p>
 <p><strong>重定向输出到文件</strong>：</p>
 <p>bashCopy Code</p>
 <p>nuget sources list &gt; sources_list.txt</p>
 <p>然后，使用文本编辑器打开sources_list.txt 文件，查看内容是否正确显示。</p>
-<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-3.webp" alt="Visual Studio解决方案资源管理器中展示单元测试项目引用"></p>
+<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-4.webp" alt="显示NuGet包缺失报错的MSBuild项目文件代码截图"></p>
+<p><img src="/img/posts/2025-2-25-基桌测-23-VS子项目找不到引用文件/image-5.webp" alt="命令行界面显示NuGet源列表配置为官方nuget.org"></p>
 
         
     </div>

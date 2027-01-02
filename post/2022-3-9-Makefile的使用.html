@@ -133,10 +133,10 @@
 <p>Prerequisites也是文件名，用空格隔开，这些文件在target运行前必须存在，它们也可以成为依赖dependencies。</p>
 <p>make 程序根据规则的依赖关系，决定是否执行规则所定义的命令的过程我们称之为执行规则。</p>
 <p>通常，make 在执行命令行之前会把要执行的命令行输出到标准输出设备，我们称之为回显（echo）。但是，如果规则的命令行以字符“@”开始，则 make 在执行这个命令时就不会回显这个将要被执行的命令。</p>
-<p><img src="/img/posts/2022-3-9-Makefile的使用/image.webp" alt=""></p>
+<p><img src="/img/posts/2022-3-9-Makefile的使用/image.webp" alt="展示CS与Scala编译器生成DLL及最终编译为EXE的流程图"></p>
 <p>也谈在.NET 平台上使用Scala 语言(续)- 银河- 博客园(cnblogs.com)</p>
 <p>在上图中，第一行的五个文件是源程序文件，最后一行是我们要生成的目标文件，其余四个是编译过程中产生的中间文件，在目标文件生成之后，这些中间文件都可以被清除。</p>
-<p><img src="/img/posts/2022-3-9-Makefile的使用/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2022-3-9-Makefile的使用/image-1.webp" alt="显示ScalaNet项目Makefile文件内容的终端截图"></p>
 <p>第一行到第七行定义了一些变量，第八行开始引用定义的变量，引用方法是$(变量名)。</p>
 <p>第10行到第11行定义了一个规则，指明了如何从.cs文件生成.dll文件。Target是一个带有通配符(Wildcard)%的文件，用来匹配所有以.dll结尾的文件。对于%.dll: %.cs，表示所有的.dll文件依赖于对应的.cs文件。在command中$@ 表示该规则的目标文件名，$&lt;表示该规则的第一个依赖文件名。至于-out，-t，-r应该是具体编译器里面的指令。</p>
 <p>第13行的all是我们的终极目标，这个规则没有命令部分，仅仅是为了生成或更新它的依赖。我的理解是如果单独在cmd窗口写 makedotnet.exe 就会只生成dotnet.exe，如果写make，就会生成dotnet.exe和CsTest.exe。</p>

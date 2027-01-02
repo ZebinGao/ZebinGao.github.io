@@ -125,23 +125,23 @@
 <p>以某个链表题目为例，没有兴趣的可以跳过题目，这里只是作为背景介绍。</p>
 <p>将两个升序链表合并为一个新的 升序 链表并返回。新链表是通过拼接给定的两个链表的所有节点组成的。</p>
 <p>示例 1：</p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image.webp" alt="两条链表合并为一条按节点值排序的链表示意图"></p>
 <figure class="highlight inform7"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs inform7">输入：l1 = <span class="hljs-comment">[1,2,4]</span>, l2 = <span class="hljs-comment">[1,3,4]</span>输出：<span class="hljs-comment">[1,1,2,3,4,4]</span><br></code></pre></td></tr></table></figure>
 <p>给出的编译环境如下</p>
 <figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs ruby"><span class="hljs-comment"># Definition for singly-linked list.</span><br><span class="hljs-comment"># class ListNode:</span><br><span class="hljs-comment">#     def __init__(self, val=0, next=None):</span><br><span class="hljs-comment">#         self.val = val</span><br><span class="hljs-comment">#         self.next = next</span><br><span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span>:<br>    <span class="hljs-keyword">def</span> <span class="hljs-title function_">mergeTwoLists</span>(<span class="hljs-params"><span class="hljs-variable language_">self</span>, list1, list2</span>)<span class="hljs-symbol">:</span><br></code></pre></td></tr></table></figure>
 <p><strong>言归正传</strong>，首先正常报错情况应该是下面这样子，对于一个对象，当他没有某种属性的时候，是无法执行的。如下所示，a 被定义为None，因为没有val属性，所以在代码执行到这里就暂停了，没有输出后面的yes。</p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-1.webp" alt="Python代码中因访问None属性导致AttributeError报错"></p>
 <p>而力扣的编译器给出的情况则匪夷所思，在输出了合理的结果以及yes之后，又输出了None，并且报了AttributeError。有两点困惑。</p>
 <p>第一点，如果说list1本身是None的，又为何直接执行print(list1)却不是None。</p>
 <p>第二点，在做了if list1的判断之后，执行print(list1.val)就没有问题。</p>
 <p>第一点是我始终困惑的，第二点我的理解是，if判断避免了list1为None的情况。可是我不明白的是为什么，我对list1并没有做任何操作啊。难道说，这真是一种语法检查？</p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-2.webp" alt="Python代码运行报错：NoneType对象没有val属性"></p>
 <p>我验证了一下，有了ListNode(1)后，就可以直接print了，不需要加if判断。</p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image.webp" alt=""></p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-3.webp" alt="Python代码截图展示链表操作及测试输出结果"></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image.webp" alt="两条链表合并为一条按节点值排序的链表示意图"></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-1.webp" alt="Python代码中因访问None属性导致AttributeError报错"></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-2.webp" alt="Python代码运行报错：NoneType对象没有val属性"></p>
+<p><img src="/img/posts/2024-2-2-LeetCode-一个可以执行的AttributeError/image-3.webp" alt="Python代码截图展示链表操作及测试输出结果"></p>
 
         
     </div>

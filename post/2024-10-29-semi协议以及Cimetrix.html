@@ -122,21 +122,21 @@
     <div class="content markdown">
         
             <p>SEMI自动化协议标准是由SEMI®（国际半导体产业协会）统一制定的，是行业内供应商和客户之间不断发展的技术协议集合，大约有1200页的技术规范。</p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image.webp" alt="半导体设备通信协议SECS/GEM的分层架构与标准体系示意图"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-1.webp" alt="半导体设备端SECS/GEM标准主要应用分类示意图"></p>
 <p>E94-1000，SEMI协议中的E94标准主要用于控制作业管理。</p>
 <figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs sql">Control job 控制状态机<br>Queued 排队状态，ControlJob创建后开始依次排队<br>Selected 锁定状态，processing resource 为当前Control Job保留，等待物料的到达。<br>WaitingForStart 等待启动状态，等待手动启动或者host主机的Command指令（StartMethod需要设置为<span class="hljs-literal">false</span>）<br>Executing 执行状态，ControlJob中的每个ProcessJob依次初始化<br>Paused 暂停状态，可以修改PJ以及CJ的参数。<br>Completed 完成状态，CJ以及所有PJ已经完成，停止或者取消。<br><span class="hljs-number">1</span><span class="hljs-keyword">Create</span>,<span class="hljs-number">2</span> Cancel,Abort,Stop,<span class="hljs-number">3</span> processing resource has capacity<br><span class="hljs-number">4</span> De<span class="hljs-operator">-</span><span class="hljs-keyword">Select</span>, <span class="hljs-number">5</span> StartMethod <span class="hljs-operator">=</span> Auto, <span class="hljs-number">6</span> StartMethod <span class="hljs-operator">=</span> <span class="hljs-literal">false</span>,<br><span class="hljs-number">7</span> <span class="hljs-keyword">START</span>, <span class="hljs-number">8</span> Pause, <span class="hljs-number">9</span> Resume <span class="hljs-number">10</span> <span class="hljs-keyword">all</span> PJs have completed<br><span class="hljs-number">11</span> CJStop, <span class="hljs-number">12</span> CJAbort, <span class="hljs-number">13</span> CJ <span class="hljs-keyword">is</span> deleted<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-2.webp" alt="控制作业状态模型图，展示从排队到完成的各状态转换流程"></p>
 <p>E40-0301,标准主要用于工艺流程管理。</p>
 <figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><code class="hljs sql">Queued<span class="hljs-operator">/</span>Pooled 队列池状态，processing resources被分配到PJs。<br>SettingUp，准备启动状态，等待物料到达。<br>WaitingForStart 等待手动启动指令<br>Processing 运行状态，根据recipe运行<br>ProcessComplete  运行完成状态<br>Stopping 终止状态，中止当前的活动<br>Pausing 准备停止状态，<br>Paused 停止状态<br>Aborting 快速终止状态<br><span class="hljs-number">1</span> accept PJ <span class="hljs-keyword">create</span> request, <span class="hljs-number">2</span> <span class="hljs-keyword">allocate</span> processing resource<br><span class="hljs-number">3</span> PRProcessStart <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-keyword">set</span>, <span class="hljs-number">4</span> PRProcessing <span class="hljs-keyword">is</span> <span class="hljs-keyword">set</span>, <span class="hljs-number">5</span> <span class="hljs-keyword">Start</span><br><span class="hljs-number">6</span> completed, <span class="hljs-number">7</span> completed, <span class="hljs-number">8</span> Pause, <span class="hljs-number">9</span> Pause, <span class="hljs-number">10</span> Resume,<br><span class="hljs-number">11</span> Stop, <span class="hljs-number">12</span> Stop, <span class="hljs-number">13</span> Abort, <span class="hljs-number">14</span> Abort, <span class="hljs-number">15</span> Abort, <span class="hljs-number">16</span> complete<br><span class="hljs-number">17</span> complete, <span class="hljs-number">18</span> cancel, abort, stop<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-3.webp" alt="展示Process Job状态模型的状态机图，包含执行、暂停和终止等状态转换"></p>
 <p>基片(Substrate)主要有两个流程，transport和processing，传输和加工。</p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-4.webp" alt="简单设备基板状态模型图，展示运输与处理流程"></p>
 <p>加工流程</p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-5.webp" alt="图3.4展示了处理状态转换流程，包含初始化、空闲、设置、就绪、执行及暂停等状态"></p>
 <p>整体感觉就是三个状态，开始，进行以及结束。整个流程的划分也是按照人对事务认知的逻辑进行的，常见的三段式。收到开始指令，检查当前状态，资源是否释放，材料是否准备好，然后开始执行。其中有温度和DC电源的控制。如果需要取消作业，分为stop和abort两种，abort属于快速停止。</p>
 <p>Cimetrix介绍。</p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-6.webp" alt="紫色背景上展示老子关于千里之行始于足下的英文名言"></p>
 <figure class="highlight objectivec"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs objectivec">CCF框架工作分解（Breakdown）<br>千里之行，始于足下。——老子.<br>“小心那第一步，麦克，它是露露!”——兔八哥<br></code></pre></td></tr></table></figure>
 <p><code>伟大的哲学家老子和兔八哥的这两句名言比乍一看有更多的共同点。在旅程的开始，有你未知的元素。令人兴奋的是，这可能是一个伟大的旅程，但也有一个未知的因素使得迈出第一步尤为困难。如果你还没有为成功的旅程做好准备，那第一步可能就是“露露”。</code></p>
 <p><code>类似地，当开始一个新的设备控制应用程序时，会有因为最终好的产品而产生的兴奋，但也有不知道最好从哪里开始的困惑。CIMControlFrameowrk (CCF)提供了一个很好的培训计划，帮助您入门，并提供了许多帮助创建一流设备控制应用程序的构件。即使有了这些优秀的入门工具，许多用户仍然会有这样的问题:“我该怎么办”？</code></p>
@@ -203,16 +203,16 @@
 <p>To learn more about CCF, visit the CIMControlFrameworkpage on our website!</p>
 <p>Topics: SECS/GEM, EDA/Interface A, Equipment Control-Software Products, Cimetrix Products</p>
 <p>Posted by Derek Lindsey: Product Manager on Mar 8, 2017 1:00:00 PM</p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-13.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-14.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-15.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-8.webp" alt="一位穿蓝色衬衫的男士在红砖墙前微笑"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-9.webp" alt="半导体设备通信协议SECS/GEM的分层架构与标准体系示意图"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-10.webp" alt="半导体设备端SECS/GEM标准主要应用分类示意图"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-11.webp" alt="控制作业状态模型的状态机图，展示作业从入队到完成的各状态转换"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-12.webp" alt="展示PROCESS JOB状态机模型，包含队列、执行、暂停和终止等状态转换"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-13.webp" alt="简单设备基板状态模型的状态机图，包含运输和处理两个区域"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-14.webp" alt="展示处理状态图，包含初始化、空闲、设置、就绪和执行等状态转换"></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-15.webp" alt="浅紫色背景上展示老子关于千里之行始于足下的英文名言"></p>
 <p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-16.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-17.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-29-semi协议以及Cimetrix/image-17.webp" alt="一位穿蓝色衬衫的男士站在红砖墙前微笑"></p>
 
         
     </div>

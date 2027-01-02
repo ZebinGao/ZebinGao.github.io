@@ -183,7 +183,7 @@
 <p>saucepans 炖锅</p>
 <p>tin cullender 锡壶</p>
 <p>机考挂了，从此每天一刷</p>
-<p><img src="/img/posts/2021-12-17-单词以及代码/image.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-17-单词以及代码/image.webp" alt="力扣平台第42题接雨水问题的题目描述与示例截图"></p>
 <p>第一种解法，测试用例通过率45%</p>
 <p>思路如下:</p>
 <p>两个指针，都是从左开始</p>
@@ -246,7 +246,7 @@
             point2 +=1
 
     return vol
-</code></pre><p><img src="/img/posts/2021-12-17-单词以及代码/image-1.webp" alt=""></p>
+</code></pre><p><img src="/img/posts/2021-12-17-单词以及代码/image-1.webp" alt="代码执行结果截图显示输入4,2,3时输出0但预期结果为1"></p>
 <p>第二种解法，通过率99%，但是最后一个用例超出时间限制</p>
 <p>考虑到每次填空白的依据是左右两边的最大值，我可以每次遍历的时候，寻找左右两边的最大值，代价就是循环次数太多。</p>
 <p>如果想骗取100%的通过率，可以针对最后一次用例，设置专门返回值，跳过程序主体。。。</p>
@@ -299,8 +299,8 @@
     print(a)
 
     return a
-</code></pre><p><img src="/img/posts/2021-12-17-单词以及代码/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2021-12-17-单词以及代码/image-3.webp" alt=""></p>
+</code></pre><p><img src="/img/posts/2021-12-17-单词以及代码/image-2.webp" alt="代码执行结果截图显示超出时间限制"></p>
+<p><img src="/img/posts/2021-12-17-单词以及代码/image-3.webp" alt="代码运行截图显示超出时间限制的错误提示"></p>
 <p>第三种解法，参考官方答案，使用动态规划。在遍历开始之前，使用两个数组分别存储左右最大值，用官方的说法就是，牺牲空间换取时间。</p>
 <p>class Solution:</p>
 <pre><code>def trap(self, height: List\[int\]) -&amp;gt; int:
@@ -334,7 +334,7 @@
         height\[i\] = min(lisleft\[i\],lisright\[i\])
 
     return sum(height)-sum1
-</code></pre><p><img src="/img/posts/2021-12-17-单词以及代码/image-4.webp" alt=""></p>
+</code></pre><p><img src="/img/posts/2021-12-17-单词以及代码/image-4.webp" alt="编程题提交通过，显示执行时间32ms、内存15.4MB"></p>
 
         
     </div>

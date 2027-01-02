@@ -146,19 +146,19 @@
 <p>创建栈帧 (Stack Frame)： 系统为被调用的函数 function_B 创建一个新的数据结构，称为栈帧。</p>
 <p>保存现场： 将当前函数 function_A 的关键信息压入栈中，包括：返回地址 (Return Address)： function_B 执行完毕后，程序应该回到 function_A 的哪一行代码继续执行。函数参数 (Arguments)。局部变量 (Local Variables) 的空间。</p>
 <p>控制权转移： 栈顶指针移动到 function_B 的栈帧，程序开始执行 function_B 的代码。</p>
-<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image.webp" alt="函数调用栈帧结构示意图，展示栈基、栈指针与局部变量布局"></p>
 <p>当一个函数（function_B）执行完毕，准备返回时，系统会执行一系列**出栈（Pop）**操作：</p>
 <p>销毁栈帧： function_B 的栈帧被销毁（或释放），该函数的所有局部变量随之消失。</p>
 <p>恢复现场： 栈顶指针回退到上一个栈帧（function_A 的栈帧）。</p>
 <p>控制权返回： 系统使用之前保存的返回地址，将程序执行流程跳回到调用者 function_A 中断的地方。</p>
-<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image-1.webp" alt="函数调用栈帧结构示意图，展示call与ret指令的执行过程"></p>
 <p>在通用树的深度优先遍历中，遍历策略被简化为三种有意义的模式：</p>
 <p>模式                  顺序         意义</p>
 <p>前序 (Preorder) 根 → 所有子树 先处理父级，再处理子级。</p>
 <p>后序 (Postorder) 所有子树 → 根 先处理子级，再处理父级。 (由内向外)</p>
 <p>广度优先 (BFS) 按层级访问 按层级处理。</p>
-<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image-2.webp" alt="函数调用栈帧结构示意图，展示栈基、栈指针及参数偏移定位方式"></p>
+<p><img src="/img/posts/2025-12-11-基桌测-四十九-UI结构树的遍历/image-3.webp" alt="函数调用时栈帧结构、寄存器状态及call与ret指令执行流程示意图"></p>
 
         
     </div>

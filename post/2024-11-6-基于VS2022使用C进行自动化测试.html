@@ -127,21 +127,21 @@
 <p><a target="_blank" rel="noopener" href="https://info.support.huawei.com/info-finder/encyclopedia/zh/DNS%E8%BF%87%E6%BB%A4.html">https://info.support.huawei.com/info-finder/encyclopedia/zh/DNS%E8%BF%87%E6%BB%A4.html</a></p>
 <p>下面是自动化测试的两个例子。第一个例子主要介绍如何使用VS2022自带的测试工具以及MSTest框架的使用，第二个例子主要是显示了一个windows自带的calculator的自动化测试。</p>
 <p>右击要进行测试的公共类，其中有一个简单的方法Add(),实现两个数字相加，选择创建单元测试，测试方法默认是断言失败。</p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image.webp" alt="Visual Studio右键菜单展示创建单元测试选项"></p>
 <p>自动生产测试框架，编辑测试用例，打开“测试”下的“测试资源管理器”，运行测试，结果如下。</p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-1.webp" alt="Visual Studio中运行单元测试并显示测试结果通过"></p>
 <p>第二个例子，所有的资源可以在GitHub官网找到，链接如下</p>
 <p><a target="_blank" rel="noopener" href="https://github.com/Microsoft/WinAppDriver">https://github.com/Microsoft/WinAppDriver</a></p>
 <p>具体步骤如下</p>
 <figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs markdown"><span class="hljs-section">### Install &amp; Run WinAppDriver</span><br><span class="hljs-bullet">1.</span> Download Windows Application Driver installer from <span class="language-xml">&lt;https://github.com/Microsoft/WinAppDriver/releases&gt;</span><br><span class="hljs-bullet">2.</span> Run the installer on a Windows 10 machine where your application under test is installed and will be tested<br><span class="hljs-bullet">3.</span> Enable [<span class="hljs-string">Developer Mode</span>](<span class="hljs-link">https://docs.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development</span>) in Windows settings<br><span class="hljs-bullet">4.</span> Run <span class="hljs-code">`WinAppDriver.exe`</span> from the installation directory (E.g. <span class="hljs-code">`C:\Program Files (x86)\Windows Application Driver`</span>)<br></code></pre></td></tr></table></figure>
 <p>开始监听</p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-2.webp" alt="命令行窗口中启动WinAppDriver并指定监听端口"></p>
 <p>先rebuild，再开始测试，结果如下</p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image.webp" alt=""></p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-3.webp" alt="Visual Studio中运行计算器自动化测试，测试全部通过"></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image.webp" alt="Visual Studio右键菜单展示创建单元测试选项"></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-1.webp" alt="Visual Studio中运行单元测试并显示测试结果通过"></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-2.webp" alt="命令行窗口中启动WinAppDriver并指定监听端口"></p>
+<p><img src="/img/posts/2024-11-6-基于VS2022使用C进行自动化测试/image-3.webp" alt="Visual Studio中运行计算器自动化测试，测试全部通过"></p>
 
         
     </div>

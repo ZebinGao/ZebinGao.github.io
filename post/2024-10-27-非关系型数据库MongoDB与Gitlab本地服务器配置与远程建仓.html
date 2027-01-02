@@ -122,181 +122,181 @@
     <div class="content markdown">
         
             <p>不得不感慨，技术的进步真的是日新月异。上海图书馆找的资料，还是2021年6月第一次印刷的，用来举例子的版本是4.2.0。而当我去网上找的时候，已经没有了。最新的版本是8.0.3，最老的是5.0.30。按照教程要配置系统环境变量，添加文件夹，设置dbpath，而最新版本的安装完就能用，直接能连上http:\\localhost:27017。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image.webp" alt="显示版本选择下拉菜单，当前选中8.0.3版本"></p>
 <p>安装一，MongoDB Community Server，一路默认就可以了。</p>
 <p>安装二，MongoDB Shell，一路默认就可以了。找到mongosh.exe，输入连接字符串，或者直接回车就行了。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-1.webp" alt="MongoDB终端连接成功并显示数据库列表的命令行界面截图"></p>
 <p>安装三，VSCode插件</p>
 <p>MongoDB的使用</p>
 <p>插入数据</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-2.webp" alt="MongoDB终端执行插入用户XiaoGao并返回ID的代码截图"></p>
 <p>查询数据</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-3.webp" alt="MongoDB终端执行db.users.find()查询返回用户文档"></p>
 <p>插入多条数据，格式类似于一个数组，用法和python很类似。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-4.webp" alt="MongoDB执行insertMany插入两条用户数据并返回结果"></p>
 <p>负序排列，并且限制显示个数为3</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-5.webp" alt="MongoDB查询结果截图，按id降序排列并限制返回3条用户数据"></p>
 <p>再加上.skip(1)，可以跳过第一条数据。</p>
 <p>查找并且只返回字段的某一部分</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-6.webp" alt="MongoDB查询id为3的用户并仅返回name字段的执行结果截图"></p>
 <p>查找大于6的用户。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-7.webp" alt="MongoDB查询id大于6的用户返回LiaoDou和JiaoBao的截图"></p>
 <p>正则表达式，name中包含大写字母‘J’.</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-8.webp" alt="MongoDB正则查询示例，匹配以J开头的用户名"></p>
 <p>聚合，统计id大于等于3的用户</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-9.webp" alt="MongoDB终端执行countDocuments查询用户数量及条件筛选结果"></p>
 <p>最后，mongoDB和传统关系型数据库的比较图，来自于B站GeekHour</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-11.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-10.webp" alt="MongoDB与MySQL数据库概念术语对照对比图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-11.webp" alt="MongoDB与MySQL数据库应用场景对比图表"></p>
 <p>Gitlab服务器配置，资源都是网上找的。</p>
 <p>GitLab相关文件<br>链接：<a target="_blank" rel="noopener" href="https://pan.baidu.com/s/1KfLBB-C20MykXFJiVMMZqQ">https://pan.baidu.com/s/1KfLBB-C20MykXFJiVMMZqQ</a><br>提取码：t0g3</p>
 <p>博客地址</p>
 <p>Git学习笔记 - 搭建GitLab服务器与Idea集成GitLab_gitlab社区版配置idea-CSDN博客</p>
 <p>GitLab现在支持Centos版本只有Centos7，所以需要准备一个系统为CentOS7以上版本的服务器，要求内存 4G，磁盘50G。关闭服务器的防火墙，并且将主机名和IP配置好，保证服务器可以上网。这里安装的是GitLab CE社区版，使用的是通过 虚拟机VMware软件创建的服务器。密钥如下</p>
 <figure class="highlight objectivec"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs objectivec">vmware12许可证密钥最新<br><span class="hljs-number">5</span>A02H-AU243-TZJ49-GTC7K<span class="hljs-number">-3</span>C61N<span class="hljs-comment">//VF5XA-FNDDJ-085GZ-4NXZ9-N20E6//UC5MR-8NE16-H81WY-R7QGV-QG2D8</span><br>ZG1WH-ATY96-H80QP-X7PEX-Y30V4<span class="hljs-comment">//AA3E0-0VDE1-0893Z-KGZ59-QGAVF//FF31K-AHZD1-H8ETZ-8WWEZ-WUUVA</span><br>CV7T2<span class="hljs-number">-6</span>WY5Q<span class="hljs-number">-48</span>EWP-ZXY7X-QGUWD<span class="hljs-comment">//CG54H-D8D0H-H8DHY-C6X7X-N2KG6//ZC3WK-AFXEK-488JP-A7MQX-XL8YF</span><br>AC5XK<span class="hljs-number">-0</span>ZD4H<span class="hljs-number">-088</span>HP<span class="hljs-number">-9</span>NQZV-ZG2R4<span class="hljs-comment">//ZC5XK-A6E0M-080XQ-04ZZG-YF08D//ZY5H0-D3Y8K-M89EZ-AYPEG-MYUA8</span><br>FF590<span class="hljs-number">-2</span>DX83-M81LZ-XDM7E-<span class="hljs-built_in">MKUT4</span><span class="hljs-comment">//FF31K-AHZD1-H8ETZ-8WWEZ-WUUVA//CV7T2-6WY5Q-48EWP-ZXY7X-QGUWD</span><br>AALYG<span class="hljs-number">-20</span>HVE-WHQ13<span class="hljs-number">-67</span>MUP-XVMF3<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-13.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-14.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-15.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-16.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-17.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-18.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-19.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-20.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-21.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-22.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-23.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-24.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-25.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-26.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-27.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-28.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-29.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-30.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-31.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-32.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-33.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-34.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-12.webp" alt="VMware Workstation Pro 12新建虚拟机向导界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-13.webp" alt="虚拟机向导显示安装来源选择界面，当前选中稍后安装系统选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-14.webp" alt="VMware新建虚拟机向导选择Linux系统CentOS 64位"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-15.webp" alt="VMware新建虚拟机向导界面，设置名称为gitlab-server"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-16.webp" alt="虚拟机向导界面显示内存分配设置，当前选择4096MB"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-17.webp" alt="虚拟机网络设置界面显示NAT模式已选中"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-18.webp" alt="虚拟机创建新虚拟磁盘的设置界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-19.webp" alt="虚拟机新建向导中设置CentOS 64位系统磁盘容量为50GB的界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-20.webp" alt="VMware虚拟机创建完成界面，显示GitLab服务器配置信息"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-21.webp" alt="VMware虚拟机设置界面中挂载CentOS 7系统镜像文件"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-22.webp" alt="CentOS 7安装界面截图，红框标注了Install CentOS 7选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-23.webp" alt="CentOS 7安装界面显示语言选择，简体中文已高亮"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-24.webp" alt="Windows系统本地化设置界面显示键盘输入法为汉语"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-25.webp" alt="显示添加键盘布局的弹窗，列表中选中了英语（美国）"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-26.webp" alt="CentOS 7安装界面选择GNOME桌面环境及附加选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-27.webp" alt="CentOS 7安装时的网络和主机名配置界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-28.webp" alt="CentOS 7安装界面显示磁盘分区设置选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-29.webp" alt="Linux系统安装界面显示软件源、安装位置和网络配置选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-30.webp" alt="CentOS 7安装界面设置root密码提示过短"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-31.webp" alt="CentOS 7安装界面创建用户zebin并设置密码"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-32.webp" alt="CentOS系统安装完成界面提示重启后使用"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-33.webp" alt="显示用户名为zebin的Windows系统登录界面，密码已输入"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-34.webp" alt="Windows桌面右键菜单显示打开终端选项"></p>
 <p>尝试网络连接</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-35.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-35.webp" alt="Linux终端窗口中执行ping命令测试百度网站连通性"></p>
 <p>查看虚拟机的IP地址</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-36.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-36.webp" alt="Linux终端显示ens33网卡配置的ifconfig命令输出截图"></p>
 <p>查看防火墙状态</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-37.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-37.webp" alt="Linux终端显示防火墙服务运行状态为active"></p>
 <p>关闭防火墙，需要认证管理员密码</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-38.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-39.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-38.webp" alt="系统服务管理弹窗提示需要输入管理员密码进行认证"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-39.webp" alt="Linux终端显示防火墙服务已停止且状态为inactive"></p>
 <p>使用Xshell7软件（网盘里面有提供）连接到该虚拟机服务器，可以使用Xshell的终端对该服务器进行操作。安装完成后，使用注册补丁文件，将NetSarang.7.x.Patch.exe复制到安装目录下运行，点击应用即可。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-40.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-40.webp" alt="Xshell 7新建SSH连接界面，显示主机IP和端口配置"></p>
 <p>不知道为啥是德语，但是我看着挺亲切，sitzung是会话的意思，Verbindung是连接的意思，Benutzername是用户名的意思。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-41.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-41.webp" alt="GitLab服务器连接设置界面的用户认证配置截图"></p>
 <p>annehmen是拿取的意思，speichern是保存的意思。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-42.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-42.webp" alt="SSH安全警告弹窗提示未知主机密钥并询问是否接受"></p>
 <p>连接成功</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-43.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-43.webp" alt="Xshell 7终端成功连接GitLab服务器并显示命令提示符"></p>
 <p>Yum 在线安装 gitlab- ce 时，需要下载几百M的安装文件，非常耗时，所以最好提前把所需RPM包下载到本地，然后使用离线rpm的方式安装，将此安装包（网盘里面有提供）通过xftp上传到服务器 /opt/module 目录下即可。RPM包：RPM是 LINUX 下的一种软件的可执行程序，用来安装软件。这种软件安装包通常是一个RPM包（Redhat Linux Packet Manager，就是Redhat的包管理器），后缀是.rpm。</p>
 <p>gitlab- ce的RPM包下载地址：</p>
 <figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs ruby"><span class="hljs-symbol">https:</span>/<span class="hljs-regexp">/packages.gitlab.com/gitlab</span><span class="hljs-regexp">/gitlab-ce/packages</span><span class="hljs-regexp">/el/</span><span class="hljs-number">7</span>/gitlab-ce-<span class="hljs-number">15.2</span>.<span class="hljs-number">2</span>-ce.<span class="hljs-number">0</span>.el7.x86_64.rpm<br></code></pre></td></tr></table></figure>
 <p>在Linux服务器下，先切换到root权限，再创建module文件夹并显示当前目录下所有文件夹。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-44.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-44.webp" alt="终端截图显示用户切换root后进入/opt目录并查看包含rh模块的文件列表"></p>
 <p>使用xftp连接linux服务器（要使用root用户才能进行传输）。xftp是一个可以向服务器进行文件上传下载的软件（网盘里面有提供）。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-45.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-45.webp" alt="Xftp 7软件中配置SFTP连接GitLab服务器的界面截图"></p>
 <p>allgemein是所有的意思，Option是选择的意思，verbinden也是连接的意思，不过是动词的形式。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-46.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-46.webp" alt="FTP客户端设置界面显示UTF-8编码和文件路径配置"></p>
 <p>单击选中，向右传输</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-47.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-47.webp" alt="Xftp界面展示将GitLab RPM包上传至Linux服务器目录"></p>
 <p>上传成功</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-48.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-48.webp" alt="终端显示进入module目录后列出gitlab-ce安装包文件"></p>
 <p>在安装GitLab之前可以将当前虚拟机拍摄一份快照（相当于进行备份），如果安装过程中出现问题时，可以恢复快照，将虚拟机恢复到之前的状态。</p>
 <p>注意：在恢复快照时，由于虚拟机默认是dhcp，可能会导致IP地址发生改变。如果需要指定IP地址的话，则需要重新设置IP地址，可参考博客 。VMware虚拟机 Centos7 配置静态IP和DNS_虚拟机dns配置教程域名和ip地址-CSDN博客</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-49.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-50.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-51.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-49.webp" alt="VMware虚拟机右键菜单展示快照相关操作选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-50.webp" alt="GitLab服务器虚拟机快照创建对话框，显示名称和描述输入框"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-51.webp" alt="VirtualBox快照管理器显示GitLab安装包的当前状态"></p>
 <p>由于centos安装gitlab步骤比较繁琐，因此可以参考官网安装的执行命令编写gitlab的安装脚本。</p>
 <p>（1）在module目录下创建脚本文件：vim gitlab-install.sh</p>
 <figure class="highlight css"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs css">单击按键<span class="hljs-selector-tag">i</span>，进入编辑模式，输入相关文本。<br>单击esc键，退出编辑模式，进入命令模式。<br>输入:wq，退出vim并保存文件内容。<br>:wq   退出并保存文件内容<br>:q!   强制退出不保存文件内容<br>给脚本增加执行权限：chmod +x gitlab-install.sh<br>执行该脚本，开始安装 gitlab-ce（一定要保证服务器可以上网）:./gitlab-install.sh<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-52.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-53.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-52.webp" alt="Linux终端窗口显示安装GitLab和配置服务的命令"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-53.webp" alt="Linux终端中执行chmod命令修改GitLab安装脚本权限"></p>
 <p>安装成功</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-54.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-54.webp" alt="终端显示GitLab安装成功的心形ASCII艺术字和提示信息"></p>
 <figure class="highlight erlang-repl"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs erlang-repl">使用 gitlab-ctl reconfigure 初始化GitLab 服务。<br>出现 gitlab reconfigured! 表示初始化成功。<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-55.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-55.webp" alt="GitLab安装完成提示默认管理员账户root及初始密码存储位置"></p>
 <figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs sql">执行命令 gitlab<span class="hljs-operator">-</span>ctl <span class="hljs-keyword">start</span> 启动GitLab 服务。<br>启动GitLab服务：gitlab<span class="hljs-operator">-</span>ctl <span class="hljs-keyword">start</span><br>查看GitLab服务状态：gitlab<span class="hljs-operator">-</span>ctl status<br>停止GitLab服务：gitlab<span class="hljs-operator">-</span>ctl stop<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-56.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-56.webp" alt="终端显示GitLab相关进程的运行状态和PID信息"></p>
 <p>访问gitlab浏览器，可以在host文件里面，添加一条注释，gitlab-server表示192.168.35.128的IP地址，也可以直接在浏览器里面输入192.168.35.128.</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-57.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-57.webp" alt="Windows系统etc目录下hosts文件位置截图"></p>
 <p>使用命令cat /etc/gitlab/initial_root_password查看GitLab自动生成的root用户的密码。</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-58.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-59.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-58.webp" alt="GitLab终端显示初始root密码及重置提示"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-59.webp" alt="登录界面截图，用户名输入root，密码已填写，红箭头指向忘记密码链接"></p>
 <p>修改密码</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-60.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-60.webp" alt="用户菜单下拉列表中高亮显示编辑个人资料选项"></p>
 <p>远程建仓</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-61.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-61.webp" alt="GitLab创建项目页面，显示名称、URL和可见性设置"></p>
 <p>建仓完成</p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-62.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-7.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-13.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-14.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-15.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-16.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-17.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-18.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-19.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-20.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-21.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-22.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-23.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-24.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-25.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-26.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-27.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-28.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-29.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-30.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-31.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-32.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-33.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-34.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-35.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-36.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-37.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-38.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-39.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-40.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-41.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-42.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-43.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-44.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-45.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-46.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-47.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-48.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-49.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-50.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-51.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-52.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-53.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-54.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-55.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-56.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-57.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-58.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-59.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-60.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-61.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-62.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-62.webp" alt="GitLab项目页面显示SSH密钥和CI/CD配置提示"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image.webp" alt="显示版本选择下拉菜单，当前选中8.0.3版本"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-1.webp" alt="MongoDB终端连接成功并显示数据库列表的命令行界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-2.webp" alt="MongoDB终端执行插入用户XiaoGao并返回ID的代码截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-3.webp" alt="MongoDB终端执行db.users.find()查询返回用户文档"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-4.webp" alt="MongoDB执行insertMany插入两条用户数据并返回结果"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-5.webp" alt="MongoDB查询结果截图，按id降序排列并限制返回3条用户数据"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-6.webp" alt="MongoDB查询id为3的用户并仅返回name字段的执行结果截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-7.webp" alt="MongoDB查询id大于6的用户返回LiaoDou和JiaoBao的截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-8.webp" alt="MongoDB正则查询示例，匹配以J开头的用户名"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-9.webp" alt="MongoDB终端执行countDocuments查询用户数量及条件筛选结果"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-10.webp" alt="MongoDB与MySQL数据库概念术语对照对比图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-11.webp" alt="MongoDB与MySQL数据库应用场景对比图表"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-12.webp" alt="VMware Workstation Pro 12新建虚拟机向导界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-13.webp" alt="虚拟机向导显示安装来源选择界面，当前选中稍后安装系统选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-14.webp" alt="VMware新建虚拟机向导选择Linux系统CentOS 64位"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-15.webp" alt="VMware新建虚拟机向导界面，设置名称为gitlab-server"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-16.webp" alt="虚拟机向导界面显示内存分配设置，当前选择4096MB"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-17.webp" alt="虚拟机网络设置界面显示NAT模式已选中"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-18.webp" alt="虚拟机创建新虚拟磁盘的设置界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-19.webp" alt="虚拟机新建向导中设置CentOS 64位系统磁盘容量为50GB的界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-20.webp" alt="VMware虚拟机创建完成界面，显示GitLab服务器配置信息"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-21.webp" alt="VMware虚拟机设置界面中挂载CentOS 7系统镜像文件"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-22.webp" alt="CentOS 7安装界面截图，红框标注了Install CentOS 7选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-23.webp" alt="CentOS 7安装界面显示语言选择，简体中文已高亮"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-24.webp" alt="Windows系统本地化设置界面显示键盘输入法为汉语"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-25.webp" alt="显示添加键盘布局的弹窗，列表中选中了英语（美国）"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-26.webp" alt="CentOS 7安装界面选择GNOME桌面环境及附加选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-27.webp" alt="CentOS 7安装时的网络和主机名配置界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-28.webp" alt="CentOS 7安装界面显示磁盘分区设置选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-29.webp" alt="Linux系统安装界面显示软件源、安装位置和网络配置选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-30.webp" alt="CentOS 7安装界面设置root密码提示过短"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-31.webp" alt="CentOS 7安装界面创建用户zebin并设置密码"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-32.webp" alt="CentOS系统安装完成界面提示重启后使用"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-33.webp" alt="显示用户名为zebin的Windows系统登录界面，密码已输入"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-34.webp" alt="Windows桌面右键菜单显示打开终端选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-35.webp" alt="Linux终端窗口中执行ping命令测试百度网站连通性"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-36.webp" alt="Linux终端显示ens33网卡配置的ifconfig命令输出截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-37.webp" alt="Linux终端显示防火墙服务运行状态为active"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-38.webp" alt="系统服务管理弹窗提示需要输入管理员密码进行认证"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-39.webp" alt="Linux终端显示防火墙服务已停止且状态为inactive"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-40.webp" alt="Xshell 7新建SSH连接界面，显示主机IP和端口配置"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-41.webp" alt="GitLab服务器连接设置界面的用户认证配置截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-42.webp" alt="SSH安全警告弹窗提示未知主机密钥并询问是否接受"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-43.webp" alt="Xshell 7终端成功连接GitLab服务器并显示命令提示符"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-44.webp" alt="终端截图显示用户切换root后进入/opt目录并查看包含rh模块的文件列表"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-45.webp" alt="Xftp 7软件中配置SFTP连接GitLab服务器的界面截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-46.webp" alt="FTP客户端设置界面显示UTF-8编码和文件路径配置"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-47.webp" alt="Xftp界面展示将GitLab RPM包上传至Linux服务器目录"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-48.webp" alt="终端显示进入module目录后列出gitlab-ce安装包文件"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-49.webp" alt="VMware虚拟机右键菜单展示快照相关操作选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-50.webp" alt="GitLab服务器虚拟机快照创建对话框，显示名称和描述输入框"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-51.webp" alt="VirtualBox快照管理器显示GitLab安装包的当前状态"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-52.webp" alt="Linux终端窗口显示安装GitLab和配置服务的命令"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-53.webp" alt="Linux终端中执行chmod命令修改GitLab安装脚本权限"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-54.webp" alt="终端显示GitLab安装成功的心形ASCII艺术字和提示信息"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-55.webp" alt="GitLab安装完成提示默认管理员账户root及初始密码存储位置"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-56.webp" alt="终端显示GitLab相关进程的运行状态和PID信息"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-57.webp" alt="Windows系统etc目录下hosts文件位置截图"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-58.webp" alt="GitLab终端显示初始root密码及重置提示"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-59.webp" alt="登录界面截图，用户名输入root，密码已填写，红箭头指向忘记密码链接"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-60.webp" alt="用户菜单下拉列表中高亮显示编辑个人资料选项"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-61.webp" alt="GitLab创建项目页面，显示名称、URL和可见性设置"></p>
+<p><img src="/img/posts/2024-10-27-非关系型数据库MongoDB与Gitlab本地服务器配置与远程建仓/image-62.webp" alt="GitLab项目页面显示SSH密钥和CI/CD配置提示"></p>
 
         
     </div>

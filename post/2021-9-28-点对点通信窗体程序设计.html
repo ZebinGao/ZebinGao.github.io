@@ -121,27 +121,27 @@
 
     <div class="content markdown">
         
-            <p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image.webp" alt=""></p>
+            <p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image.webp" alt="局域网聊天工具界面显示因防火墙未关闭导致消息发送失败"></p>
 <pre><code>  通常的通信方式是服务器和客户端模式，现在我使用的是P2P模式，也就是点对点通信，主机自己既是主机开启侦听，同时又是客户端，发起数据流写入的请求。用的通信协议是TCP/IP，也叫传输控制协议。另一种协议是UDP协议，另一种是用户数据报协议。顾名思义，前者功能更为强大，传输更为稳定，数据不会丢失，毕竟在控制下嘛，建立了连接。另外在一个线程里面开启了定时器，每一秒刷新一次，将数据流写入用来显示的rtbContent文本框。
 </code></pre><p>因为教材本身省略了一些代码，我花了钱充了CSDN的会员下载了源码，248块钱呢。第一次下载的资源只有前八章，第二次下载才是所有章节的源码。可能是旧版本的问题，或者什么组件没有装，反正我要在高级window功能里面勾选下面第一行的功能。打开高级window的功能也费了一番功夫，因为Windows版本更新后变化很大，很多解决方案是旧版本的，后来发现最简单的办法还是打开运行，输入 optionalfeatures，直接查找这个功能，跑不掉的。</p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-1.webp" alt="Windows系统功能设置界面，显示.NET Framework等组件的启用状态"></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-2.webp" alt="Windows运行对话框中输入optionalfeatures命令"></p>
 <p>另外还有一个题外话就是，如何添加事件加载函数或者事件退出函数，有两个办法。我最初的笨办法是在.cs代码中一个字母一个字母输入</p>
 <p>private void Form1_FormClosed(object sender, EventArgs e)</p>
 <p>{</p>
 <p>}</p>
 <p>当时我还在琢磨，这个函数该如何被调用，如果不像单击按钮那样触发，它会自动被触发吗。而且函数的上方还写着0个引用，就很奇怪。解决办法就是回到设计窗口，选中标题栏，打开右侧属性栏目，点击闪电的标志，找到FormClosed，右边的窗口选择你定义的函数，就会触发了。另一个办法，也是我无意中发现的，如果直接双击FormClosed，它就会自动跳转到.cs代码中的对应的Form1_FormClosed的函数中。</p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-3.webp" alt="Visual Studio属性窗口显示Form1的FormClosing事件"></p>
 <p>下面就是我的代码了</p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-7.webp" alt=""></p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-4.webp" alt="Visual Studio中C#聊天程序代码编辑界面截图"></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-5.webp" alt="C#代码实现TCP客户端发送消息与界面初始化功能"></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-6.webp" alt="展示C#代码实现TCP监听与线程关闭逻辑"></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-7.webp" alt="C#代码编辑器界面截图，展示多个事件处理方法"></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-8.webp" alt="C#代码编辑器中展示按钮点击和按键事件处理方法"></p>
 <p>窗体界面的设计如下</p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-9.webp" alt="点对点聊天程序界面截图，包含主机输入框和发送按钮"></p>
 <p>最后贴一个下拉菜单的应用，拖曳Combox空间，属性选择DropdownList，不可以编辑选项内容，代码部分如下</p>
-<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-10.webp" alt=""></p>
+<p><img src="/img/posts/2021-9-28-点对点通信窗体程序设计/image-10.webp" alt="C#代码截图展示了ComboBox控件添加选项的编程实现"></p>
 
         
     </div>

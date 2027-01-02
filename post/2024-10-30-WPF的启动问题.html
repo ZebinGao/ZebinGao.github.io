@@ -126,23 +126,23 @@
 <p><strong>1.初始化Application实例</strong>：当WPF应用程序开始运行时，会自动创建一个Application实例。这个实例负责整个应用的生命周期管理，包括事件处理、资源管理等。</p>
 <p><strong>2.加载App.xaml和App.xaml.cs</strong>：App.xaml是应用程序的配置文件，其中可以定义Application资源、启动行为等。App.xaml.cs则包含应用程序的代码隐藏部分，通常在这里可以找到OnStartup和OnExit等事件处理器。</p>
 <p><strong>3.设置MainWindow</strong>：默认情况下，WPF应用程序会查找App.xaml文件中的StartupUri属性，以确定哪个XAML文件应该作为主窗口加载。如果StartupUri设置为”MainWindow.xaml”，那么MainWindow.xaml中的窗体将被加载并显示。当然，你也可以选择别的xaml文件启动。</p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image.webp" alt="Visual Studio中WPF项目的App.xaml代码编辑界面"></p>
 <p><strong>4.运行Application</strong>：最后，Application的Run方法会被调用，这会导致事件循环开始，并使应用程序保持运行状态直到用户退出或程序结束。Run方法会阻塞，直到应用程序退出。</p>
 <p>当然，官方也给出了另一种方法。在App.xaml.cs中，你可以重写OnStartup方法。这个方法在应用程序启动时被调用，是执行初始化代码的好地方。例如，你可以在这个方法中设置主窗口、注册事件处理程序或执行任何必要的预启动任务。同时在App.xaml中StartupUri不设置，否则会出现两个窗口。</p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-1.webp" alt="Visual Studio中展示WPF应用程序App.xaml.cs代码编辑界面"></p>
 <p>网上的资料中，网友们的路子比较野，直接改了App.xaml的属性，重写了main函数。</p>
 <p>首先网友们在/obj/debug下面找到了main()方法，在一个自动生成的App.g.cs文件里，修改的办法肯定不是该文件，而是改App.xaml的属性为page。</p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-2.webp" alt="Visual Studio中WPF应用程序App.g.cs代码文件截图"></p>
 <p>然后添加cs文件重写main方法，</p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-3.webp" alt="Visual Studio中WPF项目的Class1.cs代码编辑界面"></p>
 <p>我发现不修改App.xaml文件属性也行，可以手动选择启动路径。一个是App类，一个是我新添加的Class1类。</p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-4.webp" alt="WPF应用程序属性设置界面展示启动对象下拉菜单选项"></p>
 <p>下回也许可以xmlns语言，我觉得之前的理解有点肤浅了。</p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-7.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-5.webp" alt="Visual Studio中WPF项目的App.xaml代码编辑界面"></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-6.webp" alt="Visual Studio中展示WPF应用程序App.xaml.cs代码编辑界面"></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-7.webp" alt="Visual Studio中展示WPF应用程序App.g.cs代码的Main方法入口"></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-8.webp" alt="Visual Studio中WPF项目Class1.cs代码编辑界面截图"></p>
+<p><img src="/img/posts/2024-10-30-WPF的启动问题/image-9.webp" alt="Visual Studio项目属性页显示WPF应用程序启动对象设置"></p>
 
         
     </div>

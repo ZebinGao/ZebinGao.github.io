@@ -122,11 +122,11 @@
     <div class="content markdown">
         
             <p>服务器的容量有限，为了节省空间，同时也没有复制源代码的打算，所以没有按照完整IDE的打算。本想着把vstest工具拷贝过去，但事与愿违。</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image.webp" alt="命令行窗口显示程序运行时抛出文件未找到异常"></p>
 <p>事实证明，单纯把工作目录TestWindow拷贝过去是运行不了的。</p>
 <p>话分两头，TestWindow拷贝过去失败了，但是报错显示TestPlatform里面找不到vstest工具。我灵机一动，干脆把TestPlatform拷贝过去看看。效果还是很明显的，但是又出现了新的问题，类的初始化失败。这个时候，我想到了新的办法，那就是远程调试工具。</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-1.webp" alt="命令行窗口显示自动化测试运行时抛出空引用和IO异常"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-2.webp" alt="命令行窗口显示VSTest测试执行成功完成的提示信息"></p>
 <p>事实还是不行，感觉TestWindow是用来发现测试的，TestPlatform是用来执行测试的，似乎需要把两个都拷贝过去。我大概估算了一下，这两个文件夹加起来大约有160M。似乎和安装MSbuild再添加测试核心组件差不多，那个是两百多兆。</p>
 <p>事实证明还是不行，还是乖乖安装完整的测试框架吧。</p>
 <p>Visual Studio Build Tools 2022 是微软提供的独立构建工具套件，专为开发环境中无需完整 IDE 但仍需核心构建能力的场景设计。以下是其核心特性和应用场景：</p>
@@ -145,12 +145,12 @@
 <p>4.<strong>与完整版 Visual Studio 2022 的关系</strong></p>
 <p>oBuild Tools 是完整 IDE 的功能子集，专注于构建阶段，不包含调试、UI 设计等高级功能23。</p>
 <p>若需扩展功能（如单元测试），可通过 Visual Studio Installer 动态添加对应模块3</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-3.webp" alt="Visual Studio官网工具选择界面，展示Windows版下载选项"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-4.webp" alt="Visual Studio 2022安装程序显示单个组件选项界面"></p>
 <p>最后的难关，C盘，路径是x86,以及Community变成了BuildTools</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-5.webp" alt="C#代码截图定义了测试名称和DLL文件路径等静态字符串变量"></p>
 <p>另外尝试了一下远程调试。</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-6.webp" alt="Visual Studio 2022远程工具下载页面截图"></p>
 <p>1.<strong>AMD64</strong></p>
 <p>o基于 <strong>x86 复杂指令集（CISC）</strong>，由 AMD 公司于 2003 年推出，是 x86 架构的 64 位扩展25。</p>
 <p>o支持更大的内存寻址能力（理论可达 18 EB），适用于高性能计算场景25。</p>
@@ -162,22 +162,22 @@
 <p>C:\Program Files\Microsoft Visual Studio 17.0\Common7\IDE\Remote Debugger\x64</p>
 <p>将平台路径下的所有文件拷贝至其他PC，运行msvsmon.exe。</p>
 <p>工具栏选择“工具（T）”选择“选项“（O）”：</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-7.webp" alt="Visual Studio 2022远程调试器选项设置界面截图"></p>
 <p>验证了一下。</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-8.webp" alt="PowerShell测试网络连接并查看端口4026的监听状态"></p>
 <p>最后本地附加到进程，就可以打断点了。</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-9.webp" alt="Visual Studio远程调试连接窗口显示未找到可用连接"></p>
 <p>现在还遗留了一个问题，同一个网段里可以附加到进程，不在同一个子网掩码下的似乎不可以附加到进程。</p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-7.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-10.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image.webp" alt="命令行窗口显示程序运行时抛出文件未找到异常"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-1.webp" alt="命令行窗口显示自动化测试运行时抛出空引用和IO异常"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-2.webp" alt="命令行窗口显示VSTest测试执行成功完成的提示信息"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-3.webp" alt="Visual Studio官网工具选择界面，展示Windows版下载选项"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-4.webp" alt="Visual Studio 2022安装程序显示单个组件选项界面"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-5.webp" alt="C#代码截图定义了测试名称和DLL文件路径等静态字符串变量"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-6.webp" alt="Visual Studio 2022远程工具下载页面截图"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-7.webp" alt="Visual Studio 2022远程调试器选项设置界面截图"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-8.webp" alt="PowerShell测试网络连接并查看端口4026的监听状态"></p>
+<p><img src="/img/posts/2025-3-25-基桌测-32-轻量化部署VSTest-远程调试初步/image-10.webp" alt="Visual Studio远程调试连接窗口显示未找到可用连接"></p>
 
         
     </div>

@@ -122,34 +122,34 @@
     <div class="content markdown">
         
             <p>AI模型进阶</p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image.webp" alt="显示Qwen3-Max模型配置界面，包含输入输出参数及免费额度信息"></p>
 <p>1，使用阿里的免费api</p>
 <p>蹭免费的api，deepseek官方的api是要按照tokens收费的，阿里百炼云有免费的额度为啥不用呢。需要选择Open Ai节点，然后自己配置base url,如下</p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-1.webp" alt="OpenAI兼容API配置界面截图，显示API密钥和Base URL设置"></p>
 <p>2，修改系统提示词</p>
 <p>Open the AI Agent node. In the bottom of the panel is a section labeled ‘Options’ and a selector labeled ‘Add Option’. Use this to select ‘System message’</p>
 <p>The system message is now displayed. This is the same priming prompt we noticed before in the logs. Change the prompt to something else to prime the chat model in a different way. You could try something like “You are a brilliant poet who always replies in rhyming couplets” for example.</p>
 <p>Close the node and return to the chat window. Repeat your message and notice how the output has changed.</p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-2.webp" alt="聊天记录截图显示AI幽默回应活在赛博时代并即兴作诗描述上海天气"></p>
 <p>3.添加记忆</p>
 <p>In order to remember what has happened in the conversation, the AI Agent needs to preserve context. We can do this by adding memory to the AI Agent node. On the canvas click on the Add node icon on the bottom of the AI Agent node labeled “Memory”.</p>
 <p>From the panel which appears, select “Simple Memory”. This will use the memory from the instance running n8n, and is usually sufficient for simple usage. The default value of 5 interactions should be sufficient here, but remember where this option is if you may want to change it later.</p>
 <p>Repeat the exercise of having a conversation above, and see that the AI Agent now remembers your name.</p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-3.webp" alt="AI与用户围绕中国地域文化展开的幽默聊天对话截图"></p>
 <p>4.使用工具</p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-4.webp" alt="AI Agent1工作流图，接收聊天消息后调用OpenAI模型、记忆和搜索工具"></p>
 <p>这里有一个bug，需要将版本退回到2.2,我找到一个可以用的旧版本是1.8。官方还没有修复这个bug，也没有给出退回的办法。</p>
 <p><a target="_blank" rel="noopener" href="https://github.com/n8n-io/n8n/issues/21353">https://github.com/n8n-io/n8n/issues/21353</a></p>
 <p>我找到一个土方法，哈哈哈。</p>
 <p>1.Open the workflow that has the v2.2 AI Agent node,<br>2.Select the AI Agent node (click on it)<br>3.Press Ctrl+C (or Cmd+C on Mac) to copy<br>4.Switch to this workflow<br>5.Press Ctrl+V (or Cmd+V on Mac) to paste</p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-5.webp" alt="AI聊天界面显示查询天气的对话记录及城市输入提示"></p>
 <p>这个AI幻觉真的服了。。。。。</p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image.webp" alt="显示Qwen3-Max模型配置界面，包含输入输出参数及免费额度信息"></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-1.webp" alt="OpenAI兼容API配置界面截图，显示API密钥和Base URL设置"></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-2.webp" alt="聊天记录截图显示AI幽默回应活在赛博时代并即兴作诗描述上海天气"></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-3.webp" alt="AI与用户围绕中国地域文化展开的幽默聊天对话截图"></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-4.webp" alt="AI Agent1工作流图，接收聊天消息后调用OpenAI模型、记忆和搜索工具"></p>
+<p><img src="/img/posts/2025-11-14-n8n进阶-AI代理机/image-5.webp" alt="AI聊天界面显示查询天气的对话记录及城市输入提示"></p>
 
         
     </div>

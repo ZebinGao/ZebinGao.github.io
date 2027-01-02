@@ -122,7 +122,7 @@
     <div class="content markdown">
         
             <p>运行体（runnables）是软件组件的活动部分（active parts）,他们可以并发运行，通过把它们映射到不同的任务。图中操作系统应用，分区，uC核，BSW资源在映射的时候需要进行考虑。</p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image.webp" alt="AUTOSAR软件组件与ECU实现视图的分层架构关系图"></p>
 <p>分区通过操作系统应用来实现：OS应用放在错误控制区域，允许软件组件和资源的逻辑分组，为单独OS应用定义恢复策略。平台可以确保OS应用的一致性，比如内存访问冲突和时间预算冲突。当检测到错误时可以终止或者重启运行中的程序，所有底层软件都放置在高优先级的操作系统应用中。操作系统应用在ECU中配置，软件组件被映射到操作系统应用，操作系统应用可以被设置为可重启与不可重启。</p>
 <p>保护钩 （protection hook）</p>
 <p>违反保护时进行（内存或者计时）</p>
@@ -134,14 +134,14 @@
 <p>执行清理（cleanup）和重启工作（restart）</p>
 <p>为重启工作出发运行体</p>
 <p>为重启和终止操作系统应用提供通讯的一致性</p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-1.webp" alt="展示OS应用分区终止与重启的时序交互流程图"></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-2.webp" alt="调度转换过程示例：逻辑架构映射为技术架构并生成胶水代码"></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-3.webp" alt="展示基于临界区方法的调度模块逻辑架构与代码实现示例"></p>
 <p>根据车辆模式，应用程序可能处于激活或非激活状态，因此处于不同的应用模式。反之亦然，某些应用程序的运行状态可能导致车辆模式改变。根据车辆和应用模式，底层软件模式也会改变。应用的通信需求可能导致通信网络的底层软件模式改变。反之亦然，放网络通信不可用时，依赖它的应用会切换回坡行回家模式。</p>
 <p>处理模式请求</p>
 <p>车辆模式管理的基本思想是分配和仲裁（distribute and arbitrate）模式请求，并且根据结果控制底层软件。这就意味着每个操作系统应用中有一个模式管理器，为本地用户切换和控制软件。</p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-4.webp" alt="模式请求者向两个模式管理器发送请求，管理器分别控制模式用户切换"></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-5.webp" alt="BswM模式仲裁流程图展示请求分发与动作列表执行过程"></p>
 <p>错误分类</p>
 <p><strong>开发错误</strong></p>
 <p>开发错误属于软件错误。它们应该像声明一样被检测出来，并在开发阶段固定下来。开发错误应该只能在开发阶段出现，并且可以在每个模块关闭。Autosar指定了相应的API，但开发人员可以根据具体需要选择或者执行相应功能。</p>
@@ -151,14 +151,14 @@
 <p>瞬时故障发生在硬件中。比如颗粒的污染，热噪声，可以在积分器中同步处理这些错误。检测模块可以提供行动备选方案。</p>
 <p><strong>产线错误</strong></p>
 <p>这些错误存在故障存储中，以便于后面的维修。这些错误时可以预见的并且无法避免的。</p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-6.webp" alt="AUTOSAR软件架构分层图，展示诊断模块与生命周期阶段"></p>
 <p>Autosar中高效能源管理的目标是提供节能机制，尤其是总线处于活跃状态的。允许在某些条件下不需要多个ECU提供的功能时，关闭多个ECU之间的通信。其它ECU可以继续在总线上通信。ECU可以通过增加空闲时间来减少运行时的功耗。</p>
 <p><strong>AUTOSAR 文档 018</strong></p>
 <p>Specification of Diagnostic Communication Manager</p>
 <p>DCM 模块为诊断服务提供了一个通用的API接口。在开发，生产和维修的过程中，用户可以借助于外部诊断工具使用DCM模块的功能。</p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-7.webp" alt="展示AUTOSAR车载诊断架构与离线开发、制造及售后服务的交互流程"></p>
 <p>DCM模块保证了诊断数据流和诊断状态，尤其是安全状态。DCM的通信方式类似于OSI的七层模型。</p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-8.webp" alt="OSI七层模型与汽车通信协议（UDS、OBD、CAN等）对应关系表"></p>
 <p>通道（channel）数据传输发生的连接（link），如果有多个通道，就会分配不同的ID给通道。</p>
 <p>诊断通道，连接是在诊断工具和ECU之间。比如通过CAN相连。</p>
 <p>冻结帧（freeze frame）某一特殊时刻的车辆或者系统操作状态。</p>
@@ -168,7 +168,7 @@
 <p>诊断会话层（Diagnostic Session Layer DSL）子模块，DSL确保有关诊断的请求和响应的数据流，监督和保证诊断协议定时，并且管理诊断状态。</p>
 <p>诊断服务调度（Diagnostic Service Dispatcher），处理诊断数据流，通过网络接收诊断请求，并且将其转发给数据管理器。诊断服务处理触发，转发诊断请求。</p>
 <p>诊断服务处理（diagnostic service processing DSP）处理实际的诊断服务请求。</p>
-<p><img src="/img/posts/2022-6-7-autosar规范-三/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2022-6-7-autosar规范-三/image-9.webp" alt="DCM模块架构图展示DSP、DSD、DSL等子模块间的交互关系"></p>
 
         
     </div>

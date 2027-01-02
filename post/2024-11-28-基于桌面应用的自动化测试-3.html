@@ -129,11 +129,11 @@
 <figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs sql">This test project highlights the following basic interactions <span class="hljs-keyword">to</span> demonstrate how UI testing <span class="hljs-keyword">using</span> Windows Application Driver work.<br><span class="hljs-operator">-</span> Switching <span class="hljs-keyword">between</span> session while working <span class="hljs-keyword">with</span> <span class="hljs-number">2</span> applications <span class="hljs-keyword">in</span> single session<br><span class="hljs-operator">-</span> Switching <span class="hljs-keyword">between</span> session while working <span class="hljs-keyword">with</span> <span class="hljs-number">2</span> applications <span class="hljs-keyword">in</span> multi session<br></code></pre></td></tr></table></figure>
 <p>[视频] <a target="_blank" rel="noopener" href="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;action=mpvideo&amp;auto=0&amp;vid=wxv_3744797580174032915">请在原文中观看</a></p>
 <p>CortanaTest</p>
-<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image.webp" alt="微软官方公告截图，宣布终止对Cortana语音助手的支持并介绍替代方案"></p>
 <p>与此同时，我还发现win10也即将寿终正寝。</p>
-<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-1.webp" alt="Windows 10将于2025年10月终止支持的公告截图"></p>
 <p>而作为经典款的win 7其实一直活到了2020年。。。</p>
-<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-2.webp" alt="Windows 7系统支持终止的官方通知截图"></p>
 <p>StickyNotes</p>
 <figure class="highlight cs"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs cs">StickyNotesTest <span class="hljs-keyword">is</span> a sample test project that demonstrates how to perform pen interactions through the actions API <span class="hljs-keyword">using</span> the Windows <span class="hljs-number">10</span> built-<span class="hljs-keyword">in</span> **Sticky Notes** application.<br><br>This test project highlights some common pen interactions below.<br>- Drawing <span class="hljs-keyword">using</span> simple pen strokes<br>- Drawing strokes <span class="hljs-keyword">with</span> additional parameters such <span class="hljs-keyword">as</span> pressure, twist, <span class="hljs-keyword">and</span> tilt angles<br>- Erasing previously drawn stroke <span class="hljs-keyword">by</span> <span class="hljs-keyword">using</span> eraser button<br></code></pre></td></tr></table></figure>
 <p>这个可能因为版本升级的缘故，有些桌面元素无法捕捉，我选择放弃新建窗口，挨个测试。后面还需要改进，用Accessibility Insights或者FlaUInspect，前者是基于window桌面应用的，后者是Robot Framework<code>下面的一款工具。</code></p>
@@ -146,9 +146,9 @@
 <figure class="highlight diff"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs diff">This test project highlights some common interactions below that can be put together to perform and verify various UI scenario on a modern app.<br><span class="hljs-deletion">- Creating a modern UWP app session</span><br><span class="hljs-deletion">- Navigating between tabs/pages</span><br><span class="hljs-deletion">- Sending click action to an element</span><br><span class="hljs-deletion">- Sending keyboard input to a text box</span><br><span class="hljs-deletion">- Sending touch action</span><br><span class="hljs-deletion">- Sending touch gesture</span><br><span class="hljs-deletion">- Selecting entry in a list or picker</span><br><span class="hljs-deletion">- Finding element using name, accessibility id, or XPath</span><br><span class="hljs-deletion">- Finding multiple elements</span><br><span class="hljs-deletion">- Retrieving element value</span><br><span class="hljs-deletion">- Retrieving various element state such as displayed, enabled, and selected</span><br></code></pre></td></tr></table></figure>
 <p>[视频] <a target="_blank" rel="noopener" href="https://mp.weixin.qq.com/mp/readtemplate?t=pages/video_player_tmpl&amp;action=mpvideo&amp;auto=0&amp;vid=wxv_3744800003626221573">请在原文中观看</a></p>
 <p>以上是简单的记录，后面会根据新了解的工具，修改Bug，再新建项目进行测试。</p>
-<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-3.webp" alt="微软官方公告截图，宣布终止对Cortana语音助手的支持并介绍替代功能"></p>
+<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-4.webp" alt="Windows 10将于2025年10月终止支持的公告截图"></p>
+<p><img src="/img/posts/2024-11-28-基于桌面应用的自动化测试-3/image-5.webp" alt="Windows 7系统支持终止的官方通知截图"></p>
 
         
     </div>

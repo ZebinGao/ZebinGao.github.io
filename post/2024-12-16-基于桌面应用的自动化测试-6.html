@@ -123,38 +123,38 @@
         
             <p>这一次是巨大的进步，通过VSTest.console.exe，可以与Gitlab或者jenkins的CI\CD综合在一起，实现真正意义上的自动化集成测试。</p>
 <p>首先，需要说明的是，很多工具已经过时了，MSTest.exe似乎已经被微软放弃更新了，取而代之的是dotnet test或者VSTest.console.exe。而trx转化为html文件的工具，在微软自家的平台Codeplex最后一次更新是2013年。仔细追究下来，微软已经在2017年放弃了对Codeplex平台的支持，转而采用第三方的Github。</p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image.webp" alt="CodePlex上trx2html工具页面，用于转换VS测试结果文件"></p>
 <p>继续采用Github上给出的CalculatorTest案例。</p>
 <p>参考文档<a target="_blank" rel="noopener" href="https://blog.csdn.net/metal1/article/details/9630451">https://blog.csdn.net/metal1/article/details/9630451</a></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-1.webp" alt="Visual Studio测试运行器报错提示WebLoadTest.Tip类型加载失败"></p>
 <p>然而并不行</p>
 <p>另外一个指令，dotnet，参考文档</p>
 <p><a target="_blank" rel="noopener" href="https://learn.microsoft.com/zh-cn/dotnet/core/testing/selective-unit-tests?pivots=mstest">https://learn.microsoft.com/zh-cn/dotnet/core/testing/selective-unit-tests?pivots=mstest</a></p>
 <p>同样没有实现，最后AI给出了有效方案：</p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-2.webp" alt="vstest控制台运行CalculatorTest.dll测试全部通过"></p>
 <p>vstest.console.exe [TestFileNames] [Options]</p>
 <p>o其中，[TestFileNames] 是要运行的测试文件的名称（可以包含路径），[Options] 是可选的命令行选项。</p>
 <p>常用选项</p>
 <p>/TestCaseFilter:[expression]：指定一个表达式来筛选要运行的测试用例。例如，/TestCaseFilter:”Priority=1” 只运行优先级为 1 的测试。</p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-3.webp" alt="VSTest控制台运行CalculatorTest测试用例并显示通过结果"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-4.webp" alt="WinAppDriver测试运行成功，显示测试通过及结果文件路径"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-5.webp" alt="Visual Studio测试结果窗口显示CalculatorTest.Sce的Addition用例已通过"></p>
 <p>使用trx2html转换成html报告，需要注意的是，网上的源代码下载后无法编译，可能是因为无法访问Azure DevOps Server。所以，解决的办法是下载编译好的exe程序。</p>
 <p>输入指令：trx2html.exe admin_ZEBIN_2024-12-16_13_35_24.trx</p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-6.webp" alt="命令行运行trx2html工具将测试结果文件转换为HTML报告"></p>
 <p>可以看到生成的文件：</p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-7.webp" alt="VSTS测试结果报告截图，显示CalculatorTest测试全部通过"></p>
 <p>查看DLL文件中的所有测试</p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-13.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-14.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-15.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-16.webp" alt=""></p>
-<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-17.webp" alt=""></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-8.webp" alt="命令行运行VSTest列出CalculatorTest的四个可用测试方法"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-9.webp" alt="CodePlex上trx2html工具的下载页面截图"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-10.webp" alt="WinAppDriver测试运行失败，提示找不到WebLoadTest组件"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-11.webp" alt="WinAppDriver计算器测试运行通过4个用例的命令行截图"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-12.webp" alt="WinAppDriver测试运行成功，显示Addition用例通过"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-13.webp" alt="命令行运行WinAppDriver测试用例并显示通过结果"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-14.webp" alt="Visual Studio测试结果窗口显示CalculatorTest.Sce的Addition用例通过"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-15.webp" alt="命令行运行trx2html工具将测试结果文件转换为HTML报告"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-16.webp" alt="VSTS测试结果报告显示CalculatorTest加法测试通过"></p>
+<p><img src="/img/posts/2024-12-16-基于桌面应用的自动化测试-6/image-17.webp" alt="命令行运行vstest列出CalculatorTest的四个测试用例"></p>
 
         
     </div>

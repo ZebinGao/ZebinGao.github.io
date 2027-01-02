@@ -121,7 +121,7 @@
 
     <div class="content markdown">
         
-            <p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image.webp" alt=""></p>
+            <p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image.webp" alt="TCP协议数据报文头部20字节固定字段结构示意图"></p>
 <p>源端口(Source Port)和目的端口(Destination Port)：长度各为16位，即2个字节，分别指示发送端的应用程序使用的端口号以及接收端的应用程序期望接收的端口号。有了源端口和目标端口，加上IP首部里的源IP和目标IP，就可以唯一确定一个连接。</p>
 <p>序列号(Sequence Number)：长度为32位，说明序列号的范围是[0, 2^32-1]，也就是[0, 4294967295]。当序号增加到4294967295后，下一个序号将回到0重新开始。在建立连接时由计算机生成的随机数作为其初始值(ISN，即Initial Sequence Number，初始序列号)，通过 SYN 包传给接收端主机，每发送一次数据，就累加一次该“数据字节数”的大小。序列号用来解决网络包乱序问题，实现可靠的数据传输和流量控制。</p>
 <p>确认号(Acknowledgment Number)：长度为32位，只有在ACK标志位被设置时才有效。它指示期望接收的下一个字节的序列号(所以该字段一般都是上次接收成功的数据字节序号加1)，用于确认已经成功接收的数据。在TCP连接建立后，确认号的范围通常是相对于初始序号(ISN)的相对偏移量。如果ISN的初始值为X，那么确认号的范围就是[X+1, X+1+N-1]，其中N表示已经成功接收的字节数。发送端收到这个确认应答以后可以认为在这个序号以前的数据都已经被正常接收。确认号的范围是[0, 2^32-1]，也就是[0, 4294967295]。</p>
@@ -145,7 +145,7 @@
 <p>窗口扩大因子(Window Scale Factor)：占用3字节，取值0-14。用来把TCP的窗口的值左移的位数，使窗口值乘倍。只能出现在同步报文段中，否则将被忽略。这是因为现在的TCP接收数据缓冲区(接收窗口)的长度通常大于65535字节。</p>
 <p>时间戳选项(TCP Timestamps Option, TSopt)：占用10字节，其中最主要的字段是时间戳字段(Timestamp Value field, TSval, 4字节)和时间戳回送回答字段(Timestamp Echo Reply field, TSecr, 4字节)。时间戳选项允许通信的两端在TCP报文段中包含时间戳值，以便进行一些时间相关的操作和计算。</p>
 <p>安全摘要选项(TCP Authentication Option, TCP Option)：用于提供数据完整性和身份验证的功能。该选项用于对TCP报文段进行保护，防止数据篡改和未经授权的访问。</p>
-<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-1.webp" alt="TCP三次握手过程状态转换图示"></p>
 <p>(1)第一次握手</p>
 <p>首先客户端发起连接请求，向服务器发送一个SYN(同步)报文段，段中包含了目的端口和本机端口，设置SYN 标志位为1，即SYN=1，并设置序号字段(Sequence Number)为一个随机选择的x，即seq=x，也就是初始序号(Initial Sequence Number, ISN)，如果是第一个连接，很可能是0。此时服务器对应的端口要处于监听状态，客户端发起请求后进入 SYN_SENT 状态，等待服务器的确认。</p>
 <p>(2)第二次握手</p>
@@ -153,7 +153,7 @@
 <p>(3)第三次握手</p>
 <p>客户端接收到服务端发来的 SYN+ACK 报文段后，要向服务端发送一个ACK(确认)报文段，对连接请求的确认进行确认。报文段中的标志位设置为ACK=1，确认号字段设置为服务器的初始序号加1，即ack=y+1，序号字段设置为客户端的初始序号加1，即seq=x+1。此时客户端进入 ESTABLISHED(已连接)状态，服务端接收到此 TCP段，也将进入 ESTABLISHED 状态，也就标志着三次握手结束，连接成功建立。</p>
 <p>三次握手完成之后，TCP连接就正式建立起来了，双方可以开始进行数据的可靠传输。三次握手的目的是确保双方的初始序号和确认号的同步，并验证双方的可达性。通过这个过程，TCP可以建立一个可靠的双向通信通道，在后续的数据传输中保证数据的可靠性和顺序性。</p>
-<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-2.webp" alt="TCP连接四次挥手过程的状态转换图"></p>
 <p>(1)第一次挥手</p>
 <p>客户端数据发送完成，则向服务端发送连接释放请求的FIN报文(请求连接终止：FIN=1)，主动关闭TCP连接。报文中会指定一个序列号seq=u，并停止再发送数据，但依然能够接收数据。此时客户端处于 FIN_WAIT_1 状态，等待服务端确认。TCP规定，FIN报文即使不携带数据，也要消耗一个序号。</p>
 <p>(2)第二次挥手</p>
@@ -221,9 +221,9 @@
 <p>：在仓库页面，点击 “Pull requests”，然后点击 “Create pull request”。选择源分支和目标分支，添加标题和描述，最后点击 “Create pull request”。</p>
 </li>
 </ul>
-<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image.webp" alt="TCP协议数据报文头部20字节固定字段结构示意图"></p>
+<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-1.webp" alt="TCP三次握手过程状态转换图示"></p>
+<p><img src="/img/posts/2025-2-6-三次握手四次挥手-以及gitExtension/image-2.webp" alt="TCP连接四次挥手过程的状态转换图"></p>
 
         
     </div>

@@ -128,21 +128,21 @@
 <p>Texmaker下载地址：<a target="_blank" rel="noopener" href="https://www.xm1math.net/texmaker/download.html">https://www.xm1math.net/texmaker/download.html</a></p>
 <p>1.首先安装MikTex。</p>
 <p>按照安装提示一步步来，没有什么特别要注意的地方。MikTex内包含了LaTex的包，所以不需要再单独安装。</p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image.webp" alt="MikTeX官网的捐赠感谢页面，显示PayPal支付按钮"></p>
 <p>2.接下来安装Texmaker。</p>
 <p>虽然MikTex自带了编辑器TeXworks，但由于功能过于简单，使用起来不是很方便。所以推荐使用Texmaker或WinEdit。不过后者是收费的。</p>
 <p>3.然后需要配置Texmaker。</p>
 <p>选项--&gt;配置Texmaker—&gt;命令中依次为LaTeX，PdfLaTex和XeLaTex选择MikTex中对应的编译程序。这些程序一般都在MikTex安装目录下，如D:\MiKTeX\miktex\bin\x64文件夹下选择latex.exe，pdflatex.exe和xelatex.exe。</p>
 <p>选项--&gt;配置Texmaker—&gt;编辑器中选择字体编码为UTF-8，拼写字典可根据需要选择，一般为默认en_GB.dic。</p>
 <p>点击OK保存配置即可。</p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-1.webp" alt="MiKTeX软件中配置Termaker编译器命令参数的界面截图"></p>
 <p>方案二，安装vsCode。</p>
 <p>安装完成后，登录我很久以前的github账户，显示可以使用copilot</p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-2.webp" alt="VS Code提示使用扩展市场搜索并安装Laravel Workshop"></p>
 <p>接下来怎么做，可以直接问AI</p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-3.webp" alt="GitHub Copilot回答如何在LaTeX Workshop中导入Overleaf的zip文件"></p>
 <p>编译还会遇到问题，是因为还差一个软件没有安装。</p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-4.webp" alt="Strawberry Perl软件宣传页，展示草莓图片及版本下载信息"></p>
 <p>参考文档</p>
 <p><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/697564890">https://zhuanlan.zhihu.com/p/697564890</a></p>
 <p>所有环境都安装最新版本，双向连接功能是自动支持的。</p>
@@ -158,21 +158,21 @@
 <p>这将占位符%OUTDIR%设置为打开的文件夹下的build子文件夹，可以将build改为任何喜欢的名字。</p>
 <p>然后在latexmk的”args”（命令参数）下添加</p>
 <p>“-outdir=%OUTDIR%”,</p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-5.webp" alt="VS Code设置界面中展示LaTeX Workshop插件配置代码"></p>
 <p>吐槽一下overleaf，集成了Git或者Github，但是需要付费，就很气愤。</p>
 <p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-7.webp" alt="展示Git、GitHub、Dropbox等集成功能的对比表格截图"></p>
 <p>最后附上一个超详细的操作说明</p>
 <p><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/166523064">https://zhuanlan.zhihu.com/p/166523064</a></p>
 <p>最后的最后，虽然本地编译成功了，但是用起来不顺手，而且总担心崩了，还是选择overleaf，但是我选择部分编译，注释了已经写好了的部分，这样就不会timeout了，哈哈哈哈哈哈哈。最后出文档的时候，再用本地编译器全部编译。我是个天才。</p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image.webp" alt="MikTeX官网的捐赠感谢页面，显示PayPal支付按钮"></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-1.webp" alt="MiKTeX软件中配置Termaker编译器命令参数的界面截图"></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-2.webp" alt="VS Code提示使用扩展市场搜索并安装Laravel Workshop"></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-3.webp" alt="GitHub Copilot回答如何在LaTeX Workshop中导入Overleaf的zip文件"></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-4.webp" alt="Strawberry Perl软件宣传页，展示草莓图片及版本下载信息"></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-5.webp" alt="VS Code设置界面中展示LaTeX Workshop插件配置代码"></p>
 <p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-13-基于桌面应用的自动化测试-17-避免付费-vsCode编译latex/image-7.webp" alt="展示Git、GitHub、Dropbox等集成功能的对比表格截图"></p>
 
         
     </div>

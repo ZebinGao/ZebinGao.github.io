@@ -123,15 +123,15 @@
         
             <p>作为程序员最头疼的事情，莫过于重复的操作出现不一样的结果。用爱因斯坦的话说，这就好比上帝喜欢掷色子。在排查的过程中，我找到了一个有趣的办法，这感觉就像开了一个小小的上帝视角一样开心。</p>
 <p>项目的体系是极其复杂的，有一个基类，在这个基类上又有两个主要子类，在子类下又有1到10个版本。先前的人在建项目的时候，还修改了输出应用程序的默认输出路径，当前目录的父目录下的一个共享文件夹。在这个复杂结构的基础上，基类解决方案又包含了四个工程。启动的时候，需要修改解决方案的属性，设置多项目启动。</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image.webp" alt="Visual Studio解决方案属性页显示多个启动项目配置"></p>
 <p>遇到的问题是，模拟器的IP配置文件没有覆盖真实文件的IP配置文件，导致UI界面长期等待，直至异常产生。之前解决的办法，是手动copy，但是这个方法并不可靠。手动copy能解决问题，多次重复启动也没有问题。有时候重新生成项目，又会恢复到前面错误的状态。有时候，搞错了源文件路径和输出文件的路径，又会造成GIT提示参与编译的文件改动。同事也一直问我，环境变量设置了没有，我说设置了。但总觉得有问题。我把生成后事件命令行反反复复看了几遍，通过百度想到了一个办法。</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-1.webp" alt="Visual Studio生成事件配置界面展示环境变量设置命令"></p>
 <p>DOS命令这里出了问题，如果改成下面这样，肯定是可以通过的。说明还是环境变量的设置出了问题，可到底哪里出了问题呢。</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-2.webp" alt="VS软件生成后事件命令行配置复制XML文件代码截图"></p>
 <p>我查看了系统的环境变量设置。</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-3.webp" alt="Windows系统属性中编辑SIMULATION环境变量界面"></p>
 <p>我想到了一个办法，那就是输出中间结果，simulation的值究竟是多少。我一开始是打算输出到文件的，找了半天没有找到简洁。灵机一动，不是经常有console．writeLine（），我是不是可以打开命令提示符窗口。start　ｃｍｄ，我真是太聪明了，程序调试停在了最后的步骤。</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-4.webp" alt="Visual Studio设置生成后事件命令行启动cmd窗口"></p>
 <p>我先确认了if判断，输入if　＂１＂＝＝＂１＂　（echo　９９）</p>
 <p>输出　９９</p>
 <p>输入　set　SIMULATION＝１　／／设置环境变量的值</p>
@@ -139,18 +139,18 @@
 <p>／／％环境变量％，表示是环境变量的值</p>
 <p>输出　９９</p>
 <p>显而易见，还是环境变量的设置出了问题，我猜测可能是中文输入法的１和英文输入法的１不是同一个值。不过，我可以确认的是１前面加了一个空格，再进行if语句判断，数值上是不等于２的。</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-5.webp" alt="Windows命令行演示set赋值时等号周围空格影响变量值及if判断结果"></p>
 <p>我重新输了一遍环境变量的值，在中文输入法下输入，发现点击确定的时候输入法显示成了英文。难道当时，我是复制了中文输入的１作为值的吗？不管怎么说，这回重新输入了１，就好了。之前同事帮我检查的时候，发现我输入的是１就没有重输一遍。这感觉，就像某个程序卡住的电脑，检查了设备管理器，检查了后台的进程，都找不到卡住的原因，重新一下，就神奇地好了。</p>
 <p>我猜测还有一个可能，半角和全角的设置，比如“123”和“１２３”。这种小错误可真是难找啊，而且一般情况下真的不会注意。全角下的１，前面与等于号的距离介于空格下的１和半角下的１之间。而且进一步可以验证，全角下的１和半角下的１对于环境变量而言，是完全不一样的。破案了！</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-6.webp" alt="命令行界面中多次输入set SIMULATION=1设置环境变量"></p>
 <p>下一篇，我要详细介绍XML文件内容的读取，以及如何优雅地转换成字典。说点题外话，今天周五原计划要打羽毛球的，周三下雨，周四我爸妈来，但是又泡汤了。</p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-7.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-8.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-13.webp" alt=""></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-7.webp" alt="Visual Studio解决方案属性页显示多个启动项目配置"></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-8.webp" alt="Visual Studio生成事件配置界面显示环境变量和文件复制命令"></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-9.webp" alt="VS软件生成后事件命令行配置代码截图"></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-10.webp" alt="Windows系统属性中编辑SIMULATION环境变量为1的界面"></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-11.webp" alt="Visual Studio配置生成后事件命令行启动cmd窗口调试"></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-12.webp" alt="Windows命令行演示set赋值时等号前后空格影响变量值及if判断结果"></p>
+<p><img src="/img/posts/2024-10-18-一个诡异的bug/image-13.webp" alt="命令行界面中多次输入set SIMULATION=1设置环境变量"></p>
 
         
     </div>

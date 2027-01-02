@@ -121,7 +121,7 @@
 
     <div class="content markdown">
         
-            <p><img src="/img/posts/2021-11-23-推挽电路/image.webp" alt=""></p>
+            <p><img src="/img/posts/2021-11-23-推挽电路/image.webp" alt="通用I/O端口内部结构框图，包含输入输出驱动器及保护电路"></p>
 <p>这是stm32 5V兼容IO端口位的基本结构图，里面提到了推挽和开漏电路。文档出处是STM32 Reference Manual(RM008)（网址太长，附在文末），意法半导体中国投资公司，MCU技术支持组翻译的。为了更好地理解端口的电路特性，我觉得有必要好好复习一下很多年前学习的模拟电路知识，三极管，基极，发射极以及集电极。</p>
 <p>网上找到了非常有趣的资料，分享一下资料的网站:</p>
 <p><a target="_blank" rel="noopener" href="http://www.cntronics.com/">http://www.cntronics.com/</a></p>
@@ -129,40 +129,40 @@
 <p><a target="_blank" rel="noopener" href="http://www.cntronics.com/art/artinfo/id/80034883">http://www.cntronics.com/art/artinfo/id/80034883</a></p>
 <p>三极管有很多种表示的图片，电路原理图的形式，实物图，以及工艺结构图。下面就引用别人的图片，介绍一下一个三极管是如何生产出来的，很有趣，和印刷电路板类似，顺便也能理解什么是光刻。</p>
 <p>平面技术NPN三极管</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-1.webp" alt="NPN型晶体管结构示意图，标注了发射区、基区和集电区的掺杂浓度与尺寸特征"></p>
 <p>硅基片表面氧化，清洗硅基片，在1200°C氧气氛热处理形成氧化硅层。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-2.webp" alt="N型硅晶片上沉积约300纳米厚的S102层"></p>
 <p>涂布光敏胶，光敏胶涂覆在硅基片表面</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-3.webp" alt="蓝色光刻胶层覆盖在灰色基板上的三维示意图"></p>
 <p>光刻，紫光照射，没有光掩膜遮挡的区域光敏胶曝光后通过显影定影工艺被清除，露出SiO2层。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-4.webp" alt="光刻工艺示意图，显示紫外光透过光掩模照射在晶圆上"></p>
 <p>刻蚀出基区窗口，用刻蚀液将露出的SiO2层腐蚀掉，有光刻胶覆盖的区域保留下来。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-5.webp" alt="一块标有S102层和N型硅字样的半导体晶圆结构示意图"></p>
 <p>硼扩散制作基区，1100℃氧气氛中硼扩散，同时生成氧化层SiO2</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-6.webp" alt="N型硅衬底上通过硼扩散形成P型硅基区"></p>
 <p>磷扩散制作发射区，在硼基区上，通过光刻，曝光，刻蚀，磷扩散，950℃氧气氛中磷扩散，制作N型硅发射区。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-7.webp" alt="N型硅片表面进行磷注入扩散工艺的示意图"></p>
 <p>引出电极</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-8.webp" alt="静电复印装置示意图，包含集电电极、基板和发射极"></p>
 <p>看到引出电极，我想到在德国Fraunhofer研究所上的半导体课程，德国教授对于不同材质之间接触点真的精细到家了，微米级别的放大图片一张接着一张，不放过任何一种可能，任何一个细节，深入到每一处间隙。</p>
 <p>下面这张图对于三极管的放大作用的解释非常形象，通过在基极加上微弱的电压，另外两端的电子通过两个被打通的PN结流动，从而实现了小电流控制大电流的效果，也就说放大。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-9.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-9.webp" alt="晶体管集电极加正电压时电子从发射区向集电区漂移的原理示意图"></p>
 <p>当Vin电压为V+时，上面的N型三极管控制端有电流输入，Q3导通，于是电流从上往下通过，提供电流给负载。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-10.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-10.webp" alt="互补推挽输出级电路图，包含上下两个晶体管和负载电阻"></p>
 <p>经过上面的N型三极管提供电流给负载（Rload），这就叫「推」。</p>
 <p>当Vin电压为V-时，下面的三极管有电流流出，Q4导通，有电流从上往下流过。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-11.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-11.webp" alt="互补对称推挽功率放大电路原理图，包含Q3、Q4晶体管与负载电阻"></p>
 <p>经过下面的P型三极管提供电流给负载（Rload），这就叫「挽」。</p>
 <p>要理解开漏，可以先理解开集。如图，开集的意思，就是集电极C一端什么都不接，直接作为输出端口。</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-12.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-12.webp" alt="NPN型三极管共射极放大电路原理图，标注了输入输出端"></p>
 <p>如果要用这种电路带一个负载，比如一个LED，必须接一个上拉电阻</p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-13.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-13.webp" alt="NPN三极管Q5驱动LED的共射极开关电路原理图"></p>
 <p>开漏电路，就是把上图中的三极管换成场效应管（MOSFET）。</p>
 <p><a target="_blank" rel="noopener" href="https://www.st.com/resource/en/reference\_manual/cd00171190-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf">https://www.st.com/resource/en/reference\_manual/cd00171190-stm32f101xx-stm32f102xx-stm32f103xx-stm32f105xx-and-stm32f107xx-advanced-arm-based-32-bit-mcus-stmicroelectronics.pdf</a></p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-14.webp" alt=""></p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-15.webp" alt=""></p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-16.webp" alt=""></p>
-<p><img src="/img/posts/2021-11-23-推挽电路/image-17.webp" alt=""></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-14.webp" alt="推挽式输出电路图，包含两个三极管和负载电阻"></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-15.webp" alt="互补推挽功率放大电路图，包含Q3、Q4晶体管和负载电阻"></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-16.webp" alt="NPN型三极管Q5共射极放大电路原理图，基极接输入Vin，集电极输出Vout"></p>
+<p><img src="/img/posts/2021-11-23-推挽电路/image-17.webp" alt="NPN三极管Q5控制LED亮灭的开关电路原理图"></p>
 
         
     </div>

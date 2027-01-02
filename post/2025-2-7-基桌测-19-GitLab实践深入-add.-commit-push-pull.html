@@ -123,39 +123,39 @@
         
             <p>第一步，clone到本地，</p>
 <p>鼠标右键选择，Git GUI Here，弹出对话框，选择 Clone Existing Repository。复制从gitlab网页拷贝的源地址，选择目标文件夹，点击clone就可以了。</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image.webp" alt="Git GUI界面展示克隆现有仓库的设置选项"></p>
 <p>打开GitExtensions，选择MyProject</p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-1.webp" alt=""></p>
 <p>打开cs文件进行修改，需要注意的是，bin和obj文件夹内的内容是不需要版本控制的。这里有个非常令人头疼的问题，花了我近乎两个小时才解决，一遍又一遍在控制面板下的Credential Manager里面，把存储的登录的凭证改了又删，删了又重新添加。现在把原因贴在下面：</p>
 <p><strong>HTTP Basic 认证失败：GitLab 已不再支持直接使用账号密码进行 Git 操作（2021 年 8 月起生效），必须使用 Personal Access Token (PAT) 或 SSH 密钥。**</strong>(<strong><strong>deepseek</strong></strong>的回答<strong>**)</strong></p>
 <p>解决办法我是用百度ai一步步摸索出来的。因为我之前已经添加了ssh密钥，问题就是如何使用了。详细步骤如下，gitlabb是远程仓库的名称，我自己起的。使用了两个指令，git remote –v，git remote set-url。</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-2.webp" alt="Git命令行界面展示远程仓库地址修改及代码推送过程"></p>
 <p>打开图形操作界面，同样可以查看到更改：</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-3.webp" alt="IDEA中Git远程仓库配置界面显示GitLab地址"></p>
 <p>双击远程仓库的标签，可以签出，并且创建本地分支，类似于 git checkout –b new-branch。</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-4.webp" alt="IDEA中Git检出远程分支gitlab/main的弹窗界面"></p>
 <p>题外话：</p>
 <figure class="highlight css"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs css"># 设置全局用户名<br>git config <span class="hljs-attr">--global</span> user<span class="hljs-selector-class">.name</span> &quot;your_new_username&quot;<br># 设置全局电子邮件地址<br>git config <span class="hljs-attr">--global</span> user<span class="hljs-selector-class">.email</span> &quot;your_new_email<span class="hljs-keyword">@example</span>.com&quot;<br># 设置当前仓库的用户名<br>git config user.name <span class="hljs-string">&quot;your_new_username&quot;</span><br># 设置当前仓库的电子邮件地址<br>git config user.email your_new_email@example.com<br></code></pre></td></tr></table></figure>
 <p><code>回到一开始的问题，bin和obj文件下面多余的文件如何忽略，如下:</code></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-5.webp" alt="Visual Studio项目.gitignore文件编辑界面截图"></p>
 <p>如果还有需要忽略的，可以编辑本地需要忽略的文件和文件夹：</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-6.webp" alt="版本控制软件工作目录菜单中选中编辑本地忽略文件选项"></p>
 <p>这样就可以看到，只剩下我们修改过的cs文件了。双击可以stage，这个时候显示蓝色，并且是1，如果暂时不想提交，可以先隐藏起来。这个时候提交又恢复绿色的，并且显示0。下图是提交并且推送的样子，可以看到标签移动了。</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-7.webp" alt="Git图形化工具显示分支提交记录及工作目录状态"></p>
 <p>如果提交但没有推送，标签是下面这样的：</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-8.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-8.webp" alt="Git分支管理界面截图显示branch1和master的提交记录"></p>
 <p>处理合并请求，明日继续。</p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-9.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-9.webp" alt="GitLab新建合并请求页面，从branch1合并到master"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image.webp" alt="Git GUI界面展示克隆现有仓库的设置选项"></p>
 <p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-2.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-4.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-5.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-10.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-11.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-12.webp" alt=""></p>
-<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-13.webp" alt=""></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-2.webp" alt="Git命令行界面展示远程仓库地址修改及代码推送过程"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-3.webp" alt="IDEA中Git远程仓库配置界面显示GitLab地址"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-4.webp" alt="IDEA中Git检出远程分支gitlab/main的弹窗界面"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-5.webp" alt="Visual Studio项目.gitignore文件编辑界面截图"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-10.webp" alt="TortoiseSVN工作目录修改菜单，编辑本地忽略文件选项被高亮"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-11.webp" alt="Git工具界面展示分支提交记录与文件变更历史"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-12.webp" alt="Git分支管理界面截图显示branch1和master的提交记录"></p>
+<p><img src="/img/posts/2025-2-7-基桌测-19-GitLab实践深入-add.-commit-push-pull/image-13.webp" alt="GitLab新建合并请求页面，从branch1合并到master分支"></p>
 
         
     </div>

@@ -122,12 +122,12 @@
     <div class="content markdown">
         
             <p>其实看到 open system，它的简写OS，换个说法operating system，两者有相同也有不同，都是资源调度的问题，但是操作系统可能更复杂一些同时也更成熟一些，或者通用性更强一些。AutoSAR的提出其实是想建立一个行业标准，针对车载软件，看成员就知道，都是神仙级别的大佬。</p>
-<p><img src="/img/posts/2022-1-17-AutoSAR入门/image.webp" alt=""></p>
+<p><img src="/img/posts/2022-1-17-AutoSAR入门/image.webp" alt="AUTOSAR全球成员构成图，展示核心、高级及准会员分类"></p>
 <p>网上找来的图片，十个核心成员，我在官网里面似乎没有看到西门子，其实想想也是，西门子的核心业务是数字化工业和智能基础设施，正在建设Mind sphere，所以不大可能加入到智能汽车的队列中。opel被美国通用GM收购，后来又被卖给了标志雪铁龙集团PSA，Continental是德国大陆集团，最大的业务是造轮胎，不过世界排名第一的是普利司通，日企，这着实让我意外了一下。整个图片里面，欧美企业特别多，我比较熟悉的有infineon，英飞凌，ZF 采埃孚，还有大家很熟悉的IBM，日企也有两家认识的TOYOTA 丰田，FUJITSU 富士通，大名鼎鼎。英国的ARM，法国的ST。</p>
 <p>回到主题，AUTOSAR的简介。大致是下面这样一个逻辑关系图，它的意义在于通过Basic Software（BSW）将底层相对于Application layer （AppL）抽象化了，Runtime Environment（RTE）相当于虚拟功能总线Virtual Function Bus，分为片内通信，也就是应用软件层内部运行实体（Runnable Entity）之间的通信，片外通信，一般是将每个ECU(electronic control unit)挂到CAN（controller area network）总线上。</p>
-<p><img src="/img/posts/2022-1-17-AutoSAR入门/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2022-1-17-AutoSAR入门/image-1.webp" alt="AUTOSAR分层架构图展示应用层、RTE、基础软件层与硬件的层级关系"></p>
 <p>我还找到下面的一张图，和上面的图相比，BSW还多了两个功能，加密和非车载通信。</p>
-<p><img src="/img/posts/2022-1-17-AutoSAR入门/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2022-1-17-AutoSAR入门/image-2.webp" alt="嵌入式系统软件架构分层示意图，展示从硬件驱动到应用层的层级关系"></p>
 <p>先写这么多，睡觉了。。。</p>
 
         

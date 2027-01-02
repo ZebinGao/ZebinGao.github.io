@@ -121,7 +121,7 @@
 
     <div class="content markdown">
         
-            <p><img src="/img/posts/2025-3-6-基桌测-27-异步方法修改UI线程中成员的属性值/image.webp" alt=""></p>
+            <p><img src="/img/posts/2025-3-6-基桌测-27-异步方法修改UI线程中成员的属性值/image.webp" alt="C#代码截图显示跨线程访问UI控件引发异常"></p>
 <p><strong>异步方法的执行流程</strong></p>
 <p>o若异步操作是 <strong>CPU 密集型任务</strong>（如复杂计算），await 后的代码通常会提交给<strong>线程池（**</strong>ThreadPool<strong>**）</strong>执行，线程池可能复用现有线程或分配新线程12。</p>
 <p>若异步操作是<strong>I/O 密集型任务</strong>（如网络请求或文件读写），await 后的代码可能<strong>不占用任何线程</strong>，而是通过操作系统底层机制（如 I/O 完成端口）实现非阻塞等待</p>
@@ -137,7 +137,7 @@
 <p>delegatevoid SetTextCallback(string text);</p>
 <p>private void SetText(string text)</p>
 <p>　　{<br>　　　this.控件名称.Text = text;<br>　　}</p>
-<p><img src="/img/posts/2025-3-6-基桌测-27-异步方法修改UI线程中成员的属性值/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-3-6-基桌测-27-异步方法修改UI线程中成员的属性值/image-1.webp" alt="C#代码截图显示跨线程访问UI控件引发异常"></p>
 
         
     </div>

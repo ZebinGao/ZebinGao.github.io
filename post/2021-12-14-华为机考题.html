@@ -139,7 +139,7 @@
 <p>版权声明：本文为CSDN博主「你板子冒烟了」的原创文章，遵循CC 4.0 BY-SA版权协议，转载请附上原文出处链接及本声明。</p>
 <p>原文链接：<a target="_blank" rel="noopener" href="https://blog.csdn.net/engineer0/article/details/120314427">https://blog.csdn.net/engineer0/article/details/120314427</a></p>
 <p>代码如下</p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image.webp" alt="展示Python字典统计键值对出现次数的代码截图"></p>
 <p>需要说明的是，python3 读入的数据是字符串形式的</p>
 <p>思路如下，</p>
 <ol>
@@ -153,21 +153,21 @@
 </li>
 </ol>
 <p>HJ16 购物单 动态规划</p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image-1.webp" alt="王强年终奖购物问题，需在预算内最大化价格与重要度乘积总和"></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image-2.webp" alt="算法题截图展示带附件依赖的背包问题输入输出示例"></p>
 <p>很常见的线性规划问题，按照我以前的性格，会直接说，用求解器啊！</p>
 <p>但是现在的我会说，做做看吧。最常见的思路是枚举所有可能，然后用约束条件排除不合适的解，事实上我也是这么做的，只能针对示例有用。</p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image-3.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image-3.webp" alt="Python代码截图，包含输入处理、字典存储和五重循环计算逻辑"></p>
 <p>运行结果如下</p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image-4.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image-4.webp" alt="显示多行数字数据的文本截图，包含金额和数值信息"></p>
 <p>至于状态转移的方法，详见</p>
 <p><a target="_blank" rel="noopener" href="https://blog.csdn.net/qq\_35655602/article/details/115533641">https://blog.csdn.net/qq\_35655602/article/details/115533641</a></p>
 <p>下面讲状态转移真的讲的很好</p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image-5.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image-5.webp" alt="经典背包问题回顾，包含状态转移方程和Python代码实现"></p>
 <p>创建了一个n*m的状态空间！不考虑具体的组合，只看背包的最大价值决定是否转移，这就是我前面说的，跳出问题看问题，非常高明。</p>
 <p>当然，这里也可以用入栈出栈的思路解决，因为在考虑循环形式的时候，我意识到它是指数级别的，不是简单的循环嵌套能解决，需要使用递归，通过自己调用自己来构建更为复杂的层次。而如果把递归用迭代的方式解决，可以建立一个二叉树，深度是5，第一个节点置1看合不合适，然后像二叉树一样不断遍历下去，找到最合适的解。大致就是下面这样，1表示选择，0表示不选。</p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image-6.webp" alt=""></p>
-<p><img src="/img/posts/2021-12-14-华为机考题/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image-6.webp" alt="展示一个以M为根节点的二叉树结构，节点包含0和1数字"></p>
+<p><img src="/img/posts/2021-12-14-华为机考题/image-7.webp" alt="展示一个以M为根节点的二叉树结构，节点包含0和1的数值"></p>
 
         
     </div>

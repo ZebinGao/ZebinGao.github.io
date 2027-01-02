@@ -129,12 +129,12 @@
 <figure class="highlight javascript"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs javascript"><span class="hljs-comment">// 使用 Path.GetFullPath 来处理相对路径，并获取绝对路径</span><br>string fullPath = <span class="hljs-title class_">Path</span>.<span class="hljs-title class_">GetFullPath</span>(<span class="hljs-title class_">Path</span>.<span class="hljs-title class_">Combine</span>(baseDirectory, part1, part2, part3));<br></code></pre></td></tr></table></figure>
 <p>设置环境变量，打开vstest.console.exe所在路径，并且键入，可以查找到设置环境变量的方法。这一点百度AI说错了。</p>
 <figure class="highlight ruby"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs ruby">.\vstest.console.exe /?<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image.webp" alt="展示-e环境变量设置参数及--Settings设置文件参数的命令行用法说明"></p>
+<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image-1.webp" alt="百度搜索关于vstest.console.exe环境变量设置的AI回答截图"></p>
 <p>但是使用环境变量的方法，百度AI没有说错。</p>
 <figure class="highlight cs"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs cs"><span class="hljs-built_in">string</span> myEnvVar = Environment.GetEnvironmentVariable(<span class="hljs-string">&quot;MY_ENV_VAR&quot;</span>);<br><span class="hljs-comment">// 使用 myEnvVar 变量进行测试</span><br>Assert.AreEqual(<span class="hljs-string">&quot;123&quot;</span>, myEnvVar);<br></code></pre></td></tr></table></figure>
-<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image.webp" alt=""></p>
-<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image-1.webp" alt=""></p>
+<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image.webp" alt="展示-e环境变量设置参数及--Settings设置文件参数的命令行用法说明"></p>
+<p><img src="/img/posts/2025-1-6-基于桌面应用的自动化测试-16-设置相对路径以及使用环境变量-百度AI说错了/image-1.webp" alt="百度搜索关于vstest.console.exe环境变量设置的AI回答截图"></p>
 
         
     </div>

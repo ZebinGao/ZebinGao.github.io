@@ -183,10 +183,10 @@
 <p>lodge 存放，小屋</p>
 <p>queer strange，娘炮</p>
 <p>代码</p>
-<p><img src="/img/posts/2021-12-19-单词以及代码/image.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-19-单词以及代码/image.webp" alt="买卖股票最佳时机II算法题的题目描述与要求截图"></p>
 <p>逻辑很简单，寻找最大利润，但是因为只考虑了一次操作，所以测试用例通过了一半左右</p>
-<p><img src="/img/posts/2021-12-19-单词以及代码/image-1.webp" alt=""></p>
-<p><img src="/img/posts/2021-12-19-单词以及代码/image-2.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-19-单词以及代码/image-1.webp" alt="一段求解股票最大利润的Python代码截图"></p>
+<p><img src="/img/posts/2021-12-19-单词以及代码/image-2.webp" alt="编程题解答错误截图，输入7,1,5,3,6,4输出5但预期结果为7"></p>
 <p>重新思考逻辑，考虑买和卖的条件</p>
 <p>一个简单的从前往后的枚举</p>
 <p>每次考虑两个问题，股票买和股票卖，设置一个状态量buy表示买或者没有买。</p>
@@ -233,8 +233,8 @@
         profit += prices\[lenth-1\]-price
 
     return profit
-</code></pre><p><img src="/img/posts/2021-12-19-单词以及代码/image-3.webp" alt=""></p>
-<p><img src="/img/posts/2021-12-19-单词以及代码/image-4.webp" alt=""></p>
+</code></pre><p><img src="/img/posts/2021-12-19-单词以及代码/image-3.webp" alt="Python3代码执行结果截图，显示通过且击败96.78%用户"></p>
+<p><img src="/img/posts/2021-12-19-单词以及代码/image-4.webp" alt="LeetCode第593题有效的正方形题目描述截图"></p>
 <p>class Solution:</p>
 <pre><code>def validSquare(self, p1: List\[int\], p2: List\[int\], p3: List\[int\], p4: List\[int\]) -&amp;gt; bool:
 
@@ -303,13 +303,13 @@
                 re = False
 
     return re
-</code></pre><p><img src="/img/posts/2021-12-19-单词以及代码/image-5.webp" alt=""></p>
+</code></pre><p><img src="/img/posts/2021-12-19-单词以及代码/image-5.webp" alt="编程题解答案错误，通过109/253用例，输出false预期true"></p>
 <p>第一个错误</p>
 <pre><code>            #ding dian
 
             point1 = point\_l\[i-1\]
 </code></pre><p>应该是 point1 = point_l[point-1]</p>
-<p><img src="/img/posts/2021-12-19-单词以及代码/image-6.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-19-单词以及代码/image-6.webp" alt="代码执行结果截图显示解答错误，测试用例通过160/253"></p>
 <p>第二个错误</p>
 <pre><code>    if (dv\[0\]\*\*2+dv\[1\]\*\*2\-dv\[2\]\*\*2)&amp;lt;0.01:
 
@@ -320,7 +320,7 @@
         if abs(dv\[0\]-dv\[1\])&amp;lt;0.01:
 </code></pre><p>此外还要加一个初值</p>
 <p>re = False</p>
-<p><img src="/img/posts/2021-12-19-单词以及代码/image-7.webp" alt=""></p>
+<p><img src="/img/posts/2021-12-19-单词以及代码/image-7.webp" alt="代码执行结果截图显示252/253通过，当前用例输出true但预期为false"></p>
 <p>最后一个错误，四个点都在一个位置，没有考虑到</p>
 <p>加两行代码</p>
 <pre><code>    if p1==p2==p3==p4:
